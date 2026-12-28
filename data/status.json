@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:05:02.955737+00:00",
+ "generated_at": "2026-12-28T17:07:00.241209+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -30,6 +30,31 @@
  },
  "recent_tasks": [
   {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "aie.cycle",
    "status": "ok",
    "finished_at": "2026-12-29T01:04:19.219520+08:00"
@@ -53,31 +78,6 @@
    "kind": "aie.reflect",
    "status": "ok",
    "finished_at": "2026-12-29T01:02:04.502079+08:00"
-  },
-  {
-   "kind": "aie.plan_research",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:01:59.184411+08:00"
-  },
-  {
-   "kind": "aie.evaluate_predictions",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:01:59.171731+08:00"
-  },
-  {
-   "kind": "aie.discover",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:01:59.164598+08:00"
-  },
-  {
-   "kind": "aie.detect_events",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:01:59.155732+08:00"
-  },
-  {
-   "kind": "aie.observe",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:01:57.186192+08:00"
   }
  ],
  "row_counts": {
