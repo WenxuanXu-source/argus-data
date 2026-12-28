@@ -1,0 +1,972 @@
+{
+ "models": [
+  {
+   "model_id": "ar1_macro",
+   "name": "AR(1) Macro Level",
+   "family": "ar1",
+   "task": "level_30d",
+   "status": "challenger"
+  },
+  {
+   "model_id": "momentum_logistic",
+   "name": "Momentum Logistic (L2)",
+   "family": "logistic_regression",
+   "task": "direction_7d",
+   "status": "challenger"
+  },
+  {
+   "model_id": "polymarket_shrunk",
+   "name": "Polymarket Shrunk Baseline",
+   "family": "shrinkage",
+   "task": "market_probability",
+   "status": "challenger"
+  }
+ ],
+ "versions": [
+  {
+   "model_id": "momentum_logistic",
+   "version": "v2026-12-28",
+   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "train_window": {
+    "symbol": "BTCUSDT",
+    "n_total": 968,
+    "n_train": 726
+   },
+   "oos_metrics": {
+    "in_sample_acc": 0.5275
+   }
+  },
+  {
+   "model_id": "ar1_macro",
+   "version": "v2026-12-28",
+   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "train_window": {
+    "n": 250,
+    "end": "2026-12-22",
+    "start": "2025-12-23"
+   },
+   "oos_metrics": {}
+  },
+  {
+   "model_id": "polymarket_shrunk",
+   "version": "v2026-12-28",
+   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "train_window": {
+    "n_markets": 10
+   },
+   "oos_metrics": {}
+  }
+ ],
+ "backtests": [
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "in_sample",
+   "period": {
+    "end": "2026-03-03 08:00:00+08:00",
+    "start": "2024-04-03 08:00:00+08:00",
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "cagr": -0.0008,
+    "n_bars": 699,
+    "sharpe": 0.123,
+    "n_trades": 14,
+    "win_rate": 0.214,
+    "volatility": 0.2535,
+    "max_drawdown": 0.3002,
+    "total_return": -0.0021,
+    "benchmark_return": 0.036
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2026-03-04 08:00:00+08:00",
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "cagr": 0.0993,
+    "n_bars": 299,
+    "sharpe": 0.535,
+    "n_trades": 6,
+    "win_rate": 0.167,
+    "volatility": 0.2233,
+    "max_drawdown": 0.2223,
+    "total_return": 0.1189,
+    "benchmark_return": -0.3321
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.0979,
+      "fold": 1,
+      "n_bars": 249,
+      "sharpe": 0.508,
+      "n_trades": 5,
+      "win_rate": 0.2,
+      "volatility": 0.2406,
+      "max_drawdown": 0.1957,
+      "total_return": 0.0967,
+      "benchmark_return": 0.2063
+     },
+     {
+      "cagr": -0.16,
+      "fold": 2,
+      "n_bars": 249,
+      "sharpe": -0.742,
+      "n_trades": 9,
+      "win_rate": 0.222,
+      "volatility": 0.206,
+      "max_drawdown": 0.2483,
+      "total_return": -0.1583,
+      "benchmark_return": -0.334
+     },
+     {
+      "cagr": 0.0032,
+      "fold": 3,
+      "n_bars": 249,
+      "sharpe": 0.126,
+      "n_trades": 4,
+      "win_rate": 0.0,
+      "volatility": 0.2268,
+      "max_drawdown": 0.2223,
+      "total_return": 0.0031,
+      "benchmark_return": -0.3798
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "in_sample",
+   "period": {
+    "end": "2026-03-03 08:00:00+08:00",
+    "start": "2024-04-03 08:00:00+08:00",
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "cagr": 0.1441,
+    "n_bars": 699,
+    "sharpe": 0.567,
+    "n_trades": 12,
+    "win_rate": 0.25,
+    "volatility": 0.3358,
+    "max_drawdown": 0.2702,
+    "total_return": 0.4527,
+    "benchmark_return": -0.4011
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2026-03-04 08:00:00+08:00",
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "cagr": 0.2842,
+    "n_bars": 299,
+    "sharpe": 0.99,
+    "n_trades": 4,
+    "win_rate": 0.25,
+    "volatility": 0.2949,
+    "max_drawdown": 0.1617,
+    "total_return": 0.3455,
+    "benchmark_return": -0.2765
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.5115,
+      "fold": 1,
+      "n_bars": 249,
+      "sharpe": 1.334,
+      "n_trades": 5,
+      "win_rate": 0.4,
+      "volatility": 0.3573,
+      "max_drawdown": 0.209,
+      "total_return": 0.5041,
+      "benchmark_return": 0.196
+     },
+     {
+      "cagr": -0.049,
+      "fold": 2,
+      "n_bars": 249,
+      "sharpe": 0.027,
+      "n_trades": 5,
+      "win_rate": 0.4,
+      "volatility": 0.3469,
+      "max_drawdown": 0.275,
+      "total_return": -0.0484,
+      "benchmark_return": -0.4631
+     },
+     {
+      "cagr": 0.1537,
+      "fold": 3,
+      "n_bars": 249,
+      "sharpe": 0.638,
+      "n_trades": 4,
+      "win_rate": 0.25,
+      "volatility": 0.2854,
+      "max_drawdown": 0.1448,
+      "total_return": 0.1518,
+      "benchmark_return": -0.3396
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "cagr": 0.0152,
+    "n_bars": 877,
+    "sharpe": 0.189,
+    "n_trades": 19,
+    "win_rate": 0.211,
+    "volatility": 0.1152,
+    "max_drawdown": 0.1929,
+    "total_return": 0.0539,
+    "benchmark_return": 0.3554
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "cagr": 0.0892,
+    "n_bars": 376,
+    "sharpe": 0.833,
+    "n_trades": 4,
+    "win_rate": 0.25,
+    "volatility": 0.1098,
+    "max_drawdown": 0.0606,
+    "total_return": 0.1359,
+    "benchmark_return": 0.2112
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.2006,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.983,
+      "n_trades": 5,
+      "win_rate": 0.2,
+      "volatility": 0.0945,
+      "max_drawdown": 0.0588,
+      "total_return": 0.254,
+      "benchmark_return": 0.4017
+     },
+     {
+      "cagr": 0.083,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": 0.747,
+      "n_trades": 7,
+      "win_rate": 0.286,
+      "volatility": 0.1157,
+      "max_drawdown": 0.1014,
+      "total_return": 0.1037,
+      "benchmark_return": 0.2304
+     },
+     {
+      "cagr": 0.0511,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 0.495,
+      "n_trades": 4,
+      "win_rate": 0.5,
+      "volatility": 0.1138,
+      "max_drawdown": 0.0606,
+      "total_return": 0.0636,
+      "benchmark_return": 0.123
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "cagr": -0.0025,
+    "n_bars": 877,
+    "sharpe": 0.057,
+    "n_trades": 17,
+    "win_rate": 0.176,
+    "volatility": 0.1472,
+    "max_drawdown": 0.2763,
+    "total_return": -0.0085,
+    "benchmark_return": 0.3962
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "cagr": 0.0607,
+    "n_bars": 376,
+    "sharpe": 0.457,
+    "n_trades": 6,
+    "win_rate": 0.167,
+    "volatility": 0.1555,
+    "max_drawdown": 0.1228,
+    "total_return": 0.0919,
+    "benchmark_return": 0.232
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.2525,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.715,
+      "n_trades": 7,
+      "win_rate": 0.143,
+      "volatility": 0.1368,
+      "max_drawdown": 0.0989,
+      "total_return": 0.3215,
+      "benchmark_return": 0.5738
+     },
+     {
+      "cagr": 0.0309,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": 0.281,
+      "n_trades": 5,
+      "win_rate": 0.6,
+      "volatility": 0.1473,
+      "max_drawdown": 0.1534,
+      "total_return": 0.0384,
+      "benchmark_return": 0.2494
+     },
+     {
+      "cagr": 0.011,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 0.149,
+      "n_trades": 6,
+      "win_rate": 0.333,
+      "volatility": 0.1633,
+      "max_drawdown": 0.1228,
+      "total_return": 0.0137,
+      "benchmark_return": 0.1347
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "cagr": 0.0102,
+    "n_bars": 877,
+    "sharpe": 0.147,
+    "n_trades": 21,
+    "win_rate": 0.095,
+    "volatility": 0.1134,
+    "max_drawdown": 0.2027,
+    "total_return": 0.036,
+    "benchmark_return": 0.2897
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "cagr": 0.0794,
+    "n_bars": 376,
+    "sharpe": 0.753,
+    "n_trades": 4,
+    "win_rate": 0.0,
+    "volatility": 0.1095,
+    "max_drawdown": 0.0609,
+    "total_return": 0.1208,
+    "benchmark_return": 0.1909
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "sma_cross",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.1819,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.821,
+      "n_trades": 5,
+      "win_rate": 0.0,
+      "volatility": 0.0942,
+      "max_drawdown": 0.0567,
+      "total_return": 0.2298,
+      "benchmark_return": 0.3772
+     },
+     {
+      "cagr": 0.0811,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": 0.742,
+      "n_trades": 9,
+      "win_rate": 0.0,
+      "volatility": 0.1138,
+      "max_drawdown": 0.115,
+      "total_return": 0.1014,
+      "benchmark_return": 0.2118
+     },
+     {
+      "cagr": 0.0425,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 0.424,
+      "n_trades": 4,
+      "win_rate": 0.25,
+      "volatility": 0.1136,
+      "max_drawdown": 0.0609,
+      "total_return": 0.0529,
+      "benchmark_return": 0.108
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "in_sample",
+   "period": {
+    "end": "2026-03-03 08:00:00+08:00",
+    "start": "2024-04-03 08:00:00+08:00",
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "cagr": 0.0777,
+    "n_bars": 699,
+    "sharpe": 0.434,
+    "n_trades": 28,
+    "win_rate": 0.321,
+    "volatility": 0.2361,
+    "max_drawdown": 0.3,
+    "total_return": 0.2306,
+    "benchmark_return": 0.036
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2026-03-04 08:00:00+08:00",
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "cagr": -0.3401,
+    "n_bars": 299,
+    "sharpe": -1.375,
+    "n_trades": 8,
+    "win_rate": 0.25,
+    "volatility": 0.2738,
+    "max_drawdown": 0.4633,
+    "total_return": -0.3893,
+    "benchmark_return": -0.3321
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "BTCUSDT"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.1984,
+      "fold": 1,
+      "n_bars": 249,
+      "sharpe": 1.112,
+      "n_trades": 10,
+      "win_rate": 0.2,
+      "volatility": 0.1765,
+      "max_drawdown": 0.0826,
+      "total_return": 0.1958,
+      "benchmark_return": 0.2063
+     },
+     {
+      "cagr": -0.1554,
+      "fold": 2,
+      "n_bars": 249,
+      "sharpe": -0.47,
+      "n_trades": 10,
+      "win_rate": 0.4,
+      "volatility": 0.2768,
+      "max_drawdown": 0.3,
+      "total_return": -0.1537,
+      "benchmark_return": -0.334
+     },
+     {
+      "cagr": -0.3929,
+      "fold": 3,
+      "n_bars": 249,
+      "sharpe": -1.508,
+      "n_trades": 8,
+      "win_rate": 0.25,
+      "volatility": 0.2999,
+      "max_drawdown": 0.4633,
+      "total_return": -0.3893,
+      "benchmark_return": -0.3798
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "in_sample",
+   "period": {
+    "end": "2026-03-03 08:00:00+08:00",
+    "start": "2024-04-03 08:00:00+08:00",
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "cagr": -0.1591,
+    "n_bars": 699,
+    "sharpe": -0.28,
+    "n_trades": 26,
+    "win_rate": 0.308,
+    "volatility": 0.3713,
+    "max_drawdown": 0.4866,
+    "total_return": -0.3817,
+    "benchmark_return": -0.4011
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2026-03-04 08:00:00+08:00",
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "cagr": -0.3979,
+    "n_bars": 299,
+    "sharpe": -1.543,
+    "n_trades": 6,
+    "win_rate": 0.167,
+    "volatility": 0.2989,
+    "max_drawdown": 0.5188,
+    "total_return": -0.4523,
+    "benchmark_return": -0.2765
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "ETHUSDT"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.1795,
+      "fold": 1,
+      "n_bars": 249,
+      "sharpe": 0.613,
+      "n_trades": 14,
+      "win_rate": 0.286,
+      "volatility": 0.3974,
+      "max_drawdown": 0.2968,
+      "total_return": 0.1772,
+      "benchmark_return": 0.196
+     },
+     {
+      "cagr": -0.3563,
+      "fold": 2,
+      "n_bars": 249,
+      "sharpe": -0.972,
+      "n_trades": 6,
+      "win_rate": 0.333,
+      "volatility": 0.3782,
+      "max_drawdown": 0.4866,
+      "total_return": -0.3529,
+      "benchmark_return": -0.4631
+     },
+     {
+      "cagr": -0.4562,
+      "fold": 3,
+      "n_bars": 249,
+      "sharpe": -1.692,
+      "n_trades": 6,
+      "win_rate": 0.167,
+      "volatility": 0.3272,
+      "max_drawdown": 0.5188,
+      "total_return": -0.4523,
+      "benchmark_return": -0.3396
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "cagr": 0.0767,
+    "n_bars": 877,
+    "sharpe": 0.638,
+    "n_trades": 34,
+    "win_rate": 0.147,
+    "volatility": 0.1289,
+    "max_drawdown": 0.1063,
+    "total_return": 0.2934,
+    "benchmark_return": 0.3554
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "cagr": 0.0997,
+    "n_bars": 376,
+    "sharpe": 1.028,
+    "n_trades": 20,
+    "win_rate": 0.45,
+    "volatility": 0.097,
+    "max_drawdown": 0.1004,
+    "total_return": 0.1523,
+    "benchmark_return": 0.2112
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "SPY"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.059,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.264,
+      "n_trades": 8,
+      "win_rate": 0.0,
+      "volatility": 0.0462,
+      "max_drawdown": 0.0257,
+      "total_return": 0.0735,
+      "benchmark_return": 0.4017
+     },
+     {
+      "cagr": 0.0509,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": 0.411,
+      "n_trades": 10,
+      "win_rate": 0.3,
+      "volatility": 0.1466,
+      "max_drawdown": 0.1063,
+      "total_return": 0.0634,
+      "benchmark_return": 0.2304
+     },
+     {
+      "cagr": 0.1213,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 1.129,
+      "n_trades": 20,
+      "win_rate": 0.45,
+      "volatility": 0.1064,
+      "max_drawdown": 0.1004,
+      "total_return": 0.1523,
+      "benchmark_return": 0.123
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "cagr": 0.0226,
+    "n_bars": 877,
+    "sharpe": 0.22,
+    "n_trades": 26,
+    "win_rate": 0.192,
+    "volatility": 0.1596,
+    "max_drawdown": 0.1594,
+    "total_return": 0.081,
+    "benchmark_return": 0.3962
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "cagr": -0.0055,
+    "n_bars": 376,
+    "sharpe": 0.032,
+    "n_trades": 12,
+    "win_rate": 0.333,
+    "volatility": 0.1417,
+    "max_drawdown": 0.1621,
+    "total_return": -0.0082,
+    "benchmark_return": 0.232
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "QQQ"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.0713,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.09,
+      "n_trades": 8,
+      "win_rate": 0.25,
+      "volatility": 0.0651,
+      "max_drawdown": 0.041,
+      "total_return": 0.089,
+      "benchmark_return": 0.5738
+     },
+     {
+      "cagr": -0.0161,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": -0.017,
+      "n_trades": 6,
+      "win_rate": 0.167,
+      "volatility": 0.166,
+      "max_drawdown": 0.1149,
+      "total_return": -0.0199,
+      "benchmark_return": 0.2494
+     },
+     {
+      "cagr": -0.0066,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 0.035,
+      "n_trades": 12,
+      "win_rate": 0.333,
+      "volatility": 0.1556,
+      "max_drawdown": 0.1621,
+      "total_return": -0.0082,
+      "benchmark_return": 0.1347
+     }
+    ]
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "in_sample",
+   "period": {
+    "end": "2025-06-27 08:00:00+08:00",
+    "start": "2021-12-28 08:00:00+08:00",
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "cagr": 0.0679,
+    "n_bars": 877,
+    "sharpe": 0.584,
+    "n_trades": 34,
+    "win_rate": 0.118,
+    "volatility": 0.1261,
+    "max_drawdown": 0.1112,
+    "total_return": 0.2568,
+    "benchmark_return": 0.2897
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "out_of_sample",
+   "period": {
+    "end": "2026-12-28 08:00:00+08:00",
+    "start": "2025-06-30 08:00:00+08:00",
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "cagr": 0.1036,
+    "n_bars": 376,
+    "sharpe": 1.06,
+    "n_trades": 20,
+    "win_rate": 0.45,
+    "volatility": 0.0975,
+    "max_drawdown": 0.1012,
+    "total_return": 0.1584,
+    "benchmark_return": 0.1909
+   }
+  },
+  {
+   "ran_at": "2026-12-28T23:58:54.572025+08:00",
+   "strategy_id": "zscore_reversion",
+   "mode": "walk_forward",
+   "period": {
+    "folds": 4,
+    "symbol": "^GSPC"
+   },
+   "metrics": {
+    "folds": [
+     {
+      "cagr": 0.0572,
+      "fold": 1,
+      "n_bars": 312,
+      "sharpe": 1.223,
+      "n_trades": 8,
+      "win_rate": 0.0,
+      "volatility": 0.0463,
+      "max_drawdown": 0.0262,
+      "total_return": 0.0712,
+      "benchmark_return": 0.3772
+     },
+     {
+      "cagr": 0.0347,
+      "fold": 2,
+      "n_bars": 312,
+      "sharpe": 0.312,
+      "n_trades": 10,
+      "win_rate": 0.2,
+      "volatility": 0.1404,
+      "max_drawdown": 0.1112,
+      "total_return": 0.0431,
+      "benchmark_return": 0.2118
+     },
+     {
+      "cagr": 0.1261,
+      "fold": 3,
+      "n_bars": 312,
+      "sharpe": 1.164,
+      "n_trades": 20,
+      "win_rate": 0.45,
+      "volatility": 0.1069,
+      "max_drawdown": 0.1012,
+      "total_return": 0.1584,
+      "benchmark_return": 0.108
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "hypotheses": [
+  {
+   "research_id": "funding_extreme_907fd2a2e3e2",
+   "question": "资金费率极端（|funding| > 0.05%）后 24h/7d 现货收益是否系统性偏离？",
+   "hypothesis": "极端正资金费率后 7 日收益为负（多头拥挤反转）；极端负资金费率后为正。",
+   "status": "completed",
+   "created_at": "2026-12-28T23:59:23.500046+08:00"
+  },
+  {
+   "research_id": "vix_regime_b3b328aaf84f",
+   "question": "VIX > 25 的高波动状态下，次日股指收益分布是否显著不同？",
+   "hypothesis": "高 VIX 状态次日期望收益更高（风险溢价）但方差更大。",
+   "status": "completed",
+   "created_at": "2026-12-28T23:59:23.500046+08:00"
+  },
+  {
+   "research_id": "macro_revision_2d632af39b90",
+   "question": "宏观序列的初值（首个 vintage）与最终修订值的偏差是否有规律？",
+   "hypothesis": "GDP/PAYEMS 初值系统性低估或高估，修订方向可预测。",
+   "status": "completed",
+   "created_at": "2026-12-28T23:59:23.500046+08:00"
+  }
+ ],
+ "experiments": [
+  {
+   "experiment_id": "exp_8c6faa38e306",
+   "research_id": "funding_extreme_907fd2a2e3e2",
+   "status": "completed",
+   "conclusion": "数据不足，暂无法得出结论。",
+   "limitations": "衍生品历史数据不足（<30 条），无法检验。",
+   "results": {
+    "n_events": 0
+   },
+   "ran_at": "2026-12-28T23:59:23.500046+08:00"
+  },
+  {
+   "experiment_id": "exp_5acb8034e5aa",
+   "research_id": "vix_regime_b3b328aaf84f",
+   "status": "completed",
+   "conclusion": "高 VIX 次日收益均值 0.13% vs 低 VIX 0.026%（t=0.73）；波动率：高 1.88% vs 低 0.9%。均值差异不显著，方差差异如预期。",
+   "limitations": "阈值 25 为约定俗成，未做敏感性分析；样本期有限。",
+   "results": {
+    "t_diff": 0.733,
+    "std_low": 0.00898,
+    "std_high": 0.01884,
+    "n_low_vix": 1073,
+    "n_high_vix": 181,
+    "mean_next_day_low": 0.00026,
+    "mean_next_day_high": 0.0013
+   },
+   "ran_at": "2026-12-28T23:59:23.500046+08:00"
+  },
+  {
+   "experiment_id": "exp_c7077ed3775f",
+   "research_id": "macro_revision_2d632af39b90",
+   "status": "completed",
+   "conclusion": "数据不足，暂无法得出结论；随 vintage 积累后可重检。",
+   "limitations": "修订样本过少（vintage 采集时间尚短）。",
+   "results": {
+    "n_revised": 0
+   },
+   "ran_at": "2026-12-28T23:59:23.500046+08:00"
+  }
+ ]
+}

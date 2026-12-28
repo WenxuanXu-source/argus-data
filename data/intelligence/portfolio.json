@@ -1,0 +1,36 @@
+{
+ "portfolio_id": "paper_main",
+ "snapshots": [
+  {
+   "ts": "2026-12-28T23:58:55+08:00",
+   "nav": 99979.99,
+   "cash": 89979.99,
+   "exposure": 0.1,
+   "drawdown": 0.0,
+   "volatility": null,
+   "sharpe": null,
+   "weights": {
+    "ETHUSDT": 0.1
+   }
+  }
+ ],
+ "positions": [
+  {
+   "symbol": "ETHUSDT",
+   "qty": 6.497683575805225,
+   "avg_cost": 1539.779505
+  }
+ ],
+ "trades": [
+  {
+   "ts": "2026-12-28T23:58:55.055211+08:00",
+   "symbol": "ETHUSDT",
+   "side": "buy",
+   "qty": 6.497683575805225,
+   "price": 1539.779505,
+   "fee": 10.005,
+   "realized_pnl": null,
+   "rationale": "momentum rank score=0.0768"
+  }
+ ]
+}

@@ -1,0 +1,1607 @@
+{
+ "generated_at": "2026-12-28T16:02:23.422157+00:00",
+ "reports": [
+  {
+   "agent_id": "chief_analyst",
+   "task": "每日综合简报",
+   "status": "ok",
+   "started_at": "2026-12-29T00:00:11.490253+08:00",
+   "finished_at": "2026-12-29T00:00:11.490781+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "team_digest": {
+     "crypto_research": {
+      "quotes": [
+       {
+        "symbol": "BNBUSDT",
+        "last": 457.6,
+        "chg_7d_pct": 3.67
+       },
+       {
+        "symbol": "BTCUSDT",
+        "last": 48534.29,
+        "chg_7d_pct": 7.74
+       },
+       {
+        "symbol": "ETHUSDT",
+        "last": 1539.01,
+        "chg_7d_pct": 3.466
+       },
+       {
+        "symbol": "SOLUSDT",
+        "last": 58.93,
+        "chg_7d_pct": 1.551
+       },
+       {
+        "symbol": "XRPUSDT",
+        "last": 0.76,
+        "chg_7d_pct": 1.153
+       }
+      ],
+      "derivatives": [
+       {
+        "symbol": "BTCUSDT",
+        "funding_rate": 2.60396905751e-05,
+        "open_interest": 3455660.950000013
+       },
+       {
+        "symbol": "ETHUSDT",
+        "funding_rate": 4.6344400116e-06,
+        "open_interest": 6877028.680000017
+       },
+       {
+        "symbol": "SOLUSDT",
+        "funding_rate": -6.08555564148e-05,
+        "open_interest": 2832305.3700000024
+       },
+       {
+        "symbol": "BNBUSDT",
+        "funding_rate": -3.52324568764e-05,
+        "open_interest": 6762231.0
+       },
+       {
+        "symbol": "XRPUSDT",
+        "funding_rate": 3.109768526e-06,
+        "open_interest": 822920.2599999998
+       }
+      ],
+      "global": {
+       "BTC_DOMINANCE": 54.37678349049543,
+       "CRYPTO_TOTAL_MCAP": 1797379666549.693
+      }
+     },
+     "data_intelligence": {
+      "sources": [
+       {
+        "id": "binance",
+        "status": "ok",
+        "last_update": "2026-12-28 23:19:13.720155+08:00",
+        "missing": 0,
+        "detail": null
+       },
+       {
+        "id": "coingecko",
+        "status": "ok",
+        "last_update": "2026-12-28 23:19:58.248360+08:00",
+        "missing": 0,
+        "detail": null
+       },
+       {
+        "id": "fred",
+        "status": "degraded",
+        "last_update": "2026-12-28 23:32:23.546506+08:00",
+        "missing": 1,
+        "detail": null
+       },
+       {
+        "id": "polymarket_gamma",
+        "status": "ok",
+        "last_update": "2026-12-28 23:38:08.524680+08:00",
+        "missing": 0,
+        "detail": null
+       },
+       {
+        "id": "rss",
+        "status": "degraded",
+        "last_update": "2026-12-28 23:38:20.108465+08:00",
+        "missing": 2,
+        "detail": null
+       },
+       {
+        "id": "yfinance",
+        "status": "ok",
+        "last_update": "2026-12-28 23:37:16.591713+08:00",
+        "missing": 0,
+        "detail": null
+       }
+      ],
+      "tasks_24h": {
+       "error": 2,
+       "ok": 18
+      }
+     },
+     "equity_research": {
+      "quotes": [
+       {
+        "symbol": "^VIX",
+        "last": 16.99,
+        "chg_1d_pct": 14.642
+       },
+       {
+        "symbol": "IWM",
+        "last": 267.47,
+        "chg_1d_pct": -0.224
+       },
+       {
+        "symbol": "^RUT",
+        "last": 2694.65,
+        "chg_1d_pct": -0.25
+       },
+       {
+        "symbol": "^DJI",
+        "last": 50374.53,
+        "chg_1d_pct": -0.326
+       },
+       {
+        "symbol": "^GSPC",
+        "last": 7389.54,
+        "chg_1d_pct": -0.557
+       },
+       {
+        "symbol": "SPY",
+        "last": 735.9,
+        "chg_1d_pct": -0.585
+       },
+       {
+        "symbol": "QQQ",
+        "last": 674.47,
+        "chg_1d_pct": -0.935
+       },
+       {
+        "symbol": "^IXIC",
+        "last": 24943.25,
+        "chg_1d_pct": -0.968
+       }
+      ]
+     },
+     "macro_research": {
+      "latest": [
+       {
+        "series": "CPIAUCSL",
+        "title": "Consumer Price Index for All Urban Consumers: All Items in U",
+        "value": 337.196,
+        "as_of": "2026-11-01"
+       },
+       {
+        "series": "CRYPTO_TOTAL_MCAP",
+        "title": "总市值",
+        "value": 1797379666549.693,
+        "as_of": "2026-12-28"
+       },
+       {
+        "series": "DCOILWTICO",
+        "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, O",
+        "value": 86.64,
+        "as_of": "2026-12-22"
+       },
+       {
+        "series": "DFEDTARU",
+        "title": "Federal Funds Target Range - Upper Limit",
+        "value": 4.25,
+        "as_of": "2026-12-28"
+       },
+       {
+        "series": "DGS10",
+        "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant",
+        "value": 5.02,
+        "as_of": "2026-12-22"
+       },
+       {
+        "series": "DGS2",
+        "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant ",
+        "value": 4.85,
+        "as_of": "2026-12-22"
+       },
+       {
+        "series": "DTWEXBGS",
+        "title": "Nominal Broad U.S. Dollar Index",
+        "value": 125.8799,
+        "as_of": "2026-12-18"
+       },
+       {
+        "series": "GOLD_PRICE_USD",
+        "title": "Gold Futures Price (COMEX GC=F)",
+        "value": 3605.89990234375,
+        "as_of": "2026-12-28"
+       },
+       {
+        "series": "T10YIE",
+        "title": "10-Year Breakeven Inflation Rate",
+        "value": 2.17,
+        "as_of": "2026-12-24"
+       },
+       {
+        "series": "UNRATE",
+        "title": "Unemployment Rate",
+        "value": 4.0,
+        "as_of": "2026-11-01"
+       }
+      ]
+     },
+     "model_evaluation": {
+      "by_model": [],
+      "total_predictions": 4,
+      "pending_evaluation": 4
+     },
+     "news_intelligence": {
+      "by_source_24h": {
+       "BBC Business": 48,
+       "The Guardian Business": 40,
+       "CNBC Top News": 30,
+       "Cointelegraph": 30,
+       "Federal Reserve": 20,
+       "CoinDesk": 15,
+       "MarketWatch": 15,
+       "ECB": 15
+      },
+      "headlines": [
+       {
+        "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+        "source": "MarketWatch",
+        "published_at": "2026-12-28 23:23:00+08:00"
+       },
+       {
+        "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+        "source": "MarketWatch",
+        "published_at": "2026-12-28 23:15:00+08:00"
+       },
+       {
+        "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+        "source": "MarketWatch",
+        "published_at": "2026-12-28 23:01:00+08:00"
+       },
+       {
+        "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
+        "source": "MarketWatch",
+        "published_at": "2026-12-28 23:00:00+08:00"
+       },
+       {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "source": "MarketWatch",
+        "published_at": "2026-12-28 23:00:00+08:00"
+       },
+       {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "source": "The Guardian Business",
+        "published_at": "2026-12-28 22:35:19+08:00"
+       },
+       {
+        "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-28 22:34:41+08:00"
+       },
+       {
+        "title": "Our top 10 things to watch in the stock market Monday",
+        "source": "CNBC Top News",
+        "published_at": "2026-12-28 22:33:30+08:00"
+       }
+      ]
+     },
+     "prediction_market": {
+      "top_markets": [
+       {
+        "question": "Will the U.S. invade Iran before 2027?",
+        "volume": 85907454.227055,
+        "liquidity": 380677.031918005,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Will the US confirm that aliens exist before 2027?",
+        "volume": 51403659.645877,
+        "liquidity": 1277489.06688,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Will China invade Taiwan by end of 2026?",
+        "volume": 50513007.989878,
+        "liquidity": 266633.772441002,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+        "volume": 45507548.47244,
+        "liquidity": 542552.961058,
+        "end_date": "2028-11-08 12:59:00+08:00"
+       },
+       {
+        "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+        "volume": 43438147.500052,
+        "liquidity": 2512533.73859,
+        "end_date": "2028-11-08 12:59:00+08:00"
+       },
+       {
+        "question": "Will the Iranian regime fall before 2027?",
+        "volume": 35356505.642326,
+        "liquidity": 663107.807064208,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Putin out as President of Russia by December 31, 2026?",
+        "volume": 31135064.243158,
+        "liquidity": 237191.675235191,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "volume": 24802886.894161,
+        "liquidity": 229488.451890014,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Trump out as President before 2027?",
+        "volume": 20428598.843284,
+        "liquidity": 353444.599611017,
+        "end_date": "2027-01-01 12:59:00+08:00"
+       },
+       {
+        "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+        "volume": 16055935.211978,
+        "liquidity": 525707.17988848,
+        "end_date": "2028-11-08 12:59:00+08:00"
+       }
+      ],
+      "n_prices_tracked": 40,
+      "n_extreme_probs": 34
+     },
+     "quant_research": {
+      "recent_backtests": [
+       {
+        "strategy": "sma_cross",
+        "mode": "out_of_sample",
+        "period": {
+         "end": "2026-12-28 08:00:00+08:00",
+         "start": "2026-03-04 08:00:00+08:00",
+         "symbol": "BTCUSDT"
+        },
+        "metrics": {
+         "cagr": 0.0993,
+         "n_bars": 299,
+         "sharpe": 0.535,
+         "n_trades": 6,
+         "win_rate": 0.167,
+         "volatility": 0.2233,
+         "max_drawdown": 0.2223,
+         "total_return": 0.1189,
+         "benchmark_return": -0.3321
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "walk_forward",
+        "period": {
+         "folds": 4,
+         "symbol": "BTCUSDT"
+        },
+        "metrics": {
+         "folds": [
+          {
+           "cagr": 0.0979,
+           "fold": 1,
+           "n_bars": 249,
+           "sharpe": 0.508,
+           "n_trades": 5,
+           "win_rate": 0.2,
+           "volatility": 0.2406,
+           "max_drawdown": 0.1957,
+           "total_return": 0.0967,
+           "benchmark_return": 0.2063
+          },
+          {
+           "cagr": -0.16,
+           "fold": 2,
+           "n_bars": 249,
+           "sharpe": -0.742,
+           "n_trades": 9,
+           "win_rate": 0.222,
+           "volatility": 0.206,
+           "max_drawdown": 0.2483,
+           "total_return": -0.1583,
+           "benchmark_return": -0.334
+          },
+          {
+           "cagr": 0.0032,
+           "fold": 3,
+           "n_bars": 249,
+           "sharpe": 0.126,
+           "n_trades": 4,
+           "win_rate": 0.0,
+           "volatility": 0.2268,
+           "max_drawdown": 0.2223,
+           "total_return": 0.0031,
+           "benchmark_return": -0.3798
+          }
+         ]
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "in_sample",
+        "period": {
+         "end": "2026-03-03 08:00:00+08:00",
+         "start": "2024-04-03 08:00:00+08:00",
+         "symbol": "ETHUSDT"
+        },
+        "metrics": {
+         "cagr": 0.1441,
+         "n_bars": 699,
+         "sharpe": 0.567,
+         "n_trades": 12,
+         "win_rate": 0.25,
+         "volatility": 0.3358,
+         "max_drawdown": 0.2702,
+         "total_return": 0.4527,
+         "benchmark_return": -0.4011
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "out_of_sample",
+        "period": {
+         "end": "2026-12-28 08:00:00+08:00",
+         "start": "2026-03-04 08:00:00+08:00",
+         "symbol": "ETHUSDT"
+        },
+        "metrics": {
+         "cagr": 0.2842,
+         "n_bars": 299,
+         "sharpe": 0.99,
+         "n_trades": 4,
+         "win_rate": 0.25,
+         "volatility": 0.2949,
+         "max_drawdown": 0.1617,
+         "total_return": 0.3455,
+         "benchmark_return": -0.2765
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "walk_forward",
+        "period": {
+         "folds": 4,
+         "symbol": "ETHUSDT"
+        },
+        "metrics": {
+         "folds": [
+          {
+           "cagr": 0.5115,
+           "fold": 1,
+           "n_bars": 249,
+           "sharpe": 1.334,
+           "n_trades": 5,
+           "win_rate": 0.4,
+           "volatility": 0.3573,
+           "max_drawdown": 0.209,
+           "total_return": 0.5041,
+           "benchmark_return": 0.196
+          },
+          {
+           "cagr": -0.049,
+           "fold": 2,
+           "n_bars": 249,
+           "sharpe": 0.027,
+           "n_trades": 5,
+           "win_rate": 0.4,
+           "volatility": 0.3469,
+           "max_drawdown": 0.275,
+           "total_return": -0.0484,
+           "benchmark_return": -0.4631
+          },
+          {
+           "cagr": 0.1537,
+           "fold": 3,
+           "n_bars": 249,
+           "sharpe": 0.638,
+           "n_trades": 4,
+           "win_rate": 0.25,
+           "volatility": 0.2854,
+           "max_drawdown": 0.1448,
+           "total_return": 0.1518,
+           "benchmark_return": -0.3396
+          }
+         ]
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "in_sample",
+        "period": {
+         "end": "2025-06-27 08:00:00+08:00",
+         "start": "2021-12-28 08:00:00+08:00",
+         "symbol": "SPY"
+        },
+        "metrics": {
+         "cagr": 0.0152,
+         "n_bars": 877,
+         "sharpe": 0.189,
+         "n_trades": 19,
+         "win_rate": 0.211,
+         "volatility": 0.1152,
+         "max_drawdown": 0.1929,
+         "total_return": 0.0539,
+         "benchmark_return": 0.3554
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "out_of_sample",
+        "period": {
+         "end": "2026-12-28 08:00:00+08:00",
+         "start": "2025-06-30 08:00:00+08:00",
+         "symbol": "SPY"
+        },
+        "metrics": {
+         "cagr": 0.0892,
+         "n_bars": 376,
+         "sharpe": 0.833,
+         "n_trades": 4,
+         "win_rate": 0.25,
+         "volatility": 0.1098,
+         "max_drawdown": 0.0606,
+         "total_return": 0.1359,
+         "benchmark_return": 0.2112
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "walk_forward",
+        "period": {
+         "folds": 4,
+         "symbol": "SPY"
+        },
+        "metrics": {
+         "folds": [
+          {
+           "cagr": 0.2006,
+           "fold": 1,
+           "n_bars": 312,
+           "sharpe": 1.983,
+           "n_trades": 5,
+           "win_rate": 0.2,
+           "volatility": 0.0945,
+           "max_drawdown": 0.0588,
+           "total_return": 0.254,
+           "benchmark_return": 0.4017
+          },
+          {
+           "cagr": 0.083,
+           "fold": 2,
+           "n_bars": 312,
+           "sharpe": 0.747,
+           "n_trades": 7,
+           "win_rate": 0.286,
+           "volatility": 0.1157,
+           "max_drawdown": 0.1014,
+           "total_return": 0.1037,
+           "benchmark_return": 0.2304
+          },
+          {
+           "cagr": 0.0511,
+           "fold": 3,
+           "n_bars": 312,
+           "sharpe": 0.495,
+           "n_trades": 4,
+           "win_rate": 0.5,
+           "volatility": 0.1138,
+           "max_drawdown": 0.0606,
+           "total_return": 0.0636,
+           "benchmark_return": 0.123
+          }
+         ]
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "in_sample",
+        "period": {
+         "end": "2025-06-27 08:00:00+08:00",
+         "start": "2021-12-28 08:00:00+08:00",
+         "symbol": "QQQ"
+        },
+        "metrics": {
+         "cagr": -0.0025,
+         "n_bars": 877,
+         "sharpe": 0.057,
+         "n_trades": 17,
+         "win_rate": 0.176,
+         "volatility": 0.1472,
+         "max_drawdown": 0.2763,
+         "total_return": -0.0085,
+         "benchmark_return": 0.3962
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "out_of_sample",
+        "period": {
+         "end": "2026-12-28 08:00:00+08:00",
+         "start": "2025-06-30 08:00:00+08:00",
+         "symbol": "QQQ"
+        },
+        "metrics": {
+         "cagr": 0.0607,
+         "n_bars": 376,
+         "sharpe": 0.457,
+         "n_trades": 6,
+         "win_rate": 0.167,
+         "volatility": 0.1555,
+         "max_drawdown": 0.1228,
+         "total_return": 0.0919,
+         "benchmark_return": 0.232
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "walk_forward",
+        "period": {
+         "folds": 4,
+         "symbol": "QQQ"
+        },
+        "metrics": {
+         "folds": [
+          {
+           "cagr": 0.2525,
+           "fold": 1,
+           "n_bars": 312,
+           "sharpe": 1.715,
+           "n_trades": 7,
+           "win_rate": 0.143,
+           "volatility": 0.1368,
+           "max_drawdown": 0.0989,
+           "total_return": 0.3215,
+           "benchmark_return": 0.5738
+          },
+          {
+           "cagr": 0.0309,
+           "fold": 2,
+           "n_bars": 312,
+           "sharpe": 0.281,
+           "n_trades": 5,
+           "win_rate": 0.6,
+           "volatility": 0.1473,
+           "max_drawdown": 0.1534,
+           "total_return": 0.0384,
+           "benchmark_return": 0.2494
+          },
+          {
+           "cagr": 0.011,
+           "fold": 3,
+           "n_bars": 312,
+           "sharpe": 0.149,
+           "n_trades": 6,
+           "win_rate": 0.333,
+           "volatility": 0.1633,
+           "max_drawdown": 0.1228,
+           "total_return": 0.0137,
+           "benchmark_return": 0.1347
+          }
+         ]
+        }
+       },
+       {
+        "strategy": "sma_cross",
+        "mode": "in_sample",
+        "period": {
+         "end": "2026-03-03 08:00:00+08:00",
+         "start": "2024-04-03 08:00:00+08:00",
+         "symbol": "BTCUSDT"
+        },
+        "metrics": {
+         "cagr": -0.0008,
+         "n_bars": 699,
+         "sharpe": 0.123,
+         "n_trades": 14,
+         "win_rate": 0.214,
+         "volatility": 0.2535,
+         "max_drawdown": 0.3002,
+         "total_return": -0.0021,
+         "benchmark_return": 0.036
+        }
+       }
+      ]
+     },
+     "rd": {
+      "generated": {
+       "created": 0,
+       "total_templates": 3
+      },
+      "experiments_run": {
+       "ran": 0
+      },
+      "recent": [
+       {
+        "id": "funding_extreme_907fd2a2e3e2",
+        "question": "资金费率极端（|funding| > 0.05%）后 24h/7d 现货收益是否系统性偏离？",
+        "status": "completed"
+       },
+       {
+        "id": "vix_regime_b3b328aaf84f",
+        "question": "VIX > 25 的高波动状态下，次日股指收益分布是否显著不同？",
+        "status": "completed"
+       },
+       {
+        "id": "macro_revision_2d632af39b90",
+        "question": "宏观序列的初值（首个 vintage）与最终修订值的偏差是否有规律？",
+        "status": "completed"
+       }
+      ]
+     },
+     "risk_manager": {
+      "limits": {
+       "max_position_pct": 0.1,
+       "max_daily_loss_pct": 0.02,
+       "max_portfolio_drawdown_pct": 0.1,
+       "max_asset_exposure_pct": 0.25,
+       "max_trades_per_day": 20.0,
+       "max_leverage": 1.0,
+       "min_liquidity_usd": 10000.0
+      },
+      "kill_switch": {
+       "armed": false,
+       "triggered_at": null,
+       "reason": null
+      },
+      "recent_events": [],
+      "paper_portfolio": {
+       "nav": 99979.99,
+       "cash": 89979.99,
+       "exposure": 0.1,
+       "drawdown": 0.0
+      }
+     }
+    },
+    "active_predictions": 4,
+    "paper_nav": {
+     "nav": 99979.99,
+     "drawdown": 0.0
+    }
+   }
+  },
+  {
+   "agent_id": "crypto_research",
+   "task": "加密市场每日研究",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:49.668303+08:00",
+   "finished_at": "2026-12-28T23:59:49.668915+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "quotes": [
+     {
+      "symbol": "BNBUSDT",
+      "last": 457.6,
+      "chg_7d_pct": 3.67
+     },
+     {
+      "symbol": "BTCUSDT",
+      "last": 48534.29,
+      "chg_7d_pct": 7.74
+     },
+     {
+      "symbol": "ETHUSDT",
+      "last": 1539.01,
+      "chg_7d_pct": 3.466
+     },
+     {
+      "symbol": "SOLUSDT",
+      "last": 58.93,
+      "chg_7d_pct": 1.551
+     },
+     {
+      "symbol": "XRPUSDT",
+      "last": 0.76,
+      "chg_7d_pct": 1.153
+     }
+    ],
+    "derivatives": [
+     {
+      "symbol": "BTCUSDT",
+      "funding_rate": 2.60396905751e-05,
+      "open_interest": 3455660.950000013
+     },
+     {
+      "symbol": "ETHUSDT",
+      "funding_rate": 4.6344400116e-06,
+      "open_interest": 6877028.680000017
+     },
+     {
+      "symbol": "SOLUSDT",
+      "funding_rate": -6.08555564148e-05,
+      "open_interest": 2832305.3700000024
+     },
+     {
+      "symbol": "BNBUSDT",
+      "funding_rate": -3.52324568764e-05,
+      "open_interest": 6762231.0
+     },
+     {
+      "symbol": "XRPUSDT",
+      "funding_rate": 3.109768526e-06,
+      "open_interest": 822920.2599999998
+     }
+    ],
+    "global": {
+     "BTC_DOMINANCE": 54.37678349049543,
+     "CRYPTO_TOTAL_MCAP": 1797379666549.693
+    }
+   }
+  },
+  {
+   "agent_id": "data_intelligence",
+   "task": "数据源与采集健康检查",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:43.610847+08:00",
+   "finished_at": "2026-12-28T23:59:43.694503+08:00",
+   "narrative": null,
+   "facts": {
+    "sources": [
+     {
+      "id": "binance",
+      "status": "ok",
+      "last_update": "2026-12-28 23:19:13.720155+08:00",
+      "missing": 0,
+      "detail": null
+     },
+     {
+      "id": "coingecko",
+      "status": "ok",
+      "last_update": "2026-12-28 23:19:58.248360+08:00",
+      "missing": 0,
+      "detail": null
+     },
+     {
+      "id": "fred",
+      "status": "degraded",
+      "last_update": "2026-12-28 23:32:23.546506+08:00",
+      "missing": 1,
+      "detail": null
+     },
+     {
+      "id": "polymarket_gamma",
+      "status": "ok",
+      "last_update": "2026-12-28 23:38:08.524680+08:00",
+      "missing": 0,
+      "detail": null
+     },
+     {
+      "id": "rss",
+      "status": "degraded",
+      "last_update": "2026-12-28 23:38:20.108465+08:00",
+      "missing": 2,
+      "detail": null
+     },
+     {
+      "id": "yfinance",
+      "status": "ok",
+      "last_update": "2026-12-28 23:37:16.591713+08:00",
+      "missing": 0,
+      "detail": null
+     }
+    ],
+    "tasks_24h": {
+     "error": 2,
+     "ok": 18
+    }
+   }
+  },
+  {
+   "agent_id": "equity_research",
+   "task": "美股每日研究",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:47.028835+08:00",
+   "finished_at": "2026-12-28T23:59:47.030104+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "quotes": [
+     {
+      "symbol": "^VIX",
+      "last": 16.99,
+      "chg_1d_pct": 14.642
+     },
+     {
+      "symbol": "IWM",
+      "last": 267.47,
+      "chg_1d_pct": -0.224
+     },
+     {
+      "symbol": "^RUT",
+      "last": 2694.65,
+      "chg_1d_pct": -0.25
+     },
+     {
+      "symbol": "^DJI",
+      "last": 50374.53,
+      "chg_1d_pct": -0.326
+     },
+     {
+      "symbol": "^GSPC",
+      "last": 7389.54,
+      "chg_1d_pct": -0.557
+     },
+     {
+      "symbol": "SPY",
+      "last": 735.9,
+      "chg_1d_pct": -0.585
+     },
+     {
+      "symbol": "QQQ",
+      "last": 674.47,
+      "chg_1d_pct": -0.935
+     },
+     {
+      "symbol": "^IXIC",
+      "last": 24943.25,
+      "chg_1d_pct": -0.968
+     }
+    ]
+   }
+  },
+  {
+   "agent_id": "macro_research",
+   "task": "宏观经济每日研究",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:54.985547+08:00",
+   "finished_at": "2026-12-28T23:59:54.985944+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "latest": [
+     {
+      "series": "CPIAUCSL",
+      "title": "Consumer Price Index for All Urban Consumers: All Items in U",
+      "value": 337.196,
+      "as_of": "2026-11-01"
+     },
+     {
+      "series": "CRYPTO_TOTAL_MCAP",
+      "title": "总市值",
+      "value": 1797379666549.693,
+      "as_of": "2026-12-28"
+     },
+     {
+      "series": "DCOILWTICO",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, O",
+      "value": 86.64,
+      "as_of": "2026-12-22"
+     },
+     {
+      "series": "DFEDTARU",
+      "title": "Federal Funds Target Range - Upper Limit",
+      "value": 4.25,
+      "as_of": "2026-12-28"
+     },
+     {
+      "series": "DGS10",
+      "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant",
+      "value": 5.02,
+      "as_of": "2026-12-22"
+     },
+     {
+      "series": "DGS2",
+      "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant ",
+      "value": 4.85,
+      "as_of": "2026-12-22"
+     },
+     {
+      "series": "DTWEXBGS",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799,
+      "as_of": "2026-12-18"
+     },
+     {
+      "series": "GOLD_PRICE_USD",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375,
+      "as_of": "2026-12-28"
+     },
+     {
+      "series": "T10YIE",
+      "title": "10-Year Breakeven Inflation Rate",
+      "value": 2.17,
+      "as_of": "2026-12-24"
+     },
+     {
+      "series": "UNRATE",
+      "title": "Unemployment Rate",
+      "value": 4.0,
+      "as_of": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "agent_id": "model_evaluation",
+   "task": "模型与预测评估",
+   "status": "ok",
+   "started_at": "2026-12-29T00:00:06.269930+08:00",
+   "finished_at": "2026-12-29T00:00:06.270261+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "by_model": [],
+    "total_predictions": 4,
+    "pending_evaluation": 4
+   }
+  },
+  {
+   "agent_id": "news_intelligence",
+   "task": "新闻情报汇总",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:58.405049+08:00",
+   "finished_at": "2026-12-28T23:59:58.409418+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "by_source_24h": {
+     "BBC Business": 48,
+     "The Guardian Business": 40,
+     "CNBC Top News": 30,
+     "Cointelegraph": 30,
+     "Federal Reserve": 20,
+     "CoinDesk": 15,
+     "MarketWatch": 15,
+     "ECB": 15
+    },
+    "headlines": [
+     {
+      "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+      "source": "MarketWatch",
+      "published_at": "2026-12-28 23:23:00+08:00"
+     },
+     {
+      "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+      "source": "MarketWatch",
+      "published_at": "2026-12-28 23:15:00+08:00"
+     },
+     {
+      "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+      "source": "MarketWatch",
+      "published_at": "2026-12-28 23:01:00+08:00"
+     },
+     {
+      "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
+      "source": "MarketWatch",
+      "published_at": "2026-12-28 23:00:00+08:00"
+     },
+     {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "published_at": "2026-12-28 23:00:00+08:00"
+     },
+     {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "source": "The Guardian Business",
+      "published_at": "2026-12-28 22:35:19+08:00"
+     },
+     {
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "source": "CNBC Top News",
+      "published_at": "2026-12-28 22:34:41+08:00"
+     },
+     {
+      "title": "Our top 10 things to watch in the stock market Monday",
+      "source": "CNBC Top News",
+      "published_at": "2026-12-28 22:33:30+08:00"
+     }
+    ]
+   }
+  },
+  {
+   "agent_id": "prediction_market",
+   "task": "Polymarket 每日研究",
+   "status": "ok",
+   "started_at": "2026-12-28T23:59:52.294882+08:00",
+   "finished_at": "2026-12-28T23:59:52.301203+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "top_markets": [
+     {
+      "question": "Will the U.S. invade Iran before 2027?",
+      "volume": 85907454.227055,
+      "liquidity": 380677.031918005,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "volume": 51403659.645877,
+      "liquidity": 1277489.06688,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Will China invade Taiwan by end of 2026?",
+      "volume": 50513007.989878,
+      "liquidity": 266633.772441002,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+      "volume": 45507548.47244,
+      "liquidity": 542552.961058,
+      "end_date": "2028-11-08 12:59:00+08:00"
+     },
+     {
+      "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+      "volume": 43438147.500052,
+      "liquidity": 2512533.73859,
+      "end_date": "2028-11-08 12:59:00+08:00"
+     },
+     {
+      "question": "Will the Iranian regime fall before 2027?",
+      "volume": 35356505.642326,
+      "liquidity": 663107.807064208,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Putin out as President of Russia by December 31, 2026?",
+      "volume": 31135064.243158,
+      "liquidity": 237191.675235191,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "volume": 24802886.894161,
+      "liquidity": 229488.451890014,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Trump out as President before 2027?",
+      "volume": 20428598.843284,
+      "liquidity": 353444.599611017,
+      "end_date": "2027-01-01 12:59:00+08:00"
+     },
+     {
+      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "volume": 16055935.211978,
+      "liquidity": 525707.17988848,
+      "end_date": "2028-11-08 12:59:00+08:00"
+     }
+    ],
+    "n_prices_tracked": 40,
+    "n_extreme_probs": 34
+   }
+  },
+  {
+   "agent_id": "quant_research",
+   "task": "量化研究进展",
+   "status": "ok",
+   "started_at": "2026-12-29T00:00:01.057232+08:00",
+   "finished_at": "2026-12-29T00:00:01.057904+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "recent_backtests": [
+     {
+      "strategy": "sma_cross",
+      "mode": "out_of_sample",
+      "period": {
+       "end": "2026-12-28 08:00:00+08:00",
+       "start": "2026-03-04 08:00:00+08:00",
+       "symbol": "BTCUSDT"
+      },
+      "metrics": {
+       "cagr": 0.0993,
+       "n_bars": 299,
+       "sharpe": 0.535,
+       "n_trades": 6,
+       "win_rate": 0.167,
+       "volatility": 0.2233,
+       "max_drawdown": 0.2223,
+       "total_return": 0.1189,
+       "benchmark_return": -0.3321
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "walk_forward",
+      "period": {
+       "folds": 4,
+       "symbol": "BTCUSDT"
+      },
+      "metrics": {
+       "folds": [
+        {
+         "cagr": 0.0979,
+         "fold": 1,
+         "n_bars": 249,
+         "sharpe": 0.508,
+         "n_trades": 5,
+         "win_rate": 0.2,
+         "volatility": 0.2406,
+         "max_drawdown": 0.1957,
+         "total_return": 0.0967,
+         "benchmark_return": 0.2063
+        },
+        {
+         "cagr": -0.16,
+         "fold": 2,
+         "n_bars": 249,
+         "sharpe": -0.742,
+         "n_trades": 9,
+         "win_rate": 0.222,
+         "volatility": 0.206,
+         "max_drawdown": 0.2483,
+         "total_return": -0.1583,
+         "benchmark_return": -0.334
+        },
+        {
+         "cagr": 0.0032,
+         "fold": 3,
+         "n_bars": 249,
+         "sharpe": 0.126,
+         "n_trades": 4,
+         "win_rate": 0.0,
+         "volatility": 0.2268,
+         "max_drawdown": 0.2223,
+         "total_return": 0.0031,
+         "benchmark_return": -0.3798
+        }
+       ]
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "in_sample",
+      "period": {
+       "end": "2026-03-03 08:00:00+08:00",
+       "start": "2024-04-03 08:00:00+08:00",
+       "symbol": "ETHUSDT"
+      },
+      "metrics": {
+       "cagr": 0.1441,
+       "n_bars": 699,
+       "sharpe": 0.567,
+       "n_trades": 12,
+       "win_rate": 0.25,
+       "volatility": 0.3358,
+       "max_drawdown": 0.2702,
+       "total_return": 0.4527,
+       "benchmark_return": -0.4011
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "out_of_sample",
+      "period": {
+       "end": "2026-12-28 08:00:00+08:00",
+       "start": "2026-03-04 08:00:00+08:00",
+       "symbol": "ETHUSDT"
+      },
+      "metrics": {
+       "cagr": 0.2842,
+       "n_bars": 299,
+       "sharpe": 0.99,
+       "n_trades": 4,
+       "win_rate": 0.25,
+       "volatility": 0.2949,
+       "max_drawdown": 0.1617,
+       "total_return": 0.3455,
+       "benchmark_return": -0.2765
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "walk_forward",
+      "period": {
+       "folds": 4,
+       "symbol": "ETHUSDT"
+      },
+      "metrics": {
+       "folds": [
+        {
+         "cagr": 0.5115,
+         "fold": 1,
+         "n_bars": 249,
+         "sharpe": 1.334,
+         "n_trades": 5,
+         "win_rate": 0.4,
+         "volatility": 0.3573,
+         "max_drawdown": 0.209,
+         "total_return": 0.5041,
+         "benchmark_return": 0.196
+        },
+        {
+         "cagr": -0.049,
+         "fold": 2,
+         "n_bars": 249,
+         "sharpe": 0.027,
+         "n_trades": 5,
+         "win_rate": 0.4,
+         "volatility": 0.3469,
+         "max_drawdown": 0.275,
+         "total_return": -0.0484,
+         "benchmark_return": -0.4631
+        },
+        {
+         "cagr": 0.1537,
+         "fold": 3,
+         "n_bars": 249,
+         "sharpe": 0.638,
+         "n_trades": 4,
+         "win_rate": 0.25,
+         "volatility": 0.2854,
+         "max_drawdown": 0.1448,
+         "total_return": 0.1518,
+         "benchmark_return": -0.3396
+        }
+       ]
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "in_sample",
+      "period": {
+       "end": "2025-06-27 08:00:00+08:00",
+       "start": "2021-12-28 08:00:00+08:00",
+       "symbol": "SPY"
+      },
+      "metrics": {
+       "cagr": 0.0152,
+       "n_bars": 877,
+       "sharpe": 0.189,
+       "n_trades": 19,
+       "win_rate": 0.211,
+       "volatility": 0.1152,
+       "max_drawdown": 0.1929,
+       "total_return": 0.0539,
+       "benchmark_return": 0.3554
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "out_of_sample",
+      "period": {
+       "end": "2026-12-28 08:00:00+08:00",
+       "start": "2025-06-30 08:00:00+08:00",
+       "symbol": "SPY"
+      },
+      "metrics": {
+       "cagr": 0.0892,
+       "n_bars": 376,
+       "sharpe": 0.833,
+       "n_trades": 4,
+       "win_rate": 0.25,
+       "volatility": 0.1098,
+       "max_drawdown": 0.0606,
+       "total_return": 0.1359,
+       "benchmark_return": 0.2112
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "walk_forward",
+      "period": {
+       "folds": 4,
+       "symbol": "SPY"
+      },
+      "metrics": {
+       "folds": [
+        {
+         "cagr": 0.2006,
+         "fold": 1,
+         "n_bars": 312,
+         "sharpe": 1.983,
+         "n_trades": 5,
+         "win_rate": 0.2,
+         "volatility": 0.0945,
+         "max_drawdown": 0.0588,
+         "total_return": 0.254,
+         "benchmark_return": 0.4017
+        },
+        {
+         "cagr": 0.083,
+         "fold": 2,
+         "n_bars": 312,
+         "sharpe": 0.747,
+         "n_trades": 7,
+         "win_rate": 0.286,
+         "volatility": 0.1157,
+         "max_drawdown": 0.1014,
+         "total_return": 0.1037,
+         "benchmark_return": 0.2304
+        },
+        {
+         "cagr": 0.0511,
+         "fold": 3,
+         "n_bars": 312,
+         "sharpe": 0.495,
+         "n_trades": 4,
+         "win_rate": 0.5,
+         "volatility": 0.1138,
+         "max_drawdown": 0.0606,
+         "total_return": 0.0636,
+         "benchmark_return": 0.123
+        }
+       ]
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "in_sample",
+      "period": {
+       "end": "2025-06-27 08:00:00+08:00",
+       "start": "2021-12-28 08:00:00+08:00",
+       "symbol": "QQQ"
+      },
+      "metrics": {
+       "cagr": -0.0025,
+       "n_bars": 877,
+       "sharpe": 0.057,
+       "n_trades": 17,
+       "win_rate": 0.176,
+       "volatility": 0.1472,
+       "max_drawdown": 0.2763,
+       "total_return": -0.0085,
+       "benchmark_return": 0.3962
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "out_of_sample",
+      "period": {
+       "end": "2026-12-28 08:00:00+08:00",
+       "start": "2025-06-30 08:00:00+08:00",
+       "symbol": "QQQ"
+      },
+      "metrics": {
+       "cagr": 0.0607,
+       "n_bars": 376,
+       "sharpe": 0.457,
+       "n_trades": 6,
+       "win_rate": 0.167,
+       "volatility": 0.1555,
+       "max_drawdown": 0.1228,
+       "total_return": 0.0919,
+       "benchmark_return": 0.232
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "walk_forward",
+      "period": {
+       "folds": 4,
+       "symbol": "QQQ"
+      },
+      "metrics": {
+       "folds": [
+        {
+         "cagr": 0.2525,
+         "fold": 1,
+         "n_bars": 312,
+         "sharpe": 1.715,
+         "n_trades": 7,
+         "win_rate": 0.143,
+         "volatility": 0.1368,
+         "max_drawdown": 0.0989,
+         "total_return": 0.3215,
+         "benchmark_return": 0.5738
+        },
+        {
+         "cagr": 0.0309,
+         "fold": 2,
+         "n_bars": 312,
+         "sharpe": 0.281,
+         "n_trades": 5,
+         "win_rate": 0.6,
+         "volatility": 0.1473,
+         "max_drawdown": 0.1534,
+         "total_return": 0.0384,
+         "benchmark_return": 0.2494
+        },
+        {
+         "cagr": 0.011,
+         "fold": 3,
+         "n_bars": 312,
+         "sharpe": 0.149,
+         "n_trades": 6,
+         "win_rate": 0.333,
+         "volatility": 0.1633,
+         "max_drawdown": 0.1228,
+         "total_return": 0.0137,
+         "benchmark_return": 0.1347
+        }
+       ]
+      }
+     },
+     {
+      "strategy": "sma_cross",
+      "mode": "in_sample",
+      "period": {
+       "end": "2026-03-03 08:00:00+08:00",
+       "start": "2024-04-03 08:00:00+08:00",
+       "symbol": "BTCUSDT"
+      },
+      "metrics": {
+       "cagr": -0.0008,
+       "n_bars": 699,
+       "sharpe": 0.123,
+       "n_trades": 14,
+       "win_rate": 0.214,
+       "volatility": 0.2535,
+       "max_drawdown": 0.3002,
+       "total_return": -0.0021,
+       "benchmark_return": 0.036
+      }
+     }
+    ]
+   }
+  },
+  {
+   "agent_id": "rd",
+   "task": "自主研究假设生成",
+   "status": "ok",
+   "started_at": "2026-12-29T00:00:08.872542+08:00",
+   "finished_at": "2026-12-29T00:00:08.888498+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "generated": {
+     "created": 0,
+     "total_templates": 3
+    },
+    "experiments_run": {
+     "ran": 0
+    },
+    "recent": [
+     {
+      "id": "funding_extreme_907fd2a2e3e2",
+      "question": "资金费率极端（|funding| > 0.05%）后 24h/7d 现货收益是否系统性偏离？",
+      "status": "completed"
+     },
+     {
+      "id": "vix_regime_b3b328aaf84f",
+      "question": "VIX > 25 的高波动状态下，次日股指收益分布是否显著不同？",
+      "status": "completed"
+     },
+     {
+      "id": "macro_revision_2d632af39b90",
+      "question": "宏观序列的初值（首个 vintage）与最终修订值的偏差是否有规律？",
+      "status": "completed"
+     }
+    ]
+   }
+  },
+  {
+   "agent_id": "risk_manager",
+   "task": "风险监督报告",
+   "status": "ok",
+   "started_at": "2026-12-29T00:00:03.640122+08:00",
+   "finished_at": "2026-12-29T00:00:03.647931+08:00",
+   "narrative": null,
+   "facts": {
+    "limits": {
+     "max_position_pct": 0.1,
+     "max_daily_loss_pct": 0.02,
+     "max_portfolio_drawdown_pct": 0.1,
+     "max_asset_exposure_pct": 0.25,
+     "max_trades_per_day": 20.0,
+     "max_leverage": 1.0,
+     "min_liquidity_usd": 10000.0
+    },
+    "kill_switch": {
+     "armed": false,
+     "triggered_at": null,
+     "reason": null
+    },
+    "recent_events": [],
+    "paper_portfolio": {
+     "nav": 99979.99,
+     "cash": 89979.99,
+     "exposure": 0.1,
+     "drawdown": 0.0
+    }
+   }
+  }
+ ]
+}
