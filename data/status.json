@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:37:16.601425+00:00",
+ "generated_at": "2026-12-28T15:38:20.131461+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -17,11 +17,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-28T23:36:15.291854+08:00"
+   "checked_at": "2026-12-28T23:38:08.524703+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-28T23:37:09.312684+08:00"
+   "checked_at": "2026-12-28T23:38:20.108530+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -33,6 +33,26 @@
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:38:20.123946+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:38:08.531088+08:00"
+  },
+  {
+   "kind": "system.backup",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:37:26.333864+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:37:25.226850+08:00"
   },
   {
    "kind": "collect.metals",
@@ -58,34 +78,14 @@
    "kind": "collect.polymarket",
    "status": "ok",
    "finished_at": "2026-12-28T23:35:03.676102+08:00"
-  },
-  {
-   "kind": "collect.fred",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:32:23.564723+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "error",
-   "finished_at": "2026-12-28T23:30:12.051603+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:23:36.377703+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:23:36.368596+08:00"
   }
  ],
  "row_counts": {
   "assets": 13,
   "market_bars": 15043,
   "macro_observations": 144171,
-  "polymarket_prices": 46277,
-  "news_items": 165,
+  "polymarket_prices": 46326,
+  "news_items": 213,
   "trades": 0,
   "predictions": 0
  }

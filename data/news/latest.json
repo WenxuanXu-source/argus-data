@@ -360,6 +360,15 @@
   "sentiment": null
  },
  {
+  "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+  "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "published_at": "2026-12-28T17:25:52+08:00",
+  "first_seen_at": "2026-12-28T23:37:21.989429+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
   "source": "CoinDesk",
@@ -375,6 +384,15 @@
   "published_at": "2026-12-28T16:33:45+08:00",
   "first_seen_at": "2026-12-28T22:46:44.926343+08:00",
   "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "published_at": "2026-12-28T16:29:23+08:00",
+  "first_seen_at": "2026-12-28T23:37:21.989429+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -429,24 +447,6 @@
   "published_at": "2026-12-28T14:00:01+08:00",
   "first_seen_at": "2026-12-28T22:46:20.945611+08:00",
   "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-  "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-  "source": "CoinDesk",
-  "published_at": "2026-12-28T13:31:28+08:00",
-  "first_seen_at": "2026-12-28T22:46:40.445196+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-  "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-  "source": "CoinDesk",
-  "published_at": "2026-12-28T13:08:50+08:00",
-  "first_seen_at": "2026-12-28T22:46:40.445196+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
