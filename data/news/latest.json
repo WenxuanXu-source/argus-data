@@ -1,11 +1,38 @@
 [
  {
+  "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+  "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-29T02:13:00+08:00",
+  "first_seen_at": "2026-12-29T02:37:03.152587+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
   "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
   "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
   "source": "The Guardian Business",
   "published_at": "2026-12-29T01:46:51+08:00",
   "first_seen_at": "2026-12-29T02:07:04.247478+08:00",
   "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+  "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-29T01:45:00+08:00",
+  "first_seen_at": "2026-12-29T02:07:06.635042+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+  "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-29T01:06:00+08:00",
+  "first_seen_at": "2026-12-29T02:07:06.635042+08:00",
+  "category": "financial",
   "sentiment": null
  },
  {
@@ -418,33 +445,6 @@
   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
   "published_at": "2026-12-28T17:25:52+08:00",
-  "first_seen_at": "2026-12-28T23:37:21.989429+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-  "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-  "source": "CoinDesk",
-  "published_at": "2026-12-28T16:35:30+08:00",
-  "first_seen_at": "2026-12-28T22:46:40.445196+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "China warns of crypto mining malware targeting AI developers",
-  "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-28T16:33:45+08:00",
-  "first_seen_at": "2026-12-28T22:46:44.926343+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "published_at": "2026-12-28T16:29:23+08:00",
   "first_seen_at": "2026-12-28T23:37:21.989429+08:00",
   "category": "economic",
   "sentiment": null
