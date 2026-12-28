@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:27:32.782868+00:00",
+ "generated_at": "2026-12-28T15:37:16.601425+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -12,23 +12,63 @@
    "checked_at": "2026-12-28T23:23:36.356564+08:00"
   },
   "fred": {
-   "status": "ok",
-   "checked_at": "2026-12-28T23:23:36.276907+08:00"
+   "status": "degraded",
+   "checked_at": "2026-12-28T23:32:23.546543+08:00"
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-28T23:23:36.358969+08:00"
+   "checked_at": "2026-12-28T23:36:15.291854+08:00"
   },
   "rss": {
-   "status": "ok",
-   "checked_at": "2026-12-28T23:23:36.362416+08:00"
+   "status": "degraded",
+   "checked_at": "2026-12-28T23:37:09.312684+08:00"
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-28T23:26:08.675995+08:00"
+   "checked_at": "2026-12-28T23:37:16.591749+08:00"
   }
  },
  "recent_tasks": [
+  {
+   "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.metals",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:37:16.596528+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:37:09.325110+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:36:15.300606+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "error",
+   "finished_at": "2026-12-28T23:35:48.336539+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:35:03.676102+08:00"
+  },
+  {
+   "kind": "collect.fred",
+   "status": "ok",
+   "finished_at": "2026-12-28T23:32:23.564723+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "error",
+   "finished_at": "2026-12-28T23:30:12.051603+08:00"
+  },
   {
    "kind": "system.storage",
    "status": "ok",
@@ -38,54 +78,14 @@
    "kind": "system.quality",
    "status": "ok",
    "finished_at": "2026-12-28T23:23:36.368596+08:00"
-  },
-  {
-   "kind": "collect.metals",
-   "status": "error",
-   "finished_at": "2026-12-28T23:23:36.268092+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:23:34.841673+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:22:44.406687+08:00"
-  },
-  {
-   "kind": "collect.coingecko",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:19:58.251185+08:00"
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:19:56.591526+08:00"
-  },
-  {
-   "kind": "collect.crypto_klines",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:19:13.723731+08:00"
-  },
-  {
-   "kind": "collect.equity",
-   "status": "ok",
-   "finished_at": "2026-12-28T23:18:51.200313+08:00"
-  },
-  {
-   "kind": "collect.fred",
-   "status": "running",
-   "finished_at": null
   }
  ],
  "row_counts": {
   "assets": 13,
   "market_bars": 15043,
   "macro_observations": 144171,
-  "polymarket_prices": 43197,
-  "news_items": 164,
+  "polymarket_prices": 46277,
+  "news_items": 165,
   "trades": 0,
   "predictions": 0
  }
