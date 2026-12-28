@@ -1,0 +1,52 @@
+[
+ {
+  "symbol": "BNBUSDT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 457.6,
+  "last_volume": 46591.484,
+  "source": "binance",
+  "change_1d_pct": -1.443,
+  "change_7d_pct": 3.6701
+ },
+ {
+  "symbol": "BTCUSDT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 48534.29,
+  "last_volume": 11928.96748,
+  "source": "binance",
+  "change_1d_pct": -1.5176,
+  "change_7d_pct": 7.7402
+ },
+ {
+  "symbol": "ETHUSDT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 1539.01,
+  "last_volume": 176480.4647,
+  "source": "binance",
+  "change_1d_pct": -2.5308,
+  "change_7d_pct": 3.4656
+ },
+ {
+  "symbol": "SOLUSDT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 58.93,
+  "last_volume": 1249118.466,
+  "source": "binance",
+  "change_1d_pct": -1.4384,
+  "change_7d_pct": 1.5509
+ },
+ {
+  "symbol": "XRPUSDT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 0.7631,
+  "last_volume": 59190555.3,
+  "source": "binance",
+  "change_1d_pct": -3.3439,
+  "change_7d_pct": 1.1532
+ }
+]

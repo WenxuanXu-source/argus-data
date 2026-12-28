@@ -1,0 +1,218 @@
+[
+ {
+  "series_id": "DFEDTARU",
+  "title": "Federal Funds Target Range - Upper Limit",
+  "units": "Percent",
+  "obs_date": "2026-12-28",
+  "value": 4.25,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS1MO",
+  "title": "Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 4.34,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS3MO",
+  "title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 4.45,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS2",
+  "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 4.85,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS5",
+  "title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 4.86,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS10",
+  "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 5.02,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DGS30",
+  "title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
+  "units": "Percent",
+  "obs_date": "2026-12-22",
+  "value": 5.41,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "T10YIE",
+  "title": "10-Year Breakeven Inflation Rate",
+  "units": "Percent",
+  "obs_date": "2026-12-24",
+  "value": 2.17,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "CPIAUCSL",
+  "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+  "units": "Index 1982-1984=100",
+  "obs_date": "2026-11-01",
+  "value": 337.196,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "CPILFESL",
+  "title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average",
+  "units": "Index 1982-1984=100",
+  "obs_date": "2026-11-01",
+  "value": 340.732,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "PCEPI",
+  "title": "Personal Consumption Expenditures: Chain-type Price Index",
+  "units": "Index 2017=100",
+  "obs_date": "2026-11-01",
+  "value": 132.847,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "PCEPILFE",
+  "title": "Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index)",
+  "units": "Index 2017=100",
+  "obs_date": "2026-11-01",
+  "value": 131.71,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "PPIACO",
+  "title": "Producer Price Index by Commodity: All Commodities",
+  "units": "Index 1982=100",
+  "obs_date": "2026-11-01",
+  "value": 290.869,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "UNRATE",
+  "title": "Unemployment Rate",
+  "units": "Percent",
+  "obs_date": "2026-11-01",
+  "value": 4.0,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "PAYEMS",
+  "title": "All Employees, Total Nonfarm",
+  "units": "Thousands of Persons",
+  "obs_date": "2026-11-01",
+  "value": 159209.0,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "IC4WSA",
+  "title": "4-Week Moving Average of Initial Claims",
+  "units": "Number",
+  "obs_date": "2026-12-19",
+  "value": 184500.0,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "GDP",
+  "title": "Gross Domestic Product",
+  "units": "Billions of Dollars",
+  "obs_date": "2026-07-01",
+  "value": 33067.806,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "GDPC1",
+  "title": "Real Gross Domestic Product",
+  "units": "Billions of Chained 2017 Dollars",
+  "obs_date": "2026-07-01",
+  "value": 24663.36,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DTWEXBGS",
+  "title": "Nominal Broad U.S. Dollar Index",
+  "units": "Index Jan 2006=100",
+  "obs_date": "2026-12-18",
+  "value": 125.8799,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DCOILWTICO",
+  "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+  "units": "Dollars per Barrel",
+  "obs_date": "2026-12-22",
+  "value": 86.64,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "SP500",
+  "title": "S&P 500",
+  "units": "Index",
+  "obs_date": "2026-12-23",
+  "value": 7378.44,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "NASDAQCOM",
+  "title": "NASDAQ Composite",
+  "units": "Index Feb 5, 1971=100",
+  "obs_date": "2026-12-24",
+  "value": 25187.15,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "DJIA",
+  "title": "Dow Jones Industrial Average",
+  "units": "Index",
+  "obs_date": "2026-12-24",
+  "value": 50539.15,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "VIXCLS",
+  "title": "CBOE Volatility Index: VIX",
+  "units": "Index",
+  "obs_date": "2026-12-24",
+  "value": 14.82,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "GOLD_PRICE_USD",
+  "title": "Gold Futures Price (COMEX GC=F)",
+  "units": "USD per troy ounce",
+  "obs_date": "2026-12-28",
+  "value": 3607.699951171875,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "CRYPTO_TOTAL_MCAP",
+  "title": "总市值",
+  "units": "usd",
+  "obs_date": "2026-12-28",
+  "value": 1797379666549.693,
+  "vintage_date": "2026-12-28"
+ },
+ {
+  "series_id": "BTC_DOMINANCE",
+  "title": "BTC 市占率",
+  "units": "pct",
+  "obs_date": "2026-12-28",
+  "value": 54.37678349049543,
+  "vintage_date": "2026-12-28"
+ }
+]

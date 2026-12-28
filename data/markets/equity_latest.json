@@ -1,0 +1,82 @@
+[
+ {
+  "symbol": "IWM",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 267.4700012207031,
+  "last_volume": 1870969.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.2238,
+  "change_7d_pct": 3.454
+ },
+ {
+  "symbol": "QQQ",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 674.4749755859375,
+  "last_volume": 5135189.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.9349,
+  "change_7d_pct": 5.7458
+ },
+ {
+  "symbol": "SPY",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 735.9000244140625,
+  "last_volume": 4472332.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.5849,
+  "change_7d_pct": 6.0546
+ },
+ {
+  "symbol": "^DJI",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 50374.53125,
+  "last_volume": 50421611.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.3257,
+  "change_7d_pct": 5.13
+ },
+ {
+  "symbol": "^GSPC",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 7389.5400390625,
+  "last_volume": 213209441.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.557,
+  "change_7d_pct": 5.9572
+ },
+ {
+  "symbol": "^IXIC",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 24943.24609375,
+  "last_volume": 2245036000.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.9684,
+  "change_7d_pct": 6.3746
+ },
+ {
+  "symbol": "^RUT",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 2694.65087890625,
+  "last_volume": 0.0,
+  "source": "yfinance",
+  "change_1d_pct": -0.2498,
+  "change_7d_pct": 3.3713
+ },
+ {
+  "symbol": "^VIX",
+  "asset_class": null,
+  "last_ts": "2026-12-28T08:00:00+08:00",
+  "last_close": 16.989999771118164,
+  "last_volume": 0.0,
+  "source": "yfinance",
+  "change_1d_pct": 14.6424,
+  "change_7d_pct": -28.5234
+ }
+]
