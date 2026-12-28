@@ -203,16 +203,16 @@
   "series_id": "CRYPTO_TOTAL_MCAP",
   "title": "总市值",
   "units": "usd",
-  "obs_date": "2026-12-28",
-  "value": 1797379666549.693,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 1788729310265.45,
+  "vintage_date": "2026-12-29"
  },
  {
   "series_id": "BTC_DOMINANCE",
   "title": "BTC 市占率",
   "units": "pct",
-  "obs_date": "2026-12-28",
-  "value": 54.37678349049543,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 54.41344254167907,
+  "vintage_date": "2026-12-29"
  }
 ]

@@ -26,7 +26,7 @@
   {
    "model_id": "momentum_logistic",
    "version": "v2026-12-28",
-   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "trained_at": "2026-12-29T00:08:21.853246+08:00",
    "train_window": {
     "symbol": "BTCUSDT",
     "n_total": 968,
@@ -39,7 +39,7 @@
   {
    "model_id": "ar1_macro",
    "version": "v2026-12-28",
-   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "trained_at": "2026-12-29T00:08:21.853246+08:00",
    "train_window": {
     "n": 250,
     "end": "2026-12-22",
@@ -50,7 +50,7 @@
   {
    "model_id": "polymarket_shrunk",
    "version": "v2026-12-28",
-   "trained_at": "2026-12-29T00:02:21.604906+08:00",
+   "trained_at": "2026-12-29T00:08:21.853246+08:00",
    "train_window": {
     "n_markets": 10
    },

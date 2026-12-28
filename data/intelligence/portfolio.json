@@ -12,6 +12,19 @@
    "weights": {
     "ETHUSDT": 0.1
    }
+  },
+  {
+   "ts": "2026-12-29T00:08:22+08:00",
+   "nav": 99959.99,
+   "cash": 79961.99,
+   "exposure": 0.2001,
+   "drawdown": 0.0002,
+   "volatility": null,
+   "sharpe": null,
+   "weights": {
+    "QQQ": 0.1,
+    "ETHUSDT": 0.1
+   }
   }
  ],
  "positions": [
@@ -19,9 +32,24 @@
    "symbol": "ETHUSDT",
    "qty": 6.497683575805225,
    "avg_cost": 1539.779505
+  },
+  {
+   "symbol": "QQQ",
+   "qty": 14.823380943547127,
+   "avg_cost": 674.8122130737304
   }
  ],
  "trades": [
+  {
+   "ts": "2026-12-29T00:08:22.111169+08:00",
+   "symbol": "QQQ",
+   "side": "buy",
+   "qty": 14.823380943547127,
+   "price": 674.8122130737304,
+   "fee": 10.002998499749998,
+   "realized_pnl": null,
+   "rationale": "momentum rank score=0.0379"
+  },
   {
    "ts": "2026-12-28T23:58:55.055211+08:00",
    "symbol": "ETHUSDT",
