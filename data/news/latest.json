@@ -1,11 +1,29 @@
 [
  {
+  "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+  "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+  "source": "CoinDesk",
+  "published_at": "2026-12-29T23:36:05+08:00",
+  "first_seen_at": "2026-12-30T00:03:15.324022+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
   "source": "The Guardian Business",
   "published_at": "2026-12-29T23:15:20+08:00",
   "first_seen_at": "2026-12-29T23:33:15.981562+08:00",
   "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+  "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-29T23:13:00+08:00",
+  "first_seen_at": "2026-12-29T23:33:19.867318+08:00",
+  "category": "financial",
   "sentiment": null
  },
  {
@@ -429,24 +447,6 @@
   "published_at": "2026-12-29T13:10:02+08:00",
   "first_seen_at": "2026-12-29T22:31:09.113747+08:00",
   "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
-  "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T13:00:41+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty",
-  "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T13:00:41+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
   "sentiment": null
  }
 ]
