@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:03:13.169423+00:00",
+ "generated_at": "2026-12-29T20:33:13.184152+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -17,11 +17,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T03:33:33.423602+08:00"
+   "checked_at": "2026-12-30T04:03:30.654604+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T03:33:17.610396+08:00"
+   "checked_at": "2026-12-30T04:03:16.569191+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -30,12 +30,17 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
+   "kind": "system.storage",
    "status": "running",
    "finished_at": null
   },
   {
    "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.quality",
    "status": "running",
    "finished_at": null
   },
@@ -50,42 +55,37 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T03:48:13.166567+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_klines",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T03:33:13.220336+08:00"
+   "finished_at": "2026-12-30T04:18:13.175917+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T03:33:13.239672+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T03:33:13.289035+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T03:33:13.243526+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2026-12-30T03:33:19.877618+08:00"
+   "finished_at": "2026-12-30T04:03:13.188543+08:00"
   }
  ],
  "row_counts": {
   "assets": 25,
   "market_bars": 15048,
   "macro_observations": 144177,
-  "polymarket_prices": 127678,
-  "news_items": 306,
+  "polymarket_prices": 134328,
+  "news_items": 307,
   "trades": 2,
   "predictions": 46
  }
