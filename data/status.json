@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-29T10:53:46.083681+00:00",
+ "generated_at": "2026-12-29T11:23:46.066058+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
    "status": "ok",
-   "checked_at": "2026-12-29T17:56:32.125333+08:00"
+   "checked_at": "2026-12-29T18:53:46.190937+08:00"
   },
   "coingecko": {
-   "status": "ok",
-   "checked_at": "2026-12-29T17:56:32.127788+08:00"
+   "status": "down",
+   "checked_at": "2026-12-29T18:53:51.181041+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2026-12-29T17:56:32.055740+08:00"
+   "checked_at": "2026-12-29T18:53:46.101935+08:00"
   },
   "polymarket_gamma": {
    "status": "down",
-   "checked_at": "2026-12-29T17:56:32.129937+08:00"
+   "checked_at": "2026-12-29T18:53:46.198633+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-29T18:23:53.884235+08:00"
+   "checked_at": "2026-12-29T18:53:54.589327+08:00"
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-29T17:56:32.122730+08:00"
+   "checked_at": "2026-12-29T18:53:46.183309+08:00"
   }
  },
  "recent_tasks": [
@@ -40,44 +40,44 @@
    "finished_at": null
   },
   {
-   "kind": "collect.coingecko",
+   "kind": "collect.polymarket",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-29T18:24:25.857896+08:00"
-  },
-  {
-   "kind": "collect.news",
+   "kind": "system.storage",
    "status": "ok",
-   "finished_at": "2026-12-29T18:23:53.896302+08:00"
+   "finished_at": "2026-12-29T18:53:46.209738+08:00"
+  },
+  {
+   "kind": "risk.daily_check",
+   "status": "ok",
+   "finished_at": "2026-12-29T18:53:46.156255+08:00"
   },
   {
    "kind": "collect.polymarket",
    "status": "error",
-   "finished_at": "2026-12-29T18:23:50.278246+08:00"
+   "finished_at": "2026-12-29T18:53:51.233593+08:00"
   },
   {
-   "kind": "system.backup",
+   "kind": "system.quality",
    "status": "ok",
-   "finished_at": "2026-12-29T17:57:58.924091+08:00"
+   "finished_at": "2026-12-29T18:53:46.211215+08:00"
   },
   {
    "kind": "system.publish",
    "status": "error",
-   "finished_at": "2026-12-29T17:57:58.901187+08:00"
+   "finished_at": "2026-12-29T18:54:26.348580+08:00"
   },
   {
-   "kind": "aie.daily_brief",
+   "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-29T17:57:19.443162+08:00"
+   "finished_at": "2026-12-29T18:53:54.594365+08:00"
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "ok",
+   "finished_at": "2026-12-29T18:53:51.186582+08:00"
   }
  ],
  "row_counts": {
