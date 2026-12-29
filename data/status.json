@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:23:46.066058+00:00",
+ "generated_at": "2026-12-29T11:53:49.408702+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,7 +21,7 @@
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-29T18:53:54.589327+08:00"
+   "checked_at": "2026-12-29T19:23:53.807882+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -30,6 +30,11 @@
  },
  "recent_tasks": [
   {
+   "kind": "system.quality",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
@@ -43,41 +48,36 @@
    "kind": "collect.polymarket",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.publish",
+   "status": "error",
+   "finished_at": "2026-12-29T19:24:26.062544+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-29T19:23:53.811904+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "error",
+   "finished_at": "2026-12-29T19:23:50.474658+08:00"
   },
   {
    "kind": "system.storage",
    "status": "ok",
    "finished_at": "2026-12-29T18:53:46.209738+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2026-12-29T18:53:46.156255+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "error",
-   "finished_at": "2026-12-29T18:53:51.233593+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-29T18:53:46.211215+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-29T18:54:26.348580+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2026-12-29T18:53:54.594365+08:00"
-  },
-  {
-   "kind": "collect.coingecko",
-   "status": "ok",
-   "finished_at": "2026-12-29T18:53:51.186582+08:00"
   }
  ],
  "row_counts": {
