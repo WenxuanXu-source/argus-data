@@ -1,5 +1,32 @@
 [
  {
+  "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+  "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T06:12:43+08:00",
+  "first_seen_at": "2026-12-30T06:33:15.642972+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+  "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T06:09:54+08:00",
+  "first_seen_at": "2026-12-30T06:33:15.642972+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+  "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T05:59:45+08:00",
+  "first_seen_at": "2026-12-30T06:33:15.642972+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -420,33 +447,6 @@
   "published_at": "2026-12-29T19:27:12+08:00",
   "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-  "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-  "source": "CoinDesk",
-  "published_at": "2026-12-29T19:15:28+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.113747+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
-  "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T19:15:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
-  "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T19:15:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
   "sentiment": null
  }
 ]
