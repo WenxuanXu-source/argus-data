@@ -1,6 +1,6 @@
 {
  "brief_date": "2026-12-29",
- "created_at": "2026-12-29T01:03:32.785814+08:00",
+ "created_at": "2026-12-29T17:57:13.858176+08:00",
  "narrative": null,
  "sections": {
   "2_market_overview": [
@@ -59,10 +59,10 @@
    "recent_risk_events": []
   },
   "11_self_reflection": {
-   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：collect.news, collect.polymarket。；数据源异常：rss。",
+   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：collect.metals, collect.news, collect.polymarket。；数据源异常：polymarket_gamma。",
    "warnings": [
-    "出错任务类型：collect.news, collect.polymarket。",
-    "数据源异常：rss。"
+    "出错任务类型：collect.metals, collect.news, collect.polymarket。",
+    "数据源异常：polymarket_gamma。"
    ],
    "narrative": null
   },
@@ -94,21 +94,28 @@
    }
   ],
   "8_portfolio_review": {
-   "ts": "2026-12-29T00:08:22+08:00",
+   "ts": "2026-12-29T17:56:32+08:00",
    "nav": 99959.99,
    "cash": 79961.99,
-   "sharpe": null,
+   "sharpe": -15.868,
    "drawdown": 0.0002,
    "exposure": 0.2001,
    "total_trades": 2
   },
   "1_executive_summary": {
    "stats": {
-    "news_24h": 217,
-    "events_today": 52,
-    "predictions_open": 32
+    "news_24h": 223,
+    "events_today": 55,
+    "predictions_open": 46
    },
    "top_events": [
+    {
+     "kind": "news_event",
+     "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+     "category": "geopolitical",
+     "importance": 3.0,
+     "detected_at": "2026-12-29T01:07:39.951781+08:00"
+    },
     {
      "kind": "news_event",
      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
@@ -125,13 +132,6 @@
     },
     {
      "kind": "news_event",
-     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-     "category": "monetary_policy",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:01:57.189105+08:00"
-    },
-    {
-     "kind": "news_event",
      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
      "category": "crypto_event",
      "importance": 3.0,
@@ -139,14 +139,62 @@
     },
     {
      "kind": "news_event",
-     "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-     "category": "crypto_event",
+     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+     "category": "monetary_policy",
      "importance": 3.0,
      "detected_at": "2026-12-29T01:01:57.189105+08:00"
     }
    ]
   },
   "4_news_intelligence": [
+   {
+    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+    "source": "MarketWatch",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T02:13:00+08:00"
+   },
+   {
+    "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "source": "The Guardian Business",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T01:46:51+08:00"
+   },
+   {
+    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "source": "MarketWatch",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T01:45:00+08:00"
+   },
+   {
+    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "source": "MarketWatch",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T01:06:00+08:00"
+   },
+   {
+    "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+    "title": "The retirement cost families aren’t talking about",
+    "source": "MarketWatch",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T00:55:00+08:00"
+   },
+   {
+    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "source": "Cointelegraph",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-29T00:43:29+08:00"
+   },
    {
     "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -178,54 +226,6 @@
     "sentiment": null,
     "importance": 0,
     "published_at": "2026-12-28T23:15:00+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-    "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T23:01:00+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T23:00:00+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-    "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T23:00:00+08:00"
-   },
-   {
-    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-    "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-    "source": "The Guardian Business",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T22:35:19+08:00"
-   },
-   {
-    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "source": "CNBC Top News",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T22:34:41+08:00"
-   },
-   {
-    "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
-    "title": "Our top 10 things to watch in the stock market Monday",
-    "source": "CNBC Top News",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-28T22:33:30+08:00"
    }
   ],
   "7_argus_predictions": {
@@ -235,23 +235,23 @@
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.080457+08:00",
+     "expires_at": "2027-03-29T17:56:32.664141+08:00",
      "probability": 0.0523
     },
     {
-     "symbol": "0x80ebf0a88a44bf737d",
+     "symbol": "0x74dba1ce1ae9dd5354",
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.088135+08:00",
-     "probability": 0.0923
+     "expires_at": "2027-03-29T17:56:32.669820+08:00",
+     "probability": 0.2682
     },
     {
      "symbol": "SPY",
      "horizon": "5d",
      "model_id": "momentum_logistic",
      "direction": "up",
-     "expires_at": "2027-01-03T00:08:21.958204+08:00",
+     "expires_at": "2027-01-03T17:56:32.474149+08:00",
      "probability": 0.6323
     },
     {
@@ -259,15 +259,15 @@
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.077654+08:00",
-     "probability": 0.0523
+     "expires_at": "2027-03-29T17:56:32.661959+08:00",
+     "probability": 0.0527
     },
     {
      "symbol": "0x29283b56d3eec6d1d8",
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.083095+08:00",
+     "expires_at": "2027-03-29T17:56:32.665896+08:00",
      "probability": 0.0514
     },
     {
@@ -275,7 +275,7 @@
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.085673+08:00",
+     "expires_at": "2027-03-29T17:56:32.667751+08:00",
      "probability": 0.0531
     },
     {
@@ -283,7 +283,7 @@
      "horizon": "7d",
      "model_id": "momentum_logistic",
      "direction": "up",
-     "expires_at": "2027-01-05T00:08:21.860317+08:00",
+     "expires_at": "2027-01-05T17:56:32.322418+08:00",
      "probability": 0.5693
     },
     {
@@ -291,7 +291,7 @@
      "horizon": "7d",
      "model_id": "momentum_logistic",
      "direction": "up",
-     "expires_at": "2027-01-05T00:08:21.907859+08:00",
+     "expires_at": "2027-01-05T17:56:32.392630+08:00",
      "probability": 0.6148
     },
     {
@@ -299,16 +299,16 @@
      "horizon": "30d",
      "model_id": "ar1_macro",
      "direction": "down",
-     "expires_at": "2027-02-09T00:08:21.966986+08:00",
+     "expires_at": "2027-02-09T17:56:32.490468+08:00",
      "probability": null
     },
     {
-     "symbol": "0x50642b28be893e8752",
+     "symbol": "0x80ebf0a88a44bf737d",
      "horizon": "market_close",
      "model_id": "polymarket_shrunk",
      "direction": null,
-     "expires_at": "2027-03-29T00:08:22.090399+08:00",
-     "probability": 0.8465
+     "expires_at": "2027-03-29T17:56:32.671689+08:00",
+     "probability": 0.0896
     }
    ],
    "expiring_within_3d": 0
@@ -453,6 +453,25 @@
    ]
   },
   "6_cross_market_analysis": [
+   {
+    "dst": "asset:^IXIC",
+    "src": "asset:BTCUSDT",
+    "status": "hypothesis",
+    "evidence": {
+     "note": "statistical association only; not causal",
+     "pair": [
+      "BTCUSDT",
+      "^IXIC"
+     ],
+     "delta": -0.368,
+     "n_prior": 30,
+     "n_recent": 30,
+     "rho_prior_30d": 0.707,
+     "rho_recent_30d": 0.339
+    },
+    "relation": "correlates_with",
+    "confidence": 0.339
+   },
    {
     "dst": "asset:^IXIC",
     "src": "asset:BTCUSDT",

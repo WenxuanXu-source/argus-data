@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-28T17:05:04.947825+00:00",
+ "generated_at": "2026-12-29T09:57:21.882278+00:00",
  "events": [
+  {
+   "event_key": "d66f6fb074896c49ebed1a1c",
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2026-12-29T17:57:04.739270+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "9cbe6380b936b39857d58e5c",
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2026-12-29T17:57:04.739270+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "55b92510743944cedde415e3",
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "researching",
+   "detected_at": "2026-12-29T01:07:39.951781+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
   {
    "event_key": "5f4d944753626d13e96df110",
    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -20,46 +56,10 @@
    "kind": "news_event",
    "importance": 3.0,
    "confidence": 0.6,
-   "status": "open",
+   "status": "researching",
    "detected_at": "2026-12-29T01:02:58.015018+08:00",
    "related_assets": [],
    "source": "CoinDesk"
-  },
-  {
-   "event_key": "689a814bebc463af7df10104",
-   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-29T01:01:57.189105+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "5e5d9425658fee96fc34f816",
-   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-29T01:01:57.189105+08:00",
-   "related_assets": [],
-   "source": "CNBC Top News"
-  },
-  {
-   "event_key": "6b73b8c5577fe7554f0c2de0",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "category": "monetary_policy",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-29T01:01:57.189105+08:00",
-   "related_assets": [],
-   "source": "CNBC Top News"
   },
   {
    "event_key": "cfb8f780d70b99d366f28074",
@@ -542,16 +542,16 @@
    "source": "Cointelegraph"
   },
   {
-   "event_key": "1fb09897cb5a3bda47098b37",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "category": "regulatory",
+   "event_key": "10cc8a9f9a3313ed558d223d",
+   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "category": "crypto_event",
    "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "researching",
    "detected_at": "2026-12-29T01:01:57.189105+08:00",
    "related_assets": [],
-   "source": "MarketWatch"
+   "source": "CoinDesk"
   },
   {
    "event_key": "67a1e019747ddc951e379e1e",
@@ -578,16 +578,16 @@
    "source": "Cointelegraph"
   },
   {
-   "event_key": "5fc9b09477dfbae7380cb19c",
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "category": "crypto_event",
+   "event_key": "1fb09897cb5a3bda47098b37",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "category": "regulatory",
    "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "researching",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
    "detected_at": "2026-12-29T01:01:57.189105+08:00",
    "related_assets": [],
-   "source": "Cointelegraph"
+   "source": "MarketWatch"
   },
   {
    "event_key": "aa9463f903e481d24475de5b",
@@ -602,8 +602,8 @@
    "source": "BBC Business"
   },
   {
-   "event_key": "10cc8a9f9a3313ed558d223d",
-   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "event_key": "5fc9b09477dfbae7380cb19c",
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "category": "crypto_event",
    "kind": "news_event",
    "importance": 3.0,
@@ -611,7 +611,7 @@
    "status": "researching",
    "detected_at": "2026-12-29T01:01:57.189105+08:00",
    "related_assets": [],
-   "source": "CoinDesk"
+   "source": "Cointelegraph"
   },
   {
    "event_key": "ed8c8ba30a6e1ed75d4260d7",
@@ -624,24 +624,60 @@
    "detected_at": "2026-12-29T01:01:57.189105+08:00",
    "related_assets": [],
    "source": "MarketWatch"
+  },
+  {
+   "event_key": "689a814bebc463af7df10104",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2026-12-29T01:01:57.189105+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "5e5d9425658fee96fc34f816",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2026-12-29T01:01:57.189105+08:00",
+   "related_assets": [],
+   "source": "CNBC Top News"
+  },
+  {
+   "event_key": "6b73b8c5577fe7554f0c2de0",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2026-12-29T01:01:57.189105+08:00",
+   "related_assets": [],
+   "source": "CNBC Top News"
   }
  ],
  "research_plans": [
   {
-   "plan_id": "plan_35676b2664ec27e0",
-   "question": "事件「Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_c0c5f5eba4d0588c",
+   "question": "事件「Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 3.0,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2026-12-29T17:57:08.258874+08:00"
   },
   {
-   "plan_id": "plan_417afe3a3e3c0857",
-   "question": "事件「Strategy pauses Bitcoin purchases, buys back $243M in STRC shares」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_01869c929e4e3879",
+   "question": "事件「Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 3.0,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2026-12-29T17:57:08.258874+08:00"
   },
   {
    "plan_id": "plan_bc97a19987498a1e",
@@ -684,8 +720,8 @@
    "created_at": "2026-12-29T01:01:59.174308+08:00"
   },
   {
-   "plan_id": "plan_2ee1d75c83bd1df1",
-   "question": "事件「No ‘Merry Christmas’ for crypto as holiday hacks hit record high」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_35676b2664ec27e0",
+   "question": "事件「Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 3.0,
    "status": "proposed",
@@ -730,9 +766,110 @@
    "priority": 3.0,
    "status": "proposed",
    "created_at": "2026-12-29T01:01:59.174308+08:00"
+  },
+  {
+   "plan_id": "plan_2ee1d75c83bd1df1",
+   "question": "事件「No ‘Merry Christmas’ for crypto as holiday hacks hit record high」对 相关市场 的实际影响是否与事前判断一致？",
+   "origin": "event",
+   "priority": 3.0,
+   "status": "proposed",
+   "created_at": "2026-12-29T01:01:59.174308+08:00"
+  },
+  {
+   "plan_id": "plan_417afe3a3e3c0857",
+   "question": "事件「Strategy pauses Bitcoin purchases, buys back $243M in STRC shares」对 相关市场 的实际影响是否与事前判断一致？",
+   "origin": "event",
+   "priority": 3.0,
+   "status": "proposed",
+   "created_at": "2026-12-29T01:01:59.174308+08:00"
   }
  ],
  "reflections": [
+  {
+   "period": "2026-12-29",
+   "kind": "daily",
+   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：collect.metals, collect.news, collect.polymarket。；数据源异常：polymarket_gamma。",
+   "narrative": null,
+   "findings": [
+    {
+     "area": "information_intake",
+     "evidence": {
+      "news_24h": 223,
+      "events_24h": 55,
+      "max_importance": 3.0
+     },
+     "severity": "info",
+     "observation": "24h 内采集新闻 223 条，检测到事件 55 个（最高重要性 3.0）。"
+    },
+    {
+     "area": "task_completion",
+     "evidence": {
+      "ok": 102,
+      "error": 5,
+      "running": 2
+     },
+     "severity": "info",
+     "observation": "24h 任务 109 个：{\"error\": 5, \"running\": 2, \"ok\": 102}；错误率 4.6%。"
+    },
+    {
+     "area": "task_errors",
+     "evidence": {
+      "kinds": [
+       "collect.metals",
+       "collect.news",
+       "collect.polymarket"
+      ]
+     },
+     "severity": "warning",
+     "observation": "出错任务类型：collect.metals, collect.news, collect.polymarket。"
+    },
+    {
+     "area": "agent_runs",
+     "evidence": {
+      "ok": 33
+     },
+     "severity": "info",
+     "observation": "24h Agent 运行：{\"ok\": 33}。"
+    },
+    {
+     "area": "prediction_accuracy",
+     "evidence": {
+      "total": 46,
+      "expired": 0,
+      "evaluated": 0
+     },
+     "severity": "info",
+     "observation": "预测共 46 条（已到期 0，3 日内到期 0），已评估 0 条——样本不足 5 条，暂不做准确性结论（不虚构）。"
+    },
+    {
+     "area": "data_quality",
+     "evidence": {
+      "health": {
+       "rss": "ok",
+       "fred": "ok",
+       "binance": "ok",
+       "yfinance": "ok",
+       "coingecko": "ok",
+       "polymarket_gamma": "down"
+      },
+      "unhealthy": [
+       "polymarket_gamma"
+      ]
+     },
+     "severity": "warning",
+     "observation": "数据源异常：polymarket_gamma。"
+    },
+    {
+     "area": "research_queue",
+     "evidence": {
+      "proposed_plans": 15
+     },
+     "severity": "info",
+     "observation": "待处理研究计划 15 项。"
+    }
+   ],
+   "created_at": "2026-12-29T17:57:08.269339+08:00"
+  },
   {
    "period": "2026-12-29",
    "kind": "daily",
@@ -824,9 +961,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -837,9 +974,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -850,9 +987,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -863,9 +1000,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -876,9 +1013,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -889,9 +1026,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -902,9 +1039,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -915,9 +1052,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -928,9 +1065,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -941,9 +1078,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -954,9 +1091,9 @@
    "period": "2026-12-29",
    "score": 100.0,
    "metrics": {
-    "ok": 2,
+    "ok": 3,
     "error": 0,
-    "runs_7d": 2,
+    "runs_7d": 3,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -982,10 +1119,55 @@
     "rho_prior_30d": 0.707,
     "rho_recent_30d": 0.339
    },
+   "created_at": "2026-12-29T17:57:08.219806+08:00"
+  },
+  {
+   "src": "asset:BTCUSDT",
+   "relation": "correlates_with",
+   "dst": "asset:^IXIC",
+   "confidence": 0.339,
+   "status": "hypothesis",
+   "evidence": {
+    "note": "statistical association only; not causal",
+    "pair": [
+     "BTCUSDT",
+     "^IXIC"
+    ],
+    "delta": -0.368,
+    "n_prior": 30,
+    "n_recent": 30,
+    "rho_prior_30d": 0.707,
+    "rho_recent_30d": 0.339
+   },
    "created_at": "2026-12-29T01:01:59.158442+08:00"
   }
  ],
  "improvements": [
+  {
+   "kind": "data_source",
+   "proposal": "数据源 polymarket_gamma 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "ok",
+      "fred": "ok",
+      "binance": "ok",
+      "yfinance": "ok",
+      "coingecko": "ok",
+      "polymarket_gamma": "down"
+     },
+     "unhealthy": [
+      "polymarket_gamma"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：polymarket_gamma。"
+   },
+   "created_at": "2026-12-29T17:57:13.844485+08:00"
+  },
   {
    "kind": "data_source",
    "proposal": "数据源 rss 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
@@ -1010,6 +1192,25 @@
     "observation": "数据源异常：rss。"
    },
    "created_at": "2026-12-29T01:02:04.519659+08:00"
+  },
+  {
+   "kind": "task_reliability",
+   "proposal": "调查任务 collect.metals 近 24h 失败原因并修复（采集/网络/超时）。",
+   "priority": 3.0,
+   "status": "proposed",
+   "evidence": {
+    "area": "task_errors",
+    "evidence": {
+     "kinds": [
+      "collect.metals",
+      "collect.news",
+      "collect.polymarket"
+     ]
+    },
+    "severity": "warning",
+    "observation": "出错任务类型：collect.metals, collect.news, collect.polymarket。"
+   },
+   "created_at": "2026-12-29T17:57:13.844485+08:00"
   },
   {
    "kind": "task_reliability",
