@@ -5,7 +5,7 @@
   "slug": "will-the-us-invade-iran-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 86379330.939562,
-  "liquidity": 350432.807476012,
+  "liquidity": 350506.917476012,
   "outcomes": [
    {
     "token_id": "["
@@ -993,8 +993,8 @@
   "question": "Will China invade Taiwan by end of 2026?",
   "slug": "will-china-invade-taiwan-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 50866547.254888,
-  "liquidity": 282540.716056001,
+  "volume": 50936547.254888,
+  "liquidity": 285777.889296001,
   "outcomes": [
    {
     "token_id": "["
@@ -2485,7 +2485,7 @@
   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 35488118.449808,
-  "liquidity": 556970.038863002,
+  "liquidity": 613090.541743002,
   "outcomes": [
    {
     "token_id": "["
@@ -3490,7 +3490,7 @@
   "slug": "will-satoshi-move-any-bitcoin-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 25026854.489584,
-  "liquidity": 211883.313983013,
+  "liquidity": 212140.493223013,
   "outcomes": [
    {
     "token_id": "["
@@ -3989,7 +3989,7 @@
   "slug": "trump-out-as-president-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 20590650.792784,
-  "liquidity": 432762.961876017,
+  "liquidity": 432786.020846017,
   "outcomes": [
    {
     "token_id": "["
@@ -4477,12 +4477,28 @@
   ]
  },
  {
+  "condition_id": "0xbbbece074c2d4010e39e39c85ed67b1131180fcea616073c893fb6beaf51d783",
+  "question": "Will Michelle Obama win the 2028 US Presidential Election?",
+  "slug": "will-michelle-obama-win-the-2028-us-presidential-election",
+  "end_date": "2028-11-08T12:59:00+08:00",
+  "volume": 20408535.207671,
+  "liquidity": 727938.337428,
+  "outcomes": [
+   {
+    "token_id": "88521269813605705303364598280494261510300497312149869577251450871617962933121"
+   },
+   {
+    "token_id": "1970496541508335019913900195809032484597886384784144327835472760880523550630"
+   }
+  ]
+ },
+ {
   "condition_id": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
   "question": "Xi Jinping out before 2027?",
   "slug": "xi-jinping-out-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 19697509.533946,
-  "liquidity": 408834.792026427,
+  "liquidity": 407342.293996427,
   "outcomes": [
    {
     "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401"
@@ -6485,7 +6501,7 @@
   "slug": "will-ruben-gallego-win-the-2028-democratic-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 9920774.104427,
-  "liquidity": 743023.436789101,
+  "liquidity": 743515.581789101,
   "outcomes": [
    {
     "token_id": "94658518227479141344875476648819337938746150529318297759951212169676959854478"
@@ -6500,8 +6516,8 @@
   "question": "Will the U.S. invade Cuba in 2026?",
   "slug": "will-the-us-invade-cuba-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 9734761.429433,
-  "liquidity": 495157.09362913,
+  "volume": 9738205.391101,
+  "liquidity": 492402.416930146,
   "outcomes": [
    {
     "token_id": "["
@@ -6993,8 +7009,8 @@
   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
   "end_date": "2027-01-01T13:00:00+08:00",
-  "volume": 9479038.55952,
-  "liquidity": 176558.828763068,
+  "volume": 9479555.11952,
+  "liquidity": 159042.013563068,
   "outcomes": [
    {
     "token_id": "["
@@ -7502,8 +7518,8 @@
   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 8543255.353009,
-  "liquidity": 941856.9673483,
+  "volume": 8548056.323009,
+  "liquidity": 929752.5568483,
   "outcomes": [
    {
     "token_id": "["
@@ -8514,7 +8530,7 @@
   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
   "end_date": "2027-01-08T12:59:00+08:00",
   "volume": 7173066.095652,
-  "liquidity": 88158.580896642,
+  "liquidity": 90112.499246642,
   "outcomes": [
    {
     "token_id": "["
@@ -9009,8 +9025,8 @@
   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6752991.949937,
-  "liquidity": 697039.19271229,
+  "volume": 6763074.599173,
+  "liquidity": 690677.22792054,
   "outcomes": [
    {
     "token_id": "["
@@ -10520,7 +10536,7 @@
   "slug": "will-bitcoin-reach-100000-by-december-31-2026-571-361-361",
   "end_date": "2027-01-01T13:00:00+08:00",
   "volume": 5749009.649443,
-  "liquidity": 344124.15646,
+  "liquidity": 294247.43347,
   "outcomes": [
    {
     "token_id": "56078938060096976448086754249497300447360333783952000147427828224794011030104"
@@ -10535,8 +10551,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5446769.679445,
-  "liquidity": 783295.726875105,
+  "volume": 5451567.649445,
+  "liquidity": 786295.017675105,
   "outcomes": [
    {
     "token_id": "["
@@ -11533,8 +11549,8 @@
   "question": "Will China invade Taiwan by December 31, 2027?",
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
-  "volume": 4998856.167376,
-  "liquidity": 233754.08151751,
+  "volume": 5001032.567376,
+  "liquidity": 235315.89161751,
   "outcomes": [
    {
     "token_id": "["
@@ -12525,8 +12541,8 @@
   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 4480113.722356,
-  "liquidity": 505057.189327043,
+  "volume": 4484916.692356,
+  "liquidity": 511105.247327043,
   "outcomes": [
    {
     "token_id": "["
@@ -13022,7 +13038,7 @@
   "slug": "cuban-regime-falls-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 3807479.05409,
-  "liquidity": 96059.442967004,
+  "liquidity": 90232.850327004,
   "outcomes": [
    {
     "token_id": "["
@@ -14014,7 +14030,7 @@
   "slug": "will-bitcoin-reach-110000-by-december-31-2026-658-339-969",
   "end_date": "2027-01-01T13:00:00+08:00",
   "volume": 3286648.124055,
-  "liquidity": 428039.905896002,
+  "liquidity": 380728.619896002,
   "outcomes": [
    {
     "token_id": "["
@@ -15488,12 +15504,34 @@
   ]
  },
  {
+  "condition_id": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
+  "question": "East Carolina vs. South Carolina",
+  "slug": "cfb-ecar-sc-2026-12-29",
+  "end_date": "2026-12-30T03:00:00+08:00",
+  "volume": 2076263.463465,
+  "liquidity": 473647.33696,
+  "outcomes": [
+   {
+    "token_id": "597916988216631923814128975193568050829970829990000209678527896257801748480",
+    "ts": "2026-12-30T07:03:06+08:00",
+    "probability": 0.0005,
+    "volume": null
+   },
+   {
+    "token_id": "597916988216631923814128975193568050829970829990000209678527896257801748481",
+    "ts": "2026-12-30T07:03:06+08:00",
+    "probability": 0.9995,
+    "volume": null
+   }
+  ]
+ },
+ {
   "condition_id": "0x5e7ab216696ad29c32ac1d9b7f5f5ea9bdd4813f47055a95717442c2d91af22a",
   "question": "Will Mike Johnson win the 2028 Republican presidential nomination?",
   "slug": "will-mike-johnson-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 2033156.724665,
-  "liquidity": 402566.05148,
+  "liquidity": 391630.14986,
   "outcomes": [
    {
     "token_id": "67009680541631417178786187475736119267175409373964622166552697723052949294917"
@@ -15508,8 +15546,8 @@
   "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
   "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 2017821.383776,
-  "liquidity": 127365.95723,
+  "volume": 2018010.857461,
+  "liquidity": 127132.00761,
   "outcomes": [
    {
     "token_id": "["
@@ -16000,34 +16038,12 @@
   ]
  },
  {
-  "condition_id": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
-  "question": "East Carolina vs. South Carolina",
-  "slug": "cfb-ecar-sc-2026-12-29",
-  "end_date": "2026-12-30T03:00:00+08:00",
-  "volume": 2016947.655274,
-  "liquidity": 232509.53615,
-  "outcomes": [
-   {
-    "token_id": "597916988216631923814128975193568050829970829990000209678527896257801748480",
-    "ts": "2026-12-30T06:33:19+08:00",
-    "probability": 0.0175,
-    "volume": null
-   },
-   {
-    "token_id": "597916988216631923814128975193568050829970829990000209678527896257801748481",
-    "ts": "2026-12-30T06:33:19+08:00",
-    "probability": 0.9825,
-    "volume": null
-   }
-  ]
- },
- {
   "condition_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
   "question": "Will Anthropic have the best AI model at the end of December 2026?",
   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 1848977.536967,
-  "liquidity": 39301.023301008,
+  "volume": 1849852.536967,
+  "liquidity": 40772.769561008,
   "outcomes": [
    {
     "token_id": "43595531958558267934455886300539818619407063141211246186008687659488782680099"
@@ -16058,8 +16074,8 @@
   "question": "Will OpenAI have the best AI model at the end of December 2026?",
   "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 1740068.077394,
-  "liquidity": 30971.587133056,
+  "volume": 1746156.308369,
+  "liquidity": 21104.12809,
   "outcomes": [
    {
     "token_id": "11618352164642571612474787703303143172652563366398775298371663379526651448339"
@@ -16092,22 +16108,44 @@
   ]
  },
  {
+  "condition_id": "0x012e2f7101868cc9c85b40546f00e700d8000000000000000000000000000000",
+  "question": "Oklahoma State vs. Clemson",
+  "slug": "cfb-okst-clmsn-2026-12-29",
+  "end_date": "2026-12-30T06:30:00+08:00",
+  "volume": 1502739.742547,
+  "liquidity": 333999.9813554,
+  "outcomes": [
+   {
+    "token_id": "533915242276007544329650604396312899904865196492696284411503755342727086080",
+    "ts": "2026-12-30T07:03:11+08:00",
+    "probability": 0.575,
+    "volume": null
+   },
+   {
+    "token_id": "533915242276007544329650604396312899904865196492696284411503755342727086081",
+    "ts": "2026-12-30T07:03:11+08:00",
+    "probability": 0.425,
+    "volume": null
+   }
+  ]
+ },
+ {
   "condition_id": "0x2d1acd839e083ad74b5f4b2ad33a0501b0cca0121b4b0e4316d6f58968953ae7",
   "question": "Will Stephen Miller win the 2028 Republican presidential nomination?",
   "slug": "will-stephen-miller-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-07T08:00:00+08:00",
   "volume": 1381953.91,
-  "liquidity": 150824.54541,
+  "liquidity": 155717.84138,
   "outcomes": [
    {
     "token_id": "15826368353940578794443718285697733248396665555486235119861648643496680317961",
-    "ts": "2026-12-30T06:33:06+08:00",
+    "ts": "2026-12-30T07:03:06+08:00",
     "probability": 0.0025,
     "volume": null
    },
    {
     "token_id": "28934285300925658866781571528372760462753657524113581548232559217326036782217",
-    "ts": "2026-12-30T06:33:06+08:00",
+    "ts": "2026-12-30T07:03:06+08:00",
     "probability": 0.9975,
     "volume": null
    }
@@ -16154,521 +16192,6 @@
     "ts": "2026-12-30T05:33:06+08:00",
     "probability": 0.9995,
     "volume": null
-   }
-  ]
- },
- {
-  "condition_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-  "question": "Will Bitcoin dip to $42,500 in December?",
-  "slug": "will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
-  "end_date": "2027-01-01T13:00:00+08:00",
-  "volume": 1202388.392146,
-  "liquidity": 101280.53974,
-  "outcomes": [
-   {
-    "token_id": "493427951847848914091377238159270178081748004350930948614687775202320842752"
-   },
-   {
-    "token_id": "493427951847848914091377238159270178081748004350930948614687775202320842753"
-   }
-  ]
- },
- {
-  "condition_id": "0x589999f82d52ad2488966376163597d04b8dc230bbdddc9bcfc83fbc39ad34d1",
-  "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
-  "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
-  "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 1034332.380772,
-  "liquidity": 204248.316986114,
-  "outcomes": [
-   {
-    "token_id": "["
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": ","
-   },
-   {
-    "token_id": " "
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "]"
    }
   ]
  }
