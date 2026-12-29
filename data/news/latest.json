@@ -1,5 +1,14 @@
 [
  {
+  "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+  "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T05:25:13+08:00",
+  "first_seen_at": "2026-12-30T05:33:17.082744+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Ethereum to pause attester slashing amid AI security concerns",
   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -438,15 +447,6 @@
   "published_at": "2026-12-29T19:15:00+08:00",
   "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
   "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-  "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T19:00:51+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
   "sentiment": null
  }
 ]

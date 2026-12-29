@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:03:13.170926+00:00",
+ "generated_at": "2026-12-29T21:33:13.171955+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -17,11 +17,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T04:33:31.744226+08:00"
+   "checked_at": "2026-12-30T05:03:29.259735+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T04:33:18.215925+08:00"
+   "checked_at": "2026-12-30T05:03:16.757997+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -45,47 +45,47 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T04:48:13.161765+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T04:33:13.219087+08:00"
+   "finished_at": "2026-12-30T05:18:13.214996+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T04:33:13.230057+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T04:33:13.277377+08:00"
+   "finished_at": "2026-12-30T05:03:13.186905+08:00"
   },
   {
    "kind": "system.publish",
    "status": "ok",
-   "finished_at": "2026-12-30T04:33:20.562896+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T04:33:13.232612+08:00"
+   "finished_at": "2026-12-30T05:03:20.433916+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-30T04:33:18.219905+08:00"
+   "finished_at": "2026-12-30T05:03:16.764882+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2026-12-30T05:03:29.264576+08:00"
   }
  ],
  "row_counts": {
   "assets": 25,
   "market_bars": 15048,
   "macro_observations": 144177,
-  "polymarket_prices": 138192,
-  "news_items": 307,
+  "polymarket_prices": 142380,
+  "news_items": 308,
   "trades": 2,
   "predictions": 46
  }
