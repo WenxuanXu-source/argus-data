@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:57:19.450228+00:00",
+ "generated_at": "2026-12-29T10:23:46.073364+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -35,6 +35,26 @@
    "finished_at": null
   },
   {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.backup",
+   "status": "ok",
+   "finished_at": "2026-12-29T17:57:58.924091+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "error",
+   "finished_at": "2026-12-29T17:57:58.901187+08:00"
+  },
+  {
    "kind": "aie.daily_brief",
    "status": "ok",
    "finished_at": "2026-12-29T17:57:19.443162+08:00"
@@ -58,26 +78,6 @@
    "kind": "aie.plan_research",
    "status": "ok",
    "finished_at": "2026-12-29T17:57:08.266380+08:00"
-  },
-  {
-   "kind": "aie.evaluate_predictions",
-   "status": "ok",
-   "finished_at": "2026-12-29T17:57:08.255271+08:00"
-  },
-  {
-   "kind": "aie.discover",
-   "status": "ok",
-   "finished_at": "2026-12-29T17:57:08.244998+08:00"
-  },
-  {
-   "kind": "aie.detect_events",
-   "status": "ok",
-   "finished_at": "2026-12-29T17:57:08.216121+08:00"
-  },
-  {
-   "kind": "aie.observe",
-   "status": "ok",
-   "finished_at": "2026-12-29T17:57:04.735251+08:00"
   }
  ],
  "row_counts": {
