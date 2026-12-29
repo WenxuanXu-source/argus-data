@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:33:37.775383+00:00",
+ "generated_at": "2026-12-29T15:03:13.170536+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -36,48 +36,48 @@
   },
   {
    "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:33:37.739455+08:00"
-  },
-  {
-   "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
    "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:33:34.478445+08:00"
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-29T22:31:23.887745+08:00"
+   "finished_at": "2026-12-29T22:48:13.171219+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-29T22:33:49.063015+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-29T22:33:39.381170+08:00"
   },
   {
    "kind": "system.publish",
    "status": "ok",
-   "finished_at": "2026-12-29T22:31:23.876496+08:00"
+   "finished_at": "2026-12-29T22:33:49.050389+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-29T22:31:14.904248+08:00"
+   "finished_at": "2026-12-29T22:33:37.739455+08:00"
   },
   {
-   "kind": "system.storage",
+   "kind": "system.publish",
    "status": "ok",
-   "finished_at": "2026-12-29T22:31:14.888670+08:00"
+   "finished_at": "2026-12-29T22:33:39.350618+08:00"
   },
   {
-   "kind": "system.quality",
+   "kind": "collect.polymarket",
    "status": "ok",
-   "finished_at": "2026-12-29T22:31:14.879035+08:00"
-  },
-  {
-   "kind": "collect.metals",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:31:14.859531+08:00"
+   "finished_at": "2026-12-29T22:33:34.478445+08:00"
   }
  ],
  "row_counts": {
