@@ -994,7 +994,7 @@
   "slug": "will-china-invade-taiwan-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 50813339.521553,
-  "liquidity": 349185.532220008,
+  "liquidity": 349176.334180008,
   "outcomes": [
    {
     "token_id": "["
@@ -2485,7 +2485,7 @@
   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 35466106.439808,
-  "liquidity": 663448.971674514,
+  "liquidity": 663448.972234514,
   "outcomes": [
    {
     "token_id": "["
@@ -2983,8 +2983,8 @@
   "question": "Putin out as President of Russia by December 31, 2026?",
   "slug": "putin-out-before-2027-346",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 31223409.493158,
-  "liquidity": 290657.166596194,
+  "volume": 31225119.053158,
+  "liquidity": 286980.691856194,
   "outcomes": [
    {
     "token_id": "["
@@ -3474,7 +3474,7 @@
   "slug": "will-satoshi-move-any-bitcoin-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 24974375.483414,
-  "liquidity": 203017.897264014,
+  "liquidity": 203015.997264014,
   "outcomes": [
    {
     "token_id": "["
@@ -4466,7 +4466,7 @@
   "slug": "xi-jinping-out-before-2027",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 19696306.243946,
-  "liquidity": 419270.032516427,
+  "liquidity": 419399.662516427,
   "outcomes": [
    {
     "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401"
@@ -4482,7 +4482,7 @@
   "slug": "will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 16194961.238327,
-  "liquidity": 552414.32780859,
+  "liquidity": 555496.48171859,
   "outcomes": [
    {
     "token_id": "["
@@ -5477,7 +5477,7 @@
   "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 13407593.051205,
-  "liquidity": 504896.237683754,
+  "liquidity": 507395.901363754,
   "outcomes": [
    {
     "token_id": "["
@@ -6469,7 +6469,7 @@
   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
   "end_date": "2027-01-01T13:00:00+08:00",
   "volume": 9448819.19858,
-  "liquidity": 190097.839092054,
+  "liquidity": 190527.034782054,
   "outcomes": [
    {
     "token_id": "["
@@ -6961,8 +6961,8 @@
   "question": "Will the U.S. invade Cuba in 2026?",
   "slug": "will-the-us-invade-cuba-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 9393240.888922,
-  "liquidity": 396423.729034709,
+  "volume": 9393245.888922,
+  "liquidity": 404162.550764709,
   "outcomes": [
    {
     "token_id": "["
@@ -7470,8 +7470,8 @@
   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 8336554.756635,
-  "liquidity": 857006.10652301,
+  "volume": 8336561.899493,
+  "liquidity": 834543.21436513,
   "outcomes": [
    {
     "token_id": "["
@@ -8977,8 +8977,8 @@
   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6683749.007855,
-  "liquidity": 825588.39593082,
+  "volume": 6683902.854009,
+  "liquidity": 823384.03637684,
   "outcomes": [
    {
     "token_id": "["
@@ -9474,7 +9474,7 @@
   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 6308223.410885,
-  "liquidity": 96292.181064559,
+  "liquidity": 102520.894514559,
   "outcomes": [
    {
     "token_id": "["
@@ -9970,11 +9970,11 @@
   "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
   "end_date": "2027-04-19T11:59:00+08:00",
   "volume": 6158617.283533,
-  "liquidity": 424895.785504074,
+  "liquidity": 424901.276614074,
   "outcomes": [
    {
     "token_id": "35420390481420086914303850503269939905315993511859334440549793606783994509563",
-    "ts": "2026-12-29T22:30:17+08:00",
+    "ts": "2026-12-29T22:32:17+08:00",
     "probability": 0.0445,
     "volume": null
    },
@@ -11002,8 +11002,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5413956.869114,
-  "liquidity": 761478.635506098,
+  "volume": 5414451.869114,
+  "liquidity": 761481.221766098,
   "outcomes": [
    {
     "token_id": "["
@@ -11502,7 +11502,7 @@
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
   "volume": 4944234.291129,
-  "liquidity": 253382.14172819,
+  "liquidity": 254176.91152819,
   "outcomes": [
    {
     "token_id": "["
@@ -11998,7 +11998,7 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
   "end_date": "2027-01-28T12:59:00+08:00",
   "volume": 4668431.461765,
-  "liquidity": 489991.075696,
+  "liquidity": 489991.068336,
   "outcomes": [
    {
     "token_id": "["
@@ -12493,8 +12493,8 @@
   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 4431960.946475,
-  "liquidity": 588710.999008045,
+  "volume": 4432385.23219,
+  "liquidity": 591549.675488045,
   "outcomes": [
    {
     "token_id": "["
@@ -13486,7 +13486,7 @@
   "slug": "cuban-regime-falls-in-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 3732539.267342,
-  "liquidity": 138757.369018022,
+  "liquidity": 139742.308018022,
   "outcomes": [
    {
     "token_id": "["
@@ -15461,7 +15461,7 @@
   "slug": "will-mike-johnson-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 2029545.454665,
-  "liquidity": 393610.21447,
+  "liquidity": 393644.7986,
   "outcomes": [
    {
     "token_id": "67009680541631417178786187475736119267175409373964622166552697723052949294917"
@@ -15476,8 +15476,8 @@
   "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
   "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 1993536.105586,
-  "liquidity": 131401.342869039,
+  "volume": 1993588.737165,
+  "liquidity": 129356.71407004,
   "outcomes": [
    {
     "token_id": "["
@@ -15988,8 +15988,8 @@
   "question": "Will OpenAI have the best AI model at the end of December 2026?",
   "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 1684328.583418,
-  "liquidity": 36124.41835,
+  "volume": 1684556.968668,
+  "liquidity": 34052.92402,
   "outcomes": [
    {
     "token_id": "11618352164642571612474787703303143172652563366398775298371663379526651448339"
@@ -16005,17 +16005,17 @@
   "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
   "end_date": "2027-07-01T11:59:00+08:00",
   "volume": 1582949.214373,
-  "liquidity": 108562.4176495,
+  "liquidity": 112687.4175495,
   "outcomes": [
    {
     "token_id": "97047951952304121563496605741298117347531872394965325977694011127174476586331",
-    "ts": "2026-12-29T22:30:17+08:00",
+    "ts": "2026-12-29T22:33:17+08:00",
     "probability": 0.155,
     "volume": null
    },
    {
     "token_id": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
-    "ts": "2026-12-29T22:30:17+08:00",
+    "ts": "2026-12-29T22:33:17+08:00",
     "probability": 0.845,
     "volume": null
    }
@@ -16027,7 +16027,7 @@
   "slug": "will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
   "end_date": "2027-01-01T13:00:00+08:00",
   "volume": 1201840.569029,
-  "liquidity": 106775.8948,
+  "liquidity": 107202.02213,
   "outcomes": [
    {
     "token_id": "493427951847848914091377238159270178081748004350930948614687775202320842752"
@@ -16043,7 +16043,7 @@
   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 992290.619309,
-  "liquidity": 182372.581043109,
+  "liquidity": 181796.214143109,
   "outcomes": [
    {
     "token_id": "["
@@ -16541,8 +16541,8 @@
   "question": "Will xAI have the best AI model at the end of December 2026?",
   "slug": "will-xai-have-the-best-ai-model-at-the-end-of-december-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 923852.481523,
-  "liquidity": 56561.441104012,
+  "volume": 924398.123746,
+  "liquidity": 58715.041701019,
   "outcomes": [
    {
     "token_id": "438228197299155092123951605741577797243893462557265199678631512660798614549"
@@ -17054,7 +17054,7 @@
   "slug": "will-stephen-miller-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-07T08:00:00+08:00",
   "volume": 814976.61,
-  "liquidity": 702151.2286,
+  "liquidity": 703464.82499,
   "outcomes": [
    {
     "token_id": "15826368353940578794443718285697733248396665555486235119861648643496680317961"
@@ -18546,7 +18546,7 @@
   "slug": "will-trump-veto-the-chip-export-bill",
   "end_date": "2027-04-01T11:59:00+08:00",
   "volume": 543758.0842,
-  "liquidity": 69606.418519007,
+  "liquidity": 70044.465299007,
   "outcomes": [
    {
     "token_id": "["

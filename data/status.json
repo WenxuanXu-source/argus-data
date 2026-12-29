@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:31:14.922580+00:00",
+ "generated_at": "2026-12-29T14:33:28.090842+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -35,6 +35,21 @@
    "finished_at": null
   },
   {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-29T22:31:23.887745+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2026-12-29T22:31:23.876496+08:00"
+  },
+  {
    "kind": "risk.daily_check",
    "status": "ok",
    "finished_at": "2026-12-29T22:31:14.904248+08:00"
@@ -63,28 +78,13 @@
    "kind": "collect.polymarket",
    "status": "ok",
    "finished_at": "2026-12-29T22:31:07.005015+08:00"
-  },
-  {
-   "kind": "collect.coingecko",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:30:46.719851+08:00"
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:30:45.241485+08:00"
-  },
-  {
-   "kind": "collect.crypto_klines",
-   "status": "ok",
-   "finished_at": "2026-12-29T22:30:21.327930+08:00"
   }
  ],
  "row_counts": {
   "assets": 25,
   "market_bars": 15048,
   "macro_observations": 144175,
-  "polymarket_prices": 88121,
+  "polymarket_prices": 88144,
   "news_items": 281,
   "trades": 2,
   "predictions": 46
