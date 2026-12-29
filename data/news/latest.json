@@ -1,5 +1,32 @@
 [
  {
+  "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+  "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T01:41:49+08:00",
+  "first_seen_at": "2026-12-30T02:03:15.258276+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+  "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-30T01:26:00+08:00",
+  "first_seen_at": "2026-12-30T01:33:19.070507+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+  "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-30T01:04:00+08:00",
+  "first_seen_at": "2026-12-30T01:33:19.070507+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -15,6 +42,15 @@
   "published_at": "2026-12-30T00:35:00+08:00",
   "first_seen_at": "2026-12-30T01:03:18.597034+08:00",
   "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+  "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T00:29:11+08:00",
+  "first_seen_at": "2026-12-30T02:03:15.625495+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -411,42 +447,6 @@
   "published_at": "2026-12-29T17:29:57+08:00",
   "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
-  "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T17:00:45+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-  "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-29T16:29:09+08:00",
-  "first_seen_at": "2026-12-29T21:33:38.251459+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Man who sofa surfed for two years calls for housing action",
-  "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "published_at": "2026-12-29T15:10:17+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.544431+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-  "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-  "source": "CoinDesk",
-  "published_at": "2026-12-29T15:05:23+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.113747+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
