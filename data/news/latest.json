@@ -1,5 +1,23 @@
 [
  {
+  "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T00:00:02+08:00",
+  "first_seen_at": "2026-12-30T00:33:15.883054+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+  "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2026-12-30T00:00:00+08:00",
+  "first_seen_at": "2026-12-30T00:03:18.199713+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
   "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
   "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
   "source": "CoinDesk",
@@ -429,24 +447,6 @@
   "published_at": "2026-12-29T14:00:43+08:00",
   "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Ukraine on track to connect most renewable energy in almost five years",
-  "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T14:00:42+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-  "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-  "source": "CoinDesk",
-  "published_at": "2026-12-29T13:10:02+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.113747+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
