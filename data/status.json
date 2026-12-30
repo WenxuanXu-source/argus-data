@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:20:05.797696+00:00",
+ "generated_at": "2026-12-30T04:20:28.970717+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -38,9 +38,19 @@
  },
  "recent_tasks": [
   {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-30T12:20:11.657006+08:00"
+  },
+  {
+   "kind": "system.backup",
+   "status": "ok",
+   "finished_at": "2026-12-30T12:20:11.646767+08:00"
+  },
+  {
    "kind": "system.publish",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-30T12:20:11.640481+08:00"
   },
   {
    "kind": "aie.cycle",
@@ -76,16 +86,6 @@
    "kind": "system.storage",
    "status": "ok",
    "finished_at": "2026-12-30T12:19:33.055724+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:33.044027+08:00"
-  },
-  {
-   "kind": "collect.metals",
-   "status": "error",
-   "finished_at": "2026-12-30T12:19:33.014980+08:00"
   }
  ],
  "row_counts": {
