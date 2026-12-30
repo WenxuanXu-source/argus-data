@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:44:56.234411+00:00",
+ "generated_at": "2026-12-30T05:14:56.224212+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T12:19:33.039013+08:00"
+   "checked_at": "2026-12-30T12:45:13.733148+08:00"
   },
   "rss": {
-   "status": "ok",
-   "checked_at": "2026-12-30T12:19:33.041217+08:00"
+   "status": "degraded",
+   "checked_at": "2026-12-30T12:45:01.316227+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -38,7 +38,7 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
+   "kind": "system.quality",
    "status": "running",
    "finished_at": null
   },
@@ -58,41 +58,41 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:29:56.163640+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T12:20:11.657006+08:00"
+   "finished_at": "2026-12-30T12:59:56.167758+08:00"
   },
   {
-   "kind": "system.backup",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T12:20:11.646767+08:00"
+   "finished_at": "2026-12-30T12:44:56.252966+08:00"
   },
   {
    "kind": "system.publish",
    "status": "ok",
-   "finished_at": "2026-12-30T12:20:11.640481+08:00"
+   "finished_at": "2026-12-30T12:45:03.211092+08:00"
   },
   {
-   "kind": "aie.cycle",
+   "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-30T12:20:05.794088+08:00"
-  },
-  {
-   "kind": "intel.agents",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:20:05.753239+08:00"
+   "finished_at": "2026-12-30T12:45:01.328153+08:00"
   }
  ],
  "row_counts": {
   "assets": 13281,
   "market_bars": 23194,
   "macro_observations": 144210,
-  "polymarket_prices": 251258,
+  "polymarket_prices": 257734,
   "news_items": 318,
   "trades": 2,
   "predictions": 91
