@@ -1,5 +1,32 @@
 [
  {
+  "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+  "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+  "source": "CoinDesk",
+  "published_at": "2026-12-30T14:01:00+08:00",
+  "first_seen_at": "2026-12-30T14:14:58.887906+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "How an AI ‘nowcast’ could make our flights less turbulent",
+  "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T14:00:13+08:00",
+  "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+  "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+  "source": "CoinDesk",
+  "published_at": "2026-12-30T13:47:16+08:00",
+  "first_seen_at": "2026-12-30T14:14:58.887906+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
   "source": "CoinDesk",
@@ -24,6 +51,15 @@
   "published_at": "2026-12-30T11:58:16+08:00",
   "first_seen_at": "2026-12-30T12:19:19.078597+08:00",
   "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+  "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T11:00:09+08:00",
+  "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -411,42 +447,6 @@
   "published_at": "2026-12-29T21:06:39+08:00",
   "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
-  "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T21:01:56+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
-  "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T21:00:54+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-  "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-  "source": "CoinDesk",
-  "published_at": "2026-12-29T20:58:52+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.113747+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-  "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-29T20:51:46+08:00",
-  "first_seen_at": "2026-12-29T21:33:38.251459+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
