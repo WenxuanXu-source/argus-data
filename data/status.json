@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T20:14:56.196055+00:00",
+ "generated_at": "2026-12-30T20:44:56.166413+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
    "status": "ok",
-   "checked_at": "2026-12-31T03:14:56.253503+08:00"
+   "checked_at": "2026-12-31T04:14:56.249254+08:00"
   },
   "coingecko": {
    "status": "down",
-   "checked_at": "2026-12-31T03:15:01.403452+08:00"
+   "checked_at": "2026-12-31T04:15:00.822939+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2026-12-31T03:14:56.235170+08:00"
+   "checked_at": "2026-12-31T04:14:56.216122+08:00"
   },
   "nasdaq_trader_yahoo": {
    "status": "degraded",
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "down",
-   "checked_at": "2026-12-31T03:14:56.264703+08:00"
+   "checked_at": "2026-12-31T04:14:56.262963+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-31T03:45:04.285818+08:00"
+   "checked_at": "2026-12-31T04:15:05.300698+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -33,15 +33,10 @@
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-31T03:14:56.249174+08:00"
+   "checked_at": "2026-12-31T04:14:56.230396+08:00"
   }
  },
  "recent_tasks": [
-  {
-   "kind": "system.quality",
-   "status": "running",
-   "finished_at": null
-  },
   {
    "kind": "system.publish",
    "status": "running",
@@ -58,34 +53,39 @@
    "finished_at": null
   },
   {
-   "kind": "collect.coingecko",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-31T04:29:56.174399+08:00"
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-31T03:59:56.164870+08:00"
+   "finished_at": "2026-12-31T04:14:56.271213+08:00"
   },
   {
-   "kind": "ops.heartbeat",
+   "kind": "risk.daily_check",
    "status": "ok",
-   "finished_at": "2026-12-31T03:44:56.186290+08:00"
+   "finished_at": "2026-12-31T04:14:56.263772+08:00"
+  },
+  {
+   "kind": "system.storage",
+   "status": "ok",
+   "finished_at": "2026-12-31T04:14:56.347028+08:00"
+  },
+  {
+   "kind": "system.quality",
+   "status": "ok",
+   "finished_at": "2026-12-31T04:14:56.278942+08:00"
   },
   {
    "kind": "system.publish",
    "status": "error",
-   "finished_at": "2026-12-31T03:45:36.620892+08:00"
+   "finished_at": "2026-12-31T04:15:38.381616+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-31T03:45:04.288382+08:00"
+   "finished_at": "2026-12-31T04:15:05.302776+08:00"
   }
  ],
  "row_counts": {
