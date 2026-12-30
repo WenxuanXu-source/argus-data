@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:44:56.157114+00:00",
+ "generated_at": "2026-12-30T10:14:56.171515+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -25,7 +25,7 @@
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T17:15:04.074230+08:00"
+   "checked_at": "2026-12-30T17:45:03.650740+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -38,54 +38,54 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
-  },
-  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.news",
+   "kind": "collect.coingecko",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.polymarket",
+   "kind": "collect.crypto_derivatives",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_klines",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-30T17:59:56.159292+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-30T17:44:56.172604+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "error",
+   "finished_at": "2026-12-30T17:45:38.899781+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-30T17:45:03.652804+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "error",
+   "finished_at": "2026-12-30T17:45:13.694358+08:00"
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
    "finished_at": "2026-12-30T17:29:56.203429+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T17:14:56.277909+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2026-12-30T17:14:56.270367+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T17:14:56.358938+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T17:14:56.285440+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-30T17:15:38.697002+08:00"
   }
  ],
  "row_counts": {
