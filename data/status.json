@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:20:28.970717+00:00",
+ "generated_at": "2026-12-30T04:44:56.234411+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -39,6 +39,31 @@
  "recent_tasks": [
   {
    "kind": "ops.heartbeat",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-30T12:29:56.163640+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
    "status": "ok",
    "finished_at": "2026-12-30T12:20:11.657006+08:00"
   },
@@ -61,31 +86,6 @@
    "kind": "intel.agents",
    "status": "ok",
    "finished_at": "2026-12-30T12:20:05.753239+08:00"
-  },
-  {
-   "kind": "trade.paper_daily",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:34.553134+08:00"
-  },
-  {
-   "kind": "intel.predictions",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:34.461556+08:00"
-  },
-  {
-   "kind": "intel.evaluate",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:33.096516+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:33.074959+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T12:19:33.055724+08:00"
   }
  ],
  "row_counts": {
