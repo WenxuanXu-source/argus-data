@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T23:14:56.181873+00:00",
+ "generated_at": "2026-12-30T23:44:56.204606+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
-   "status": "degraded",
-   "checked_at": "2026-12-31T06:15:17.887293+08:00"
+   "status": "ok",
+   "checked_at": "2026-12-31T07:14:56.234214+08:00"
   },
   "coingecko": {
    "status": "down",
-   "checked_at": "2026-12-31T06:15:02.423671+08:00"
+   "checked_at": "2026-12-31T07:15:02.101879+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2026-12-31T06:14:56.220036+08:00"
+   "checked_at": "2026-12-31T07:14:56.213430+08:00"
   },
   "nasdaq_trader_yahoo": {
    "status": "degraded",
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "down",
-   "checked_at": "2026-12-31T06:14:56.258460+08:00"
+   "checked_at": "2026-12-31T07:14:56.245879+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-31T06:45:03.789554+08:00"
+   "checked_at": "2026-12-31T07:15:04.834260+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -33,7 +33,7 @@
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-31T06:14:56.233039+08:00"
+   "checked_at": "2026-12-31T07:14:56.227100+08:00"
   }
  },
  "recent_tasks": [
@@ -53,39 +53,39 @@
    "finished_at": null
   },
   {
-   "kind": "collect.coingecko",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-31T07:29:56.169142+08:00"
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-31T06:59:56.164939+08:00"
+   "finished_at": "2026-12-31T07:14:56.349213+08:00"
   },
   {
-   "kind": "ops.heartbeat",
+   "kind": "risk.daily_check",
    "status": "ok",
-   "finished_at": "2026-12-31T06:44:56.247969+08:00"
+   "finished_at": "2026-12-31T07:14:56.241805+08:00"
+  },
+  {
+   "kind": "system.storage",
+   "status": "ok",
+   "finished_at": "2026-12-31T07:14:56.231357+08:00"
+  },
+  {
+   "kind": "system.quality",
+   "status": "ok",
+   "finished_at": "2026-12-31T07:14:56.255345+08:00"
   },
   {
    "kind": "system.publish",
    "status": "error",
-   "finished_at": "2026-12-31T06:45:37.037625+08:00"
+   "finished_at": "2026-12-31T07:15:38.731499+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-31T06:45:03.793469+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "error",
-   "finished_at": "2026-12-31T06:45:13.831667+08:00"
+   "finished_at": "2026-12-31T07:15:04.836891+08:00"
   }
  ],
  "row_counts": {
