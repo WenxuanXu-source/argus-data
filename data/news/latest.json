@@ -1,5 +1,14 @@
 [
  {
+  "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
+  "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T15:31:49+08:00",
+  "first_seen_at": "2026-12-30T15:44:59.178467+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
   "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
   "source": "The Guardian Business",
@@ -27,20 +36,20 @@
   "sentiment": null
  },
  {
-  "title": "How an AI ‘nowcast’ could make our flights less turbulent",
-  "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-30T14:00:13+08:00",
-  "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
   "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
   "source": "The Guardian Business",
   "published_at": "2026-12-30T14:00:13+08:00",
   "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "How an AI ‘nowcast’ could make our flights less turbulent",
+  "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T14:00:13+08:00",
+  "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
   "category": "economic",
   "sentiment": null
  },
@@ -122,6 +131,15 @@
   "source": "BBC Business",
   "published_at": "2026-12-30T09:21:01+08:00",
   "first_seen_at": "2026-12-30T09:33:16.477437+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "The end of the world? Why some experts are worried - and others aren't",
+  "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "published_at": "2026-12-30T09:03:49+08:00",
+  "first_seen_at": "2026-12-30T15:45:00.403403+08:00",
   "category": "economic",
   "sentiment": null
  },
@@ -429,24 +447,6 @@
   "published_at": "2026-12-29T23:00:00+08:00",
   "first_seen_at": "2026-12-29T23:03:18.471475+08:00",
   "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-  "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T22:41:00+08:00",
-  "first_seen_at": "2026-12-29T23:03:16.766332+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-  "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T22:37:50+08:00",
-  "first_seen_at": "2026-12-29T23:03:15.462375+08:00",
-  "category": "economic",
   "sentiment": null
  }
 ]
