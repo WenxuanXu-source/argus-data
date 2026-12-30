@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:03:13.185475+00:00",
+ "generated_at": "2026-12-30T04:05:52.484908+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -17,15 +17,15 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T11:33:38.984283+08:00"
+   "checked_at": "2026-12-30T12:03:47.008168+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T11:33:32.571644+08:00"
+   "checked_at": "2026-12-30T12:03:20.534461+08:00"
   },
   "stooq_bulk": {
    "status": "down",
-   "checked_at": "2026-12-30T11:59:00.063198+08:00"
+   "checked_at": "2026-12-30T12:05:08.173934+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -35,23 +35,23 @@
  "recent_tasks": [
   {
    "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-30T12:03:13.210887+08:00"
   },
   {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-30T12:03:20.537864+08:00"
   },
   {
    "kind": "system.publish",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-30T12:03:19.608260+08:00"
   },
   {
    "kind": "collect.polymarket",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-30T12:03:47.011197+08:00"
   },
   {
    "kind": "aie.daily_brief",
@@ -85,10 +85,10 @@
   }
  ],
  "row_counts": {
-  "assets": 33,
+  "assets": 13279,
   "market_bars": 23189,
   "macro_observations": 144177,
-  "polymarket_prices": 239692,
+  "polymarket_prices": 246957,
   "news_items": 317,
   "trades": 2,
   "predictions": 62

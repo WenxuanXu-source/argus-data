@@ -1,7 +1,7 @@
 [
  {
   "symbol": "BNBUSDT",
-  "asset_class": null,
+  "asset_class": "crypto",
   "last_ts": "2026-12-29T08:00:00+08:00",
   "last_close": 460.1,
   "last_volume": 37600.196,
@@ -11,7 +11,7 @@
  },
  {
   "symbol": "BTCUSDT",
-  "asset_class": null,
+  "asset_class": "crypto",
   "last_ts": "2026-12-29T08:00:00+08:00",
   "last_close": 48377.2,
   "last_volume": 10939.44361,
@@ -21,7 +21,7 @@
  },
  {
   "symbol": "ETHUSDT",
-  "asset_class": null,
+  "asset_class": "crypto",
   "last_ts": "2026-12-29T08:00:00+08:00",
   "last_close": 1551.56,
   "last_volume": 126896.9064,
@@ -31,7 +31,7 @@
  },
  {
   "symbol": "SOLUSDT",
-  "asset_class": null,
+  "asset_class": "crypto",
   "last_ts": "2026-12-29T08:00:00+08:00",
   "last_close": 59.71,
   "last_volume": 872358.324,
@@ -41,7 +41,7 @@
  },
  {
   "symbol": "XRPUSDT",
-  "asset_class": null,
+  "asset_class": "crypto",
   "last_ts": "2026-12-29T08:00:00+08:00",
   "last_close": 0.7547,
   "last_volume": 48646267.3,
