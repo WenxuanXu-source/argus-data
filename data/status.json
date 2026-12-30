@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T10:14:56.171515+00:00",
+ "generated_at": "2026-12-30T10:44:56.196776+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
-   "status": "ok",
-   "checked_at": "2026-12-30T17:14:56.266226+08:00"
+   "status": "degraded",
+   "checked_at": "2026-12-30T18:15:15.245468+08:00"
   },
   "coingecko": {
    "status": "down",
-   "checked_at": "2026-12-30T17:15:01.036666+08:00"
+   "checked_at": "2026-12-30T18:15:01.895088+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2026-12-30T17:14:56.251246+08:00"
+   "checked_at": "2026-12-30T18:14:56.327071+08:00"
   },
   "nasdaq_trader_yahoo": {
    "status": "degraded",
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T17:14:56.276097+08:00"
+   "checked_at": "2026-12-30T18:14:56.349668+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T17:45:03.650740+08:00"
+   "checked_at": "2026-12-30T18:15:05.526529+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -33,59 +33,59 @@
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-30T17:14:56.260603+08:00"
+   "checked_at": "2026-12-30T18:14:56.331806+08:00"
   }
  },
  "recent_tasks": [
   {
+   "kind": "ops.heartbeat",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.coingecko",
+   "kind": "collect.news",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_klines",
+   "kind": "collect.polymarket",
    "status": "running",
    "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T17:59:56.159292+08:00"
+   "finished_at": "2026-12-30T18:29:56.162183+08:00"
+  },
+  {
+   "kind": "system.quality",
+   "status": "ok",
+   "finished_at": "2026-12-30T18:14:56.360533+08:00"
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T17:44:56.172604+08:00"
+   "finished_at": "2026-12-30T18:14:56.260319+08:00"
   },
   {
-   "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-30T17:45:38.899781+08:00"
+   "kind": "risk.daily_check",
+   "status": "ok",
+   "finished_at": "2026-12-30T18:14:56.255507+08:00"
+  },
+  {
+   "kind": "system.storage",
+   "status": "ok",
+   "finished_at": "2026-12-30T18:14:56.247487+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-30T17:45:03.652804+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "error",
-   "finished_at": "2026-12-30T17:45:13.694358+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T17:29:56.203429+08:00"
+   "finished_at": "2026-12-30T18:15:05.529058+08:00"
   }
  ],
  "row_counts": {
