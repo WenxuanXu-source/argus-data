@@ -1,6 +1,6 @@
 {
- "brief_date": "2026-12-29",
- "created_at": "2026-12-29T17:57:13.858176+08:00",
+ "brief_date": "2026-12-30",
+ "created_at": "2026-12-30T11:54:55.758382+08:00",
  "narrative": null,
  "sections": {
   "2_market_overview": [
@@ -12,45 +12,45 @@
    },
    {
     "symbol": "^IXIC",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 24943.24609375,
-    "change_1d_pct": -0.968
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 24936.33203125,
+    "change_1d_pct": -0.028
    },
    {
     "symbol": "^DJI",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 50374.53125,
-    "change_1d_pct": -0.326
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 50455.94140625,
+    "change_1d_pct": 0.162
    },
    {
     "symbol": "^VIX",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 16.989999771118164,
-    "change_1d_pct": 14.642
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 15.550000190734863,
+    "change_1d_pct": -8.476
    },
    {
     "symbol": "SPY",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 735.9000244140625,
-    "change_1d_pct": -0.585
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 736.27001953125,
+    "change_1d_pct": 0.05
    },
    {
     "symbol": "QQQ",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 674.4749755859375,
-    "change_1d_pct": -0.935
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 674.719970703125,
+    "change_1d_pct": 0.036
    },
    {
     "symbol": "BTCUSDT",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 48534.29,
-    "change_1d_pct": -1.518
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 48377.2,
+    "change_1d_pct": -0.324
    },
    {
     "symbol": "ETHUSDT",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 1539.01,
-    "change_1d_pct": -2.531
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 1551.56,
+    "change_1d_pct": 0.815
    }
   ],
   "9_risk_assessment": {
@@ -59,38 +59,38 @@
    "recent_risk_events": []
   },
   "11_self_reflection": {
-   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：collect.metals, collect.news, collect.polymarket。；数据源异常：polymarket_gamma。",
+   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：system.publish, collect.metals, collect.polymarket。；数据源异常：rss。",
    "warnings": [
-    "出错任务类型：collect.metals, collect.news, collect.polymarket。",
-    "数据源异常：polymarket_gamma。"
+    "出错任务类型：system.publish, collect.metals, collect.polymarket。",
+    "数据源异常：rss。"
    ],
    "narrative": null
   },
   "12_next_priorities": [
    {
-    "item": "事件「Strategy pauses Bitcoin purchases, buys back $243M in STRC shares」对 相关市场 的实际影响是否与事前判断一致？",
+    "item": "事件「Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
-    "priority": 3.0
+    "priority": 5.0
    },
    {
-    "item": "事件「Was 2026 the year that bitcoin ran out of hype? | Nils Pratley」对 相关市场 的实际影响是否与事前判断一致？",
+    "item": "事件「Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
-    "priority": 3.0
+    "priority": 5.0
    },
    {
-    "item": "事件「Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week」对 相关市场 的实际影响是否与事前判断一致？",
+    "item": "事件「Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
-    "priority": 3.0
+    "priority": 5.0
    },
    {
-    "item": "事件「Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity」对 相关市场 的实际影响是否与事前判断一致？",
+    "item": "事件「Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
-    "priority": 3.0
+    "priority": 5.0
    },
    {
-    "item": "事件「Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.」对 相关市场 的实际影响是否与事前判断一致？",
+    "item": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
-    "priority": 3.0
+    "priority": 5.0
    }
   ],
   "8_portfolio_review": {
@@ -104,213 +104,132 @@
   },
   "1_executive_summary": {
    "stats": {
-    "news_24h": 223,
-    "events_today": 55,
+    "news_24h": 94,
+    "events_today": 95,
     "predictions_open": 46
    },
    "top_events": [
     {
-     "kind": "news_event",
-     "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-     "category": "geopolitical",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:07:39.951781+08:00"
+     "kind": "probability_shift",
+     "title": "Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5",
+     "category": "prediction_market_event",
+     "importance": 5.0,
+     "detected_at": "2026-12-30T11:54:36.057516+08:00"
     },
     {
-     "kind": "news_event",
-     "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-     "category": "crypto_event",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:02:58.015018+08:00"
+     "kind": "probability_shift",
+     "title": "Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5",
+     "category": "prediction_market_event",
+     "importance": 5.0,
+     "detected_at": "2026-12-30T11:54:36.057516+08:00"
     },
     {
-     "kind": "news_event",
-     "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-     "category": "geopolitical",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:01:57.189105+08:00"
+     "kind": "probability_shift",
+     "title": "Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5",
+     "category": "prediction_market_event",
+     "importance": 5.0,
+     "detected_at": "2026-12-30T11:54:36.057516+08:00"
     },
     {
-     "kind": "news_event",
-     "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-     "category": "crypto_event",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:01:57.189105+08:00"
+     "kind": "probability_shift",
+     "title": "Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?",
+     "category": "prediction_market_event",
+     "importance": 5.0,
+     "detected_at": "2026-12-30T11:54:36.057516+08:00"
     },
     {
-     "kind": "news_event",
-     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-     "category": "monetary_policy",
-     "importance": 3.0,
-     "detected_at": "2026-12-29T01:01:57.189105+08:00"
+     "kind": "probability_shift",
+     "title": "Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5",
+     "category": "prediction_market_event",
+     "importance": 5.0,
+     "detected_at": "2026-12-30T11:54:36.057516+08:00"
     }
    ]
   },
   "4_news_intelligence": [
    {
-    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-29T02:13:00+08:00"
-   },
-   {
-    "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-    "source": "The Guardian Business",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-29T01:46:51+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-29T01:45:00+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-29T01:06:00+08:00"
-   },
-   {
-    "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-    "title": "The retirement cost families aren’t talking about",
-    "source": "MarketWatch",
-    "sentiment": null,
-    "importance": 0,
-    "published_at": "2026-12-29T00:55:00+08:00"
-   },
-   {
-    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
     "source": "Cointelegraph",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-29T00:43:29+08:00"
+    "published_at": "2026-12-30T09:54:18+08:00"
    },
    {
-    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+    "title": "India's biggest corporate feuds that went public in 2026",
+    "source": "BBC Business",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-30T09:40:10+08:00"
+   },
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "source": "BBC Business",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-30T09:21:01+08:00"
+   },
+   {
+    "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
     "source": "MarketWatch",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-28T23:58:00+08:00"
+    "published_at": "2026-12-30T07:11:00+08:00"
    },
    {
-    "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-    "title": "Markets face two new threats as a wild year draws to a close",
-    "source": "MarketWatch",
+    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "source": "Cointelegraph",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-28T23:39:00+08:00"
+    "published_at": "2026-12-30T07:02:40+08:00"
    },
    {
-    "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-    "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-    "source": "MarketWatch",
+    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "source": "Cointelegraph",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-28T23:23:00+08:00"
+    "published_at": "2026-12-30T06:12:43+08:00"
    },
    {
-    "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-    "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-    "source": "MarketWatch",
+    "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+    "source": "Cointelegraph",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-28T23:15:00+08:00"
+    "published_at": "2026-12-30T06:09:54+08:00"
+   },
+   {
+    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "source": "Cointelegraph",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-30T05:59:45+08:00"
+   },
+   {
+    "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "source": "Cointelegraph",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-30T05:25:13+08:00"
+   },
+   {
+    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Ethereum to pause attester slashing amid AI security concerns",
+    "source": "Cointelegraph",
+    "sentiment": null,
+    "importance": 0,
+    "published_at": "2026-12-30T04:35:54+08:00"
    }
   ],
   "7_argus_predictions": {
-   "new_today": [
-    {
-     "symbol": "0xd9fb1184af0064e5e3",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.664141+08:00",
-     "probability": 0.0523
-    },
-    {
-     "symbol": "0x74dba1ce1ae9dd5354",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.669820+08:00",
-     "probability": 0.2682
-    },
-    {
-     "symbol": "SPY",
-     "horizon": "5d",
-     "model_id": "momentum_logistic",
-     "direction": "up",
-     "expires_at": "2027-01-03T17:56:32.474149+08:00",
-     "probability": 0.6323
-    },
-    {
-     "symbol": "0x5db999fad322cea291",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.661959+08:00",
-     "probability": 0.0527
-    },
-    {
-     "symbol": "0x29283b56d3eec6d1d8",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.665896+08:00",
-     "probability": 0.0514
-    },
-    {
-     "symbol": "0x3b0107a80edd066fe9",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.667751+08:00",
-     "probability": 0.0531
-    },
-    {
-     "symbol": "BTCUSDT",
-     "horizon": "7d",
-     "model_id": "momentum_logistic",
-     "direction": "up",
-     "expires_at": "2027-01-05T17:56:32.322418+08:00",
-     "probability": 0.5693
-    },
-    {
-     "symbol": "ETHUSDT",
-     "horizon": "7d",
-     "model_id": "momentum_logistic",
-     "direction": "up",
-     "expires_at": "2027-01-05T17:56:32.392630+08:00",
-     "probability": 0.6148
-    },
-    {
-     "symbol": "DGS10",
-     "horizon": "30d",
-     "model_id": "ar1_macro",
-     "direction": "down",
-     "expires_at": "2027-02-09T17:56:32.490468+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "0x80ebf0a88a44bf737d",
-     "horizon": "market_close",
-     "model_id": "polymarket_shrunk",
-     "direction": null,
-     "expires_at": "2027-03-29T17:56:32.671689+08:00",
-     "probability": 0.0896
-    }
-   ],
+   "new_today": [],
    "expiring_within_3d": 0
   },
   "3_macro_intelligence": [
@@ -385,50 +304,129 @@
     "series_id": "DCOILWTICO"
    }
   ],
-  "5_prediction_markets": {
-   "note": "当日无显著概率突变（阈值 |Δp|≥0.05）"
-  },
+  "5_prediction_markets": [
+   {
+    "title": "Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5",
+    "payload": {
+     "shift": {
+      "to": 0.165,
+      "from": 0.61,
+      "delta": -0.445,
+      "n_obs": 1258,
+      "window_end": "2026-12-30T09:33:22+08:00",
+      "window_start": "2026-12-29T11:55:00+08:00"
+     },
+     "volume": 227238.178201,
+     "token_id": "508586265508333756377250580018030181816617928642801768743230702779885420544"
+    },
+    "importance": 5.0
+   },
+   {
+    "title": "Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5",
+    "payload": {
+     "shift": {
+      "to": 0.835,
+      "from": 0.39,
+      "delta": 0.445,
+      "n_obs": 1258,
+      "window_end": "2026-12-30T09:33:22+08:00",
+      "window_start": "2026-12-29T11:55:00+08:00"
+     },
+     "volume": 227238.178201,
+     "token_id": "508586265508333756377250580018030181816617928642801768743230702779885420545"
+    },
+    "importance": 5.0
+   },
+   {
+    "title": "Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5",
+    "payload": {
+     "shift": {
+      "to": 0.0335,
+      "from": 0.56,
+      "delta": -0.5265,
+      "n_obs": 1291,
+      "window_end": "2026-12-30T10:03:21+08:00",
+      "window_start": "2026-12-29T11:55:00+08:00"
+     },
+     "volume": 665074.658907,
+     "token_id": "595832116280990067109946269748110698491088874440687764941008311058085969920"
+    },
+    "importance": 5.0
+   },
+   {
+    "title": "Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?",
+    "payload": {
+     "shift": {
+      "to": 0.83,
+      "from": 0.22,
+      "delta": 0.61,
+      "n_obs": 832,
+      "window_end": "2026-12-30T06:03:26+08:00",
+      "window_start": "2026-12-29T15:51:00+08:00"
+     },
+     "volume": 339981.740673,
+     "token_id": "1227926172852894338120792445718144657819956027063781591504502559086051590400"
+    },
+    "importance": 5.0
+   },
+   {
+    "title": "Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5",
+    "payload": {
+     "shift": {
+      "to": 0.105,
+      "from": 0.735,
+      "delta": -0.63,
+      "n_obs": 1187,
+      "window_end": "2026-12-30T09:33:23+08:00",
+      "window_start": "2026-12-29T13:09:00+08:00"
+     },
+     "volume": 214316.587516,
+     "token_id": "517609217981072156328205566386797233506429627791899149093674169160775499776"
+    },
+    "importance": 5.0
+   }
+  ],
   "10_research_discoveries": {
    "plans_today": [
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Strategy pauses Bitcoin purchases, buys back $243M in STRC shares」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Was 2026 the year that bitcoin ran out of hype? | Nils Pratley」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.27→0.90: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「U.S. launches military strike on Cuba. Bitcoin and gold drop」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.70→0.10: Clippers vs. Pacers」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「Bitcoin mining difficulty heads for its first annual decline since its 2009 launch」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.29→0.90: Clippers vs. Pacers」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 3.0,
-     "question": "事件「No ‘Merry Christmas’ for crypto as holiday hacks hit record high」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 5.0,
+     "question": "事件「Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?」对 相关市场 的实际影响是否与事前判断一致？"
     }
    ],
    "recent_experiments": [
@@ -453,6 +451,25 @@
    ]
   },
   "6_cross_market_analysis": [
+   {
+    "dst": "asset:^IXIC",
+    "src": "asset:BTCUSDT",
+    "status": "hypothesis",
+    "evidence": {
+     "note": "statistical association only; not causal",
+     "pair": [
+      "BTCUSDT",
+      "^IXIC"
+     ],
+     "delta": -0.363,
+     "n_prior": 30,
+     "n_recent": 30,
+     "rho_prior_30d": 0.696,
+     "rho_recent_30d": 0.332
+    },
+    "relation": "correlates_with",
+    "confidence": 0.332
+   },
    {
     "dst": "asset:^IXIC",
     "src": "asset:BTCUSDT",

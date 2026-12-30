@@ -9,6 +9,15 @@
   "sentiment": null
  },
  {
+  "title": "India's biggest corporate feuds that went public in 2026",
+  "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "published_at": "2026-12-30T09:40:10+08:00",
+  "first_seen_at": "2026-12-30T11:33:16.811973+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
@@ -438,15 +447,6 @@
   "published_at": "2026-12-29T20:28:00+08:00",
   "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
   "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-  "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-29T20:11:54+08:00",
-  "first_seen_at": "2026-12-29T21:33:38.251459+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
