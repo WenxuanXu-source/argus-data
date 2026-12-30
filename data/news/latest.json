@@ -1,5 +1,14 @@
 [
  {
+  "title": "Young people have 'important part' in politics",
+  "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "published_at": "2026-12-30T14:38:21+08:00",
+  "first_seen_at": "2026-12-30T14:45:00.616267+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
   "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
   "source": "CoinDesk",
@@ -14,6 +23,15 @@
   "source": "The Guardian Business",
   "published_at": "2026-12-30T14:00:13+08:00",
   "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+  "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T14:00:13+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
   "category": "economic",
   "sentiment": null
  },
@@ -33,6 +51,15 @@
   "published_at": "2026-12-30T13:04:37+08:00",
   "first_seen_at": "2026-12-30T13:14:59.849246+08:00",
   "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Lebanon’s video game developers on a quest to remake their country",
+  "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T13:00:11+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -135,6 +162,15 @@
   "sentiment": null
  },
  {
+  "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T05:57:03+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -150,6 +186,15 @@
   "published_at": "2026-12-30T04:35:54+08:00",
   "first_seen_at": "2026-12-30T05:03:15.257289+08:00",
   "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+  "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T04:20:07+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -240,6 +285,24 @@
   "published_at": "2026-12-30T01:26:00+08:00",
   "first_seen_at": "2026-12-30T01:33:19.070507+08:00",
   "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+  "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T01:22:00+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "Chris Curry obituary",
+  "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T01:10:23+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -382,69 +445,6 @@
   "url": "https://www.theguardian.com/australia-news/audio/2026/dec/30/why-politicians-chasing-economic-growth-is-a-lie-radical-thinking-full-story-podcast",
   "source": "The Guardian Business",
   "published_at": "2026-12-29T22:00:55+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
-  "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T22:00:54+08:00",
-  "first_seen_at": "2026-12-29T23:03:15.462375+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "UK electric car charger rollout slows for second year in a row",
-  "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T22:00:53+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-  "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-29T21:46:45+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.017531+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Here’s how to get your spark back at work in the new year",
-  "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T21:38:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Discount retailer Poundstretcher on brink of administration",
-  "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "published_at": "2026-12-29T21:21:02+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.544431+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-  "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T21:11:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
-  "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T21:06:39+08:00",
   "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
   "sentiment": null
