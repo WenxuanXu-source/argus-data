@@ -1,5 +1,14 @@
 [
  {
+  "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
+  "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T15:00:14+08:00",
+  "first_seen_at": "2026-12-30T15:14:59.035958+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "Young people have 'important part' in politics",
   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
@@ -351,6 +360,15 @@
   "sentiment": null
  },
  {
+  "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+  "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T00:00:04+08:00",
+  "first_seen_at": "2026-12-30T15:14:59.035958+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
   "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
   "source": "The Guardian Business",
@@ -428,24 +446,6 @@
   "source": "The Guardian Business",
   "published_at": "2026-12-29T22:37:50+08:00",
   "first_seen_at": "2026-12-29T23:03:15.462375+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Moneymaxxing in the new year",
-  "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T22:30:00+08:00",
-  "first_seen_at": "2026-12-29T23:03:16.766332+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Why politicians chasing economic growth is a lie | Radical Thinking – podcast",
-  "url": "https://www.theguardian.com/australia-news/audio/2026/dec/30/why-politicians-chasing-economic-growth-is-a-lie-radical-thinking-full-story-podcast",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T22:00:55+08:00",
-  "first_seen_at": "2026-12-29T22:31:09.964495+08:00",
   "category": "economic",
   "sentiment": null
  }
