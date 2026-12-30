@@ -1,5 +1,23 @@
 [
  {
+  "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+  "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+  "source": "CoinDesk",
+  "published_at": "2026-12-30T13:04:37+08:00",
+  "first_seen_at": "2026-12-30T13:14:59.849246+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+  "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+  "source": "CoinDesk",
+  "published_at": "2026-12-30T12:50:01+08:00",
+  "first_seen_at": "2026-12-30T13:14:59.849246+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -429,24 +447,6 @@
   "published_at": "2026-12-29T20:51:46+08:00",
   "first_seen_at": "2026-12-29T21:33:38.251459+08:00",
   "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-  "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T20:36:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-  "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T20:30:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
   "sentiment": null
  }
 ]
