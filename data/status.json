@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:03:13.171035+00:00",
+ "generated_at": "2026-12-30T03:33:13.171384+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -17,11 +17,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T10:33:13.260847+08:00"
+   "checked_at": "2026-12-30T11:03:43.698319+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T10:33:20.845745+08:00"
+   "checked_at": "2026-12-30T11:03:19.981522+08:00"
   },
   "yfinance": {
    "status": "ok",
@@ -29,11 +29,6 @@
   }
  },
  "recent_tasks": [
-  {
-   "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
-  },
   {
    "kind": "system.publish",
    "status": "running",
@@ -50,41 +45,46 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:48:13.170702+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T10:33:13.267271+08:00"
+   "finished_at": "2026-12-30T11:18:13.160624+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T10:33:13.278215+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:33:13.246452+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:33:13.274580+08:00"
+   "finished_at": "2026-12-30T11:03:13.183216+08:00"
   },
   {
    "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-30T10:33:52.730898+08:00"
+   "status": "ok",
+   "finished_at": "2026-12-30T11:03:19.389781+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-30T11:03:19.984408+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2026-12-30T11:03:43.701734+08:00"
   }
  ],
  "row_counts": {
   "assets": 25,
   "market_bars": 15048,
   "macro_observations": 144177,
-  "polymarket_prices": 222776,
+  "polymarket_prices": 235836,
   "news_items": 316,
   "trades": 2,
   "predictions": 46
