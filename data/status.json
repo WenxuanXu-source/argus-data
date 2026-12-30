@@ -1,39 +1,34 @@
 {
- "generated_at": "2026-12-30T00:33:13.189938+00:00",
+ "generated_at": "2026-12-30T01:03:13.183837+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
    "status": "ok",
-   "checked_at": "2026-12-30T07:33:13.206535+08:00"
+   "checked_at": "2026-12-30T08:33:13.225943+08:00"
   },
   "coingecko": {
    "status": "ok",
-   "checked_at": "2026-12-30T07:33:16.034554+08:00"
+   "checked_at": "2026-12-30T08:33:16.063340+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2026-12-30T07:33:13.187576+08:00"
+   "checked_at": "2026-12-30T08:33:13.202532+08:00"
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2026-12-30T08:03:30.447835+08:00"
+   "checked_at": "2026-12-30T08:33:31.737821+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T08:03:16.769795+08:00"
+   "checked_at": "2026-12-30T08:33:17.415670+08:00"
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2026-12-30T07:33:13.198411+08:00"
+   "checked_at": "2026-12-30T08:33:13.215649+08:00"
   }
  },
  "recent_tasks": [
-  {
-   "kind": "system.quality",
-   "status": "running",
-   "finished_at": null
-  },
   {
    "kind": "system.publish",
    "status": "running",
@@ -50,41 +45,46 @@
    "finished_at": null
   },
   {
-   "kind": "collect.coingecko",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-30T08:48:13.171928+08:00"
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T08:18:13.172913+08:00"
+   "finished_at": "2026-12-30T08:33:13.238024+08:00"
   },
   {
-   "kind": "ops.heartbeat",
+   "kind": "risk.daily_check",
    "status": "ok",
-   "finished_at": "2026-12-30T08:03:13.198167+08:00"
+   "finished_at": "2026-12-30T08:33:13.236192+08:00"
+  },
+  {
+   "kind": "system.storage",
+   "status": "ok",
+   "finished_at": "2026-12-30T08:33:13.304750+08:00"
+  },
+  {
+   "kind": "system.quality",
+   "status": "ok",
+   "finished_at": "2026-12-30T08:33:13.250332+08:00"
   },
   {
    "kind": "system.publish",
    "status": "ok",
-   "finished_at": "2026-12-30T08:03:19.980606+08:00"
+   "finished_at": "2026-12-30T08:33:20.197044+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-30T08:03:16.778383+08:00"
+   "finished_at": "2026-12-30T08:33:17.421908+08:00"
   }
  ],
  "row_counts": {
   "assets": 25,
   "market_bars": 15048,
   "macro_observations": 144177,
-  "polymarket_prices": 196275,
+  "polymarket_prices": 202883,
   "news_items": 314,
   "trades": 2,
   "predictions": 46
