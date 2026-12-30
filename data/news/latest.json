@@ -1,5 +1,32 @@
 [
  {
+  "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+  "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T16:09:35+08:00",
+  "first_seen_at": "2026-12-30T16:14:58.925116+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T16:00:15+08:00",
+  "first_seen_at": "2026-12-30T16:15:00.034479+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+  "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T15:44:17+08:00",
+  "first_seen_at": "2026-12-30T16:14:58.925116+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
   "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
   "source": "The Guardian Business",
@@ -36,20 +63,20 @@
   "sentiment": null
  },
  {
-  "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-  "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-30T14:00:13+08:00",
-  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
   "title": "How an AI ‘nowcast’ could make our flights less turbulent",
   "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
   "source": "The Guardian Business",
   "published_at": "2026-12-30T14:00:13+08:00",
   "first_seen_at": "2026-12-30T14:14:59.028388+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+  "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+  "source": "The Guardian Business",
+  "published_at": "2026-12-30T14:00:13+08:00",
+  "first_seen_at": "2026-12-30T14:44:58.417790+08:00",
   "category": "economic",
   "sentiment": null
  },
@@ -420,33 +447,6 @@
   "published_at": "2026-12-29T23:15:20+08:00",
   "first_seen_at": "2026-12-29T23:33:15.981562+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-  "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T23:13:00+08:00",
-  "first_seen_at": "2026-12-29T23:33:19.867318+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-  "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-29T23:00:02+08:00",
-  "first_seen_at": "2026-12-29T23:33:15.981562+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-  "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-29T23:00:00+08:00",
-  "first_seen_at": "2026-12-29T23:03:18.471475+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
