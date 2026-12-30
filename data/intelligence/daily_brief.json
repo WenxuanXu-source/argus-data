@@ -1,14 +1,14 @@
 {
  "brief_date": "2026-12-30",
- "created_at": "2026-12-30T11:54:55.758382+08:00",
+ "created_at": "2026-12-30T12:11:01.040150+08:00",
  "narrative": null,
  "sections": {
   "2_market_overview": [
    {
     "symbol": "^GSPC",
-    "last_ts": "2026-12-28T08:00:00+08:00",
-    "last_close": 7389.5400390625,
-    "change_1d_pct": -0.557
+    "last_ts": "2026-12-29T08:00:00+08:00",
+    "last_close": 7393.39990234375,
+    "change_1d_pct": 0.052
    },
    {
     "symbol": "^IXIC",
@@ -105,8 +105,8 @@
   "1_executive_summary": {
    "stats": {
     "news_24h": 94,
-    "events_today": 95,
-    "predictions_open": 46
+    "events_today": 99,
+    "predictions_open": 62
    },
    "top_events": [
     {
@@ -229,7 +229,88 @@
    }
   ],
   "7_argus_predictions": {
-   "new_today": [],
+   "new_today": [
+    {
+     "symbol": "SOXL",
+     "horizon": "20d",
+     "model_id": "historical_analog",
+     "direction": "down",
+     "expires_at": "2027-01-29T12:01:29.270214+08:00",
+     "probability": 0.5637
+    },
+    {
+     "symbol": "SOXL",
+     "horizon": "60d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-03-30T12:01:30.118165+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "INTC",
+     "horizon": "20d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-01-29T12:01:31.086688+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "INTC",
+     "horizon": "60d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-03-30T12:01:31.905126+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "ASML",
+     "horizon": "20d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-01-29T12:01:32.772583+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "ASML",
+     "horizon": "60d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-03-30T12:01:33.572124+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "TSLA",
+     "horizon": "20d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-01-29T12:01:34.505056+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "TSLA",
+     "horizon": "60d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-03-30T12:01:35.358547+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "AAPL",
+     "horizon": "20d",
+     "model_id": "historical_analog",
+     "direction": null,
+     "expires_at": "2027-01-29T12:01:36.275671+08:00",
+     "probability": null
+    },
+    {
+     "symbol": "AAPL",
+     "horizon": "60d",
+     "model_id": "historical_analog",
+     "direction": "up",
+     "expires_at": "2027-03-30T12:01:37.105563+08:00",
+     "probability": 0.698
+    }
+   ],
    "expiring_within_3d": 0
   },
   "3_macro_intelligence": [

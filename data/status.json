@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:05:52.484908+00:00",
+ "generated_at": "2026-12-30T04:14:20.573027+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -14,6 +14,10 @@
   "fred": {
    "status": "ok",
    "checked_at": "2026-12-30T11:33:13.184004+08:00"
+  },
+  "nasdaq_trader_yahoo": {
+   "status": "degraded",
+   "checked_at": "2026-12-30T12:09:37.744528+08:00"
   },
   "polymarket_gamma": {
    "status": "ok",
