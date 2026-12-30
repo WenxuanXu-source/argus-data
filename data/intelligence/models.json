@@ -31,83 +31,31 @@
  ],
  "versions": [
   {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-NVDA-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "model_id": "polymarket_shrunk",
+   "version": "v2026-12-28",
+   "trained_at": "2026-12-30T12:19:33.138007+08:00",
    "train_window": {
-    "bars": 1254,
-    "symbol": "NVDA"
+    "n_markets": 10
    },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.2998,
-    "passed": false,
-    "test_n": 18,
-    "directional_accuracy": 0.4444
-   }
+   "oos_metrics": {}
   },
   {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SPCX-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "model_id": "momentum_logistic",
+   "version": "v2026-12-28",
+   "trained_at": "2026-12-30T12:19:33.138007+08:00",
    "train_window": {
-    "bars": 138,
-    "symbol": "SPCX"
+    "symbol": "BTCUSDT",
+    "n_total": 968,
+    "n_train": 726
    },
    "oos_metrics": {
-    "passed": false,
-    "test_n": 0
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SPCX-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
-   "train_window": {
-    "bars": 138,
-    "symbol": "SPCX"
-   },
-   "oos_metrics": {
-    "passed": false,
-    "test_n": 0
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-NVDA-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
-   "train_window": {
-    "bars": 1254,
-    "symbol": "NVDA"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.3376,
-    "passed": false,
-    "test_n": 18,
-    "directional_accuracy": 0.5556
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SOXL-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
-   "train_window": {
-    "bars": 1254,
-    "symbol": "SOXL"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.2579,
-    "passed": true,
-    "test_n": 18,
-    "directional_accuracy": 0.6667
+    "in_sample_acc": 0.5275
    }
   },
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-SOXL-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "SOXL"
@@ -123,7 +71,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-INTC-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "INTC"
@@ -139,7 +87,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-INTC-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "INTC"
@@ -155,7 +103,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-ASML-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "ASML"
@@ -171,7 +119,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-ASML-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "ASML"
@@ -187,7 +135,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-TSLA-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "TSLA"
@@ -203,7 +151,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-TSLA-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "TSLA"
@@ -219,7 +167,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-AAPL-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "AAPL"
@@ -235,7 +183,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-AAPL-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 1254,
     "symbol": "AAPL"
@@ -251,7 +199,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-SNDK-20d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 471,
     "symbol": "SNDK"
@@ -267,7 +215,7 @@
   {
    "model_id": "historical_analog",
    "version": "2026-12-30-SNDK-60d",
-   "trained_at": "2026-12-30T12:01:28.363437+08:00",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
    "train_window": {
     "bars": 471,
     "symbol": "SNDK"
@@ -281,6 +229,80 @@
    }
   },
   {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-SPCX-20d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 138,
+    "symbol": "SPCX"
+   },
+   "oos_metrics": {
+    "passed": false,
+    "test_n": 0
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-SPCX-60d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 138,
+    "symbol": "SPCX"
+   },
+   "oos_metrics": {
+    "passed": false,
+    "test_n": 0
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-NVDA-20d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "NVDA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3376,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.5556
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-NVDA-60d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "NVDA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2998,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.4444
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-SOXL-20d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "SOXL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2579,
+    "passed": true,
+    "test_n": 18,
+    "directional_accuracy": 0.6667
+   }
+  },
+  {
    "model_id": "ar1_macro",
    "version": "v2026-12-28",
    "trained_at": "2026-12-29T17:56:32.318307+08:00",
@@ -290,28 +312,6 @@
     "start": "2025-12-23"
    },
    "oos_metrics": {}
-  },
-  {
-   "model_id": "polymarket_shrunk",
-   "version": "v2026-12-28",
-   "trained_at": "2026-12-29T17:56:32.318307+08:00",
-   "train_window": {
-    "n_markets": 10
-   },
-   "oos_metrics": {}
-  },
-  {
-   "model_id": "momentum_logistic",
-   "version": "v2026-12-28",
-   "trained_at": "2026-12-29T17:56:32.318307+08:00",
-   "train_window": {
-    "symbol": "BTCUSDT",
-    "n_total": 968,
-    "n_train": 726
-   },
-   "oos_metrics": {
-    "in_sample_acc": 0.5275
-   }
   }
  ],
  "backtests": [

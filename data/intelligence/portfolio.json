@@ -38,6 +38,19 @@
     "QQQ": 0.1,
     "ETHUSDT": 0.1
    }
+  },
+  {
+   "ts": "2026-12-30T12:19:34+08:00",
+   "nav": 99973.63,
+   "cash": 79961.99,
+   "exposure": 0.2002,
+   "drawdown": 0.0001,
+   "volatility": 0.0022,
+   "sharpe": -2.434,
+   "weights": {
+    "QQQ": 0.1,
+    "ETHUSDT": 0.1001
+   }
   }
  ],
  "positions": [

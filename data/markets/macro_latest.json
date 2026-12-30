@@ -3,65 +3,65 @@
   "series_id": "DFEDTARU",
   "title": "Federal Funds Target Range - Upper Limit",
   "units": "Percent",
-  "obs_date": "2026-12-28",
+  "obs_date": "2026-12-29",
   "value": 4.25,
-  "vintage_date": "2026-12-28"
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS1MO",
   "title": "Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
-  "value": 4.34,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 4.36,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS3MO",
   "title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
-  "value": 4.45,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 4.5,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS2",
   "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
+  "obs_date": "2026-12-28",
   "value": 4.85,
-  "vintage_date": "2026-12-28"
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS5",
   "title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
-  "value": 4.86,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 4.87,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS10",
   "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
-  "value": 5.02,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 5.04,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DGS30",
   "title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-22",
-  "value": 5.41,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 5.44,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "T10YIE",
   "title": "10-Year Breakeven Inflation Rate",
   "units": "Percent",
-  "obs_date": "2026-12-24",
-  "value": 2.17,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 2.18,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "CPIAUCSL",
@@ -147,9 +147,9 @@
   "series_id": "DTWEXBGS",
   "title": "Nominal Broad U.S. Dollar Index",
   "units": "Index Jan 2006=100",
-  "obs_date": "2026-12-18",
-  "value": 125.8799,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-24",
+  "value": 125.3748,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DCOILWTICO",
@@ -163,33 +163,33 @@
   "series_id": "SP500",
   "title": "S&P 500",
   "units": "Index",
-  "obs_date": "2026-12-23",
-  "value": 7378.44,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 7393.4,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "NASDAQCOM",
   "title": "NASDAQ Composite",
   "units": "Index Feb 5, 1971=100",
-  "obs_date": "2026-12-24",
-  "value": 25187.15,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 25090.63,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "DJIA",
   "title": "Dow Jones Industrial Average",
   "units": "Index",
-  "obs_date": "2026-12-24",
-  "value": 50539.15,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 50455.94,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "VIXCLS",
   "title": "CBOE Volatility Index: VIX",
   "units": "Index",
-  "obs_date": "2026-12-24",
-  "value": 14.82,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-28",
+  "value": 15.43,
+  "vintage_date": "2026-12-30"
  },
  {
   "series_id": "GOLD_PRICE_USD",

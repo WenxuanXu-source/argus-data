@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T04:14:21.836513+00:00",
+ "generated_at": "2026-12-30T04:20:07.245290+00:00",
  "reports": [
   {
    "agent_id": "chief_analyst",
    "task": "每日综合简报",
    "status": "ok",
-   "started_at": "2026-12-29T17:57:01.871620+08:00",
-   "finished_at": "2026-12-29T17:57:01.872068+08:00",
+   "started_at": "2026-12-30T12:20:03.106628+08:00",
+   "finished_at": "2026-12-30T12:20:03.109323+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
@@ -15,60 +15,60 @@
       "quotes": [
        {
         "symbol": "BNBUSDT",
-        "last": 457.6,
-        "chg_7d_pct": 3.67
+        "last": 454.7,
+        "chg_7d_pct": 0.154
        },
        {
         "symbol": "BTCUSDT",
-        "last": 48534.29,
-        "chg_7d_pct": 7.74
+        "last": 47938.01,
+        "chg_7d_pct": 1.849
        },
        {
         "symbol": "ETHUSDT",
-        "last": 1539.01,
-        "chg_7d_pct": 3.466
+        "last": 1540.55,
+        "chg_7d_pct": 0.936
        },
        {
         "symbol": "SOLUSDT",
-        "last": 58.93,
-        "chg_7d_pct": 1.551
+        "last": 59.11,
+        "chg_7d_pct": -0.219
        },
        {
         "symbol": "XRPUSDT",
-        "last": 0.76,
-        "chg_7d_pct": 1.153
+        "last": 0.75,
+        "chg_7d_pct": -3.586
        }
       ],
       "derivatives": [
        {
         "symbol": "BTCUSDT",
-        "funding_rate": 5.71739855455e-05,
-        "open_interest": 3436595.330000014
+        "funding_rate": 6.01750656229e-05,
+        "open_interest": 3358150.3800000153
        },
        {
         "symbol": "ETHUSDT",
-        "funding_rate": 4.79168769376e-05,
-        "open_interest": 6804408.420000014
+        "funding_rate": 3.34481494067e-05,
+        "open_interest": 6861305.480000016
        },
        {
         "symbol": "SOLUSDT",
-        "funding_rate": 3.9609541583e-06,
-        "open_interest": 2845396.0400000024
+        "funding_rate": 0.0001,
+        "open_interest": 2837626.3600000017
        },
        {
         "symbol": "BNBUSDT",
-        "funding_rate": -1.74675463265e-05,
-        "open_interest": 6771297.0
+        "funding_rate": 6.0647125653e-06,
+        "open_interest": 6504544.0
        },
        {
         "symbol": "XRPUSDT",
-        "funding_rate": -5.8767380822e-06,
-        "open_interest": 822056.3799999999
+        "funding_rate": 5.67332105639e-05,
+        "open_interest": 791960.8799999998
        }
       ],
       "global": {
-       "BTC_DOMINANCE": 54.41344254167907,
-       "CRYPTO_TOTAL_MCAP": 1788729310265.45
+       "BTC_DOMINANCE": 54.13734929440142,
+       "CRYPTO_TOTAL_MCAP": 1785888401050.6072
       }
      },
      "data_intelligence": {
@@ -76,93 +76,147 @@
        {
         "id": "binance",
         "status": "ok",
-        "last_update": "2026-12-29 17:55:51.396611+08:00",
+        "last_update": "2026-12-30 12:18:24.032324+08:00",
         "missing": 0,
         "detail": null
        },
        {
         "id": "coingecko",
         "status": "ok",
-        "last_update": "2026-12-29 17:56:22.329232+08:00",
+        "last_update": "2026-12-30 12:18:43.833162+08:00",
         "missing": 0,
         "detail": null
        },
        {
         "id": "fred",
         "status": "ok",
-        "last_update": "2026-12-29 17:55:10.695273+08:00",
+        "last_update": "2026-12-30 12:16:27.766395+08:00",
         "missing": 0,
         "detail": null
        },
        {
-        "id": "polymarket_gamma",
-        "status": "down",
-        "last_update": "2026-12-29 02:37:17.135568+08:00",
+        "id": "nasdaq_trader_yahoo",
+        "status": "degraded",
+        "last_update": "2026-12-30 12:05:06.396396+08:00",
         "missing": 0,
-        "detail": "stale 55154s > 7200s"
+        "detail": "partial listed-universe chart coverage"
+       },
+       {
+        "id": "polymarket_gamma",
+        "status": "ok",
+        "last_update": "2026-12-30 12:19:16.970764+08:00",
+        "missing": 0,
+        "detail": null
        },
        {
         "id": "rss",
         "status": "ok",
-        "last_update": "2026-12-29 17:56:31.982107+08:00",
+        "last_update": "2026-12-30 12:19:32.564106+08:00",
         "missing": 0,
         "detail": null
        },
        {
+        "id": "stooq_bulk",
+        "status": "down",
+        "last_update": "2026-12-30 12:17:17.626861+08:00",
+        "missing": 0,
+        "detail": "The read operation timed out"
+       },
+       {
         "id": "yfinance",
         "status": "ok",
-        "last_update": "2026-12-29 17:55:37.556813+08:00",
+        "last_update": "2026-12-30 12:17:06.771671+08:00",
         "missing": 0,
         "detail": null
        }
       ],
       "tasks_24h": {
-       "error": 5,
+       "error": 26,
        "running": 1,
-       "ok": 96
+       "ok": 298
       }
      },
      "equity_research": {
       "quotes": [
        {
-        "symbol": "^VIX",
-        "last": 16.99,
-        "chg_1d_pct": 14.642
-       },
-       {
-        "symbol": "IWM",
-        "last": 267.47,
-        "chg_1d_pct": -0.224
-       },
-       {
-        "symbol": "^RUT",
-        "last": 2694.65,
-        "chg_1d_pct": -0.25
-       },
-       {
         "symbol": "^DJI",
-        "last": 50374.53,
-        "chg_1d_pct": -0.326
+        "last": 50455.94,
+        "chg_1d_pct": 0.162
        },
        {
         "symbol": "^GSPC",
-        "last": 7389.54,
-        "chg_1d_pct": -0.557
+        "last": 7393.4,
+        "chg_1d_pct": 0.052
        },
        {
         "symbol": "SPY",
-        "last": 735.9,
-        "chg_1d_pct": -0.585
+        "last": 736.27,
+        "chg_1d_pct": 0.05
        },
        {
         "symbol": "QQQ",
-        "last": 674.47,
-        "chg_1d_pct": -0.935
+        "last": 674.72,
+        "chg_1d_pct": 0.036
+       },
+       {
+        "symbol": "SPCX",
+        "last": 154.5,
+        "chg_1d_pct": 0.019
        },
        {
         "symbol": "^IXIC",
-        "last": 24943.25,
-        "chg_1d_pct": -0.968
+        "last": 24936.33,
+        "chg_1d_pct": -0.028
+       },
+       {
+        "symbol": "AAPL",
+        "last": 343.4,
+        "chg_1d_pct": -0.105
+       },
+       {
+        "symbol": "^RUT",
+        "last": 2686.33,
+        "chg_1d_pct": -0.309
+       },
+       {
+        "symbol": "IWM",
+        "last": 266.58,
+        "chg_1d_pct": -0.333
+       },
+       {
+        "symbol": "TSLA",
+        "last": 384.24,
+        "chg_1d_pct": -0.412
+       },
+       {
+        "symbol": "NVDA",
+        "last": 140.11,
+        "chg_1d_pct": -1.227
+       },
+       {
+        "symbol": "SNDK",
+        "last": 86.52,
+        "chg_1d_pct": -1.345
+       },
+       {
+        "symbol": "INTC",
+        "last": 57.5,
+        "chg_1d_pct": -1.608
+       },
+       {
+        "symbol": "ASML",
+        "last": 1375.28,
+        "chg_1d_pct": -1.914
+       },
+       {
+        "symbol": "SOXL",
+        "last": 37.2,
+        "chg_1d_pct": -5.794
+       },
+       {
+        "symbol": "^VIX",
+        "last": 15.55,
+        "chg_1d_pct": -8.476
        }
       ]
      },
@@ -177,8 +231,8 @@
        {
         "series": "CRYPTO_TOTAL_MCAP",
         "title": "总市值",
-        "value": 1788729310265.45,
-        "as_of": "2026-12-29"
+        "value": 1785888401050.6072,
+        "as_of": "2026-12-30"
        },
        {
         "series": "DCOILWTICO",
@@ -190,37 +244,37 @@
         "series": "DFEDTARU",
         "title": "Federal Funds Target Range - Upper Limit",
         "value": 4.25,
-        "as_of": "2026-12-28"
+        "as_of": "2026-12-29"
        },
        {
         "series": "DGS10",
         "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant",
-        "value": 5.02,
-        "as_of": "2026-12-22"
+        "value": 5.04,
+        "as_of": "2026-12-28"
        },
        {
         "series": "DGS2",
         "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant ",
         "value": 4.85,
-        "as_of": "2026-12-22"
+        "as_of": "2026-12-28"
        },
        {
         "series": "DTWEXBGS",
         "title": "Nominal Broad U.S. Dollar Index",
-        "value": 125.8799,
-        "as_of": "2026-12-18"
+        "value": 125.3748,
+        "as_of": "2026-12-24"
        },
        {
         "series": "GOLD_PRICE_USD",
         "title": "Gold Futures Price (COMEX GC=F)",
-        "value": 3605.89990234375,
-        "as_of": "2026-12-28"
+        "value": 3601.699951171875,
+        "as_of": "2026-12-29"
        },
        {
         "series": "T10YIE",
         "title": "10-Year Breakeven Inflation Rate",
-        "value": 2.17,
-        "as_of": "2026-12-24"
+        "value": 2.18,
+        "as_of": "2026-12-29"
        },
        {
         "series": "UNRATE",
@@ -232,60 +286,58 @@
      },
      "model_evaluation": {
       "by_model": [],
-      "total_predictions": 46,
-      "pending_evaluation": 46
+      "total_predictions": 91,
+      "pending_evaluation": 91
      },
      "news_intelligence": {
       "by_source_24h": {
-       "BBC Business": 48,
-       "The Guardian Business": 43,
-       "Cointelegraph": 31,
-       "CNBC Top News": 30,
+       "The Guardian Business": 33,
+       "Cointelegraph": 26,
        "MarketWatch": 21,
-       "Federal Reserve": 20,
-       "CoinDesk": 15,
-       "ECB": 15
+       "CoinDesk": 9,
+       "BBC Business": 5,
+       "Federal Reserve": 1
       },
       "headlines": [
        {
-        "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-        "source": "MarketWatch",
-        "published_at": "2026-12-29 02:13:00+08:00"
-       },
-       {
-        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-        "source": "The Guardian Business",
-        "published_at": "2026-12-29 01:46:51+08:00"
-       },
-       {
-        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-        "source": "MarketWatch",
-        "published_at": "2026-12-29 01:45:00+08:00"
-       },
-       {
-        "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-        "source": "MarketWatch",
-        "published_at": "2026-12-29 01:06:00+08:00"
-       },
-       {
-        "title": "The retirement cost families aren’t talking about",
-        "source": "MarketWatch",
-        "published_at": "2026-12-29 00:55:00+08:00"
-       },
-       {
-        "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
         "source": "Cointelegraph",
-        "published_at": "2026-12-29 00:43:29+08:00"
+        "published_at": "2026-12-30 11:58:16+08:00"
        },
        {
-        "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-        "source": "MarketWatch",
-        "published_at": "2026-12-28 23:58:00+08:00"
+        "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+        "source": "Cointelegraph",
+        "published_at": "2026-12-30 09:54:18+08:00"
        },
        {
-        "title": "Markets face two new threats as a wild year draws to a close",
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "source": "BBC Business",
+        "published_at": "2026-12-30 09:40:10+08:00"
+       },
+       {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "source": "BBC Business",
+        "published_at": "2026-12-30 09:21:01+08:00"
+       },
+       {
+        "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
         "source": "MarketWatch",
-        "published_at": "2026-12-28 23:39:00+08:00"
+        "published_at": "2026-12-30 07:11:00+08:00"
+       },
+       {
+        "title": "21Shares to shutter 9 US crypto ETFs in January",
+        "source": "Cointelegraph",
+        "published_at": "2026-12-30 07:02:40+08:00"
+       },
+       {
+        "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+        "source": "Cointelegraph",
+        "published_at": "2026-12-30 06:12:43+08:00"
+       },
+       {
+        "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+        "source": "Cointelegraph",
+        "published_at": "2026-12-30 06:09:54+08:00"
        }
       ]
      },
@@ -293,8 +345,8 @@
       "top_markets": [
        {
         "question": "Will the U.S. invade Iran before 2027?",
-        "volume": 85953865.975725,
-        "liquidity": 344294.751289,
+        "volume": 86413132.939479,
+        "liquidity": 333049.901271,
         "end_date": "2027-01-01 12:59:00+08:00"
        },
        {
@@ -305,8 +357,8 @@
        },
        {
         "question": "Will China invade Taiwan by end of 2026?",
-        "volume": 50527151.395046,
-        "liquidity": 309243.319026006,
+        "volume": 50948840.848888,
+        "liquidity": 245489.969049,
         "end_date": "2027-01-01 12:59:00+08:00"
        },
        {
@@ -323,37 +375,37 @@
        },
        {
         "question": "Will the Iranian regime fall before 2027?",
-        "volume": 35359932.992326,
-        "liquidity": 650592.017447004,
+        "volume": 35488198.339808,
+        "liquidity": 613306.441603002,
         "end_date": "2027-01-01 12:59:00+08:00"
        },
        {
         "question": "Putin out as President of Russia by December 31, 2026?",
-        "volume": 31135064.243158,
-        "liquidity": 229001.574605191,
+        "volume": 31253446.033158,
+        "liquidity": 288445.911166194,
         "end_date": "2027-01-01 12:59:00+08:00"
        },
        {
+        "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+        "volume": 29827559.100572,
+        "liquidity": 437557.76755624,
+        "end_date": "2028-11-08 12:59:00+08:00"
+       },
+       {
         "question": "Will Satoshi move any Bitcoin in 2026?",
-        "volume": 24811877.394161,
-        "liquidity": 239611.103170014,
+        "volume": 25059562.249583,
+        "liquidity": 189650.351547012,
         "end_date": "2027-01-01 12:59:00+08:00"
        },
        {
         "question": "Trump out as President before 2027?",
-        "volume": 20434641.361784,
-        "liquidity": 413911.021901017,
+        "volume": 20593599.928784,
+        "liquidity": 459327.973820017,
         "end_date": "2027-01-01 12:59:00+08:00"
-       },
-       {
-        "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-        "volume": 16186575.245407,
-        "liquidity": 340256.392222362,
-        "end_date": "2028-11-08 12:59:00+08:00"
        }
       ],
-      "n_prices_tracked": 48,
-      "n_extreme_probs": 40
+      "n_prices_tracked": 172,
+      "n_extreme_probs": 138
      },
      "quant_research": {
       "recent_backtests": [
@@ -754,17 +806,17 @@
       },
       "recent_events": [],
       "paper_portfolio": {
-       "nav": 99959.99,
+       "nav": 99973.63,
        "cash": 79961.99,
-       "exposure": 0.2001,
-       "drawdown": 0.0002
+       "exposure": 0.2002,
+       "drawdown": 0.0001
       }
      }
     },
-    "active_predictions": 46,
+    "active_predictions": 91,
     "paper_nav": {
-     "nav": 99959.99,
-     "drawdown": 0.0002
+     "nav": 99973.63,
+     "drawdown": 0.0001
     }
    }
   },
@@ -772,68 +824,68 @@
    "agent_id": "crypto_research",
    "task": "加密市场每日研究",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:38.354063+08:00",
-   "finished_at": "2026-12-29T17:56:38.354852+08:00",
+   "started_at": "2026-12-30T12:19:39.920672+08:00",
+   "finished_at": "2026-12-30T12:19:39.921049+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
     "quotes": [
      {
       "symbol": "BNBUSDT",
-      "last": 457.6,
-      "chg_7d_pct": 3.67
+      "last": 454.7,
+      "chg_7d_pct": 0.154
      },
      {
       "symbol": "BTCUSDT",
-      "last": 48534.29,
-      "chg_7d_pct": 7.74
+      "last": 47938.01,
+      "chg_7d_pct": 1.849
      },
      {
       "symbol": "ETHUSDT",
-      "last": 1539.01,
-      "chg_7d_pct": 3.466
+      "last": 1540.55,
+      "chg_7d_pct": 0.936
      },
      {
       "symbol": "SOLUSDT",
-      "last": 58.93,
-      "chg_7d_pct": 1.551
+      "last": 59.11,
+      "chg_7d_pct": -0.219
      },
      {
       "symbol": "XRPUSDT",
-      "last": 0.76,
-      "chg_7d_pct": 1.153
+      "last": 0.75,
+      "chg_7d_pct": -3.586
      }
     ],
     "derivatives": [
      {
       "symbol": "BTCUSDT",
-      "funding_rate": 5.71739855455e-05,
-      "open_interest": 3436595.330000014
+      "funding_rate": 6.01750656229e-05,
+      "open_interest": 3358150.3800000153
      },
      {
       "symbol": "ETHUSDT",
-      "funding_rate": 4.79168769376e-05,
-      "open_interest": 6804408.420000014
+      "funding_rate": 3.34481494067e-05,
+      "open_interest": 6861305.480000016
      },
      {
       "symbol": "SOLUSDT",
-      "funding_rate": 3.9609541583e-06,
-      "open_interest": 2845396.0400000024
+      "funding_rate": 0.0001,
+      "open_interest": 2837626.3600000017
      },
      {
       "symbol": "BNBUSDT",
-      "funding_rate": -1.74675463265e-05,
-      "open_interest": 6771297.0
+      "funding_rate": 6.0647125653e-06,
+      "open_interest": 6504544.0
      },
      {
       "symbol": "XRPUSDT",
-      "funding_rate": -5.8767380822e-06,
-      "open_interest": 822056.3799999999
+      "funding_rate": 5.67332105639e-05,
+      "open_interest": 791960.8799999998
      }
     ],
     "global": {
-     "BTC_DOMINANCE": 54.41344254167907,
-     "CRYPTO_TOTAL_MCAP": 1788729310265.45
+     "BTC_DOMINANCE": 54.13734929440142,
+     "CRYPTO_TOTAL_MCAP": 1785888401050.6072
     }
    }
   },
@@ -841,58 +893,72 @@
    "agent_id": "data_intelligence",
    "task": "数据源与采集健康检查",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:32.764382+08:00",
-   "finished_at": "2026-12-29T17:56:32.764724+08:00",
+   "started_at": "2026-12-30T12:19:34.561501+08:00",
+   "finished_at": "2026-12-30T12:19:34.561972+08:00",
    "narrative": null,
    "facts": {
     "sources": [
      {
       "id": "binance",
       "status": "ok",
-      "last_update": "2026-12-29 17:55:51.396611+08:00",
+      "last_update": "2026-12-30 12:18:24.032324+08:00",
       "missing": 0,
       "detail": null
      },
      {
       "id": "coingecko",
       "status": "ok",
-      "last_update": "2026-12-29 17:56:22.329232+08:00",
+      "last_update": "2026-12-30 12:18:43.833162+08:00",
       "missing": 0,
       "detail": null
      },
      {
       "id": "fred",
       "status": "ok",
-      "last_update": "2026-12-29 17:55:10.695273+08:00",
+      "last_update": "2026-12-30 12:16:27.766395+08:00",
       "missing": 0,
       "detail": null
      },
      {
-      "id": "polymarket_gamma",
-      "status": "down",
-      "last_update": "2026-12-29 02:37:17.135568+08:00",
+      "id": "nasdaq_trader_yahoo",
+      "status": "degraded",
+      "last_update": "2026-12-30 12:05:06.396396+08:00",
       "missing": 0,
-      "detail": "stale 55154s > 7200s"
+      "detail": "partial listed-universe chart coverage"
+     },
+     {
+      "id": "polymarket_gamma",
+      "status": "ok",
+      "last_update": "2026-12-30 12:19:16.970764+08:00",
+      "missing": 0,
+      "detail": null
      },
      {
       "id": "rss",
       "status": "ok",
-      "last_update": "2026-12-29 17:56:31.982107+08:00",
+      "last_update": "2026-12-30 12:19:32.564106+08:00",
       "missing": 0,
       "detail": null
      },
      {
+      "id": "stooq_bulk",
+      "status": "down",
+      "last_update": "2026-12-30 12:17:17.626861+08:00",
+      "missing": 0,
+      "detail": "The read operation timed out"
+     },
+     {
       "id": "yfinance",
       "status": "ok",
-      "last_update": "2026-12-29 17:55:37.556813+08:00",
+      "last_update": "2026-12-30 12:17:06.771671+08:00",
       "missing": 0,
       "detail": null
      }
     ],
     "tasks_24h": {
-     "error": 5,
+     "error": 26,
      "running": 1,
-     "ok": 96
+     "ok": 298
     }
    }
   },
@@ -900,51 +966,91 @@
    "agent_id": "equity_research",
    "task": "美股每日研究",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:35.578007+08:00",
-   "finished_at": "2026-12-29T17:56:35.578298+08:00",
+   "started_at": "2026-12-30T12:19:37.263822+08:00",
+   "finished_at": "2026-12-30T12:19:37.264408+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
     "quotes": [
      {
-      "symbol": "^VIX",
-      "last": 16.99,
-      "chg_1d_pct": 14.642
-     },
-     {
-      "symbol": "IWM",
-      "last": 267.47,
-      "chg_1d_pct": -0.224
-     },
-     {
-      "symbol": "^RUT",
-      "last": 2694.65,
-      "chg_1d_pct": -0.25
-     },
-     {
       "symbol": "^DJI",
-      "last": 50374.53,
-      "chg_1d_pct": -0.326
+      "last": 50455.94,
+      "chg_1d_pct": 0.162
      },
      {
       "symbol": "^GSPC",
-      "last": 7389.54,
-      "chg_1d_pct": -0.557
+      "last": 7393.4,
+      "chg_1d_pct": 0.052
      },
      {
       "symbol": "SPY",
-      "last": 735.9,
-      "chg_1d_pct": -0.585
+      "last": 736.27,
+      "chg_1d_pct": 0.05
      },
      {
       "symbol": "QQQ",
-      "last": 674.47,
-      "chg_1d_pct": -0.935
+      "last": 674.72,
+      "chg_1d_pct": 0.036
+     },
+     {
+      "symbol": "SPCX",
+      "last": 154.5,
+      "chg_1d_pct": 0.019
      },
      {
       "symbol": "^IXIC",
-      "last": 24943.25,
-      "chg_1d_pct": -0.968
+      "last": 24936.33,
+      "chg_1d_pct": -0.028
+     },
+     {
+      "symbol": "AAPL",
+      "last": 343.4,
+      "chg_1d_pct": -0.105
+     },
+     {
+      "symbol": "^RUT",
+      "last": 2686.33,
+      "chg_1d_pct": -0.309
+     },
+     {
+      "symbol": "IWM",
+      "last": 266.58,
+      "chg_1d_pct": -0.333
+     },
+     {
+      "symbol": "TSLA",
+      "last": 384.24,
+      "chg_1d_pct": -0.412
+     },
+     {
+      "symbol": "NVDA",
+      "last": 140.11,
+      "chg_1d_pct": -1.227
+     },
+     {
+      "symbol": "SNDK",
+      "last": 86.52,
+      "chg_1d_pct": -1.345
+     },
+     {
+      "symbol": "INTC",
+      "last": 57.5,
+      "chg_1d_pct": -1.608
+     },
+     {
+      "symbol": "ASML",
+      "last": 1375.28,
+      "chg_1d_pct": -1.914
+     },
+     {
+      "symbol": "SOXL",
+      "last": 37.2,
+      "chg_1d_pct": -5.794
+     },
+     {
+      "symbol": "^VIX",
+      "last": 15.55,
+      "chg_1d_pct": -8.476
      }
     ]
    }
@@ -953,8 +1059,8 @@
    "agent_id": "macro_research",
    "task": "宏观经济每日研究",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:44.209691+08:00",
-   "finished_at": "2026-12-29T17:56:44.210163+08:00",
+   "started_at": "2026-12-30T12:19:46.217762+08:00",
+   "finished_at": "2026-12-30T12:19:46.218874+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
@@ -968,8 +1074,8 @@
      {
       "series": "CRYPTO_TOTAL_MCAP",
       "title": "总市值",
-      "value": 1788729310265.45,
-      "as_of": "2026-12-29"
+      "value": 1785888401050.6072,
+      "as_of": "2026-12-30"
      },
      {
       "series": "DCOILWTICO",
@@ -981,37 +1087,37 @@
       "series": "DFEDTARU",
       "title": "Federal Funds Target Range - Upper Limit",
       "value": 4.25,
-      "as_of": "2026-12-28"
+      "as_of": "2026-12-29"
      },
      {
       "series": "DGS10",
       "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant",
-      "value": 5.02,
-      "as_of": "2026-12-22"
+      "value": 5.04,
+      "as_of": "2026-12-28"
      },
      {
       "series": "DGS2",
       "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant ",
       "value": 4.85,
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-28"
      },
      {
       "series": "DTWEXBGS",
       "title": "Nominal Broad U.S. Dollar Index",
-      "value": 125.8799,
-      "as_of": "2026-12-18"
+      "value": 125.3748,
+      "as_of": "2026-12-24"
      },
      {
       "series": "GOLD_PRICE_USD",
       "title": "Gold Futures Price (COMEX GC=F)",
-      "value": 3605.89990234375,
-      "as_of": "2026-12-28"
+      "value": 3601.699951171875,
+      "as_of": "2026-12-29"
      },
      {
       "series": "T10YIE",
       "title": "10-Year Breakeven Inflation Rate",
-      "value": 2.17,
-      "as_of": "2026-12-24"
+      "value": 2.18,
+      "as_of": "2026-12-29"
      },
      {
       "series": "UNRATE",
@@ -1026,75 +1132,73 @@
    "agent_id": "model_evaluation",
    "task": "模型与预测评估",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:56.163133+08:00",
-   "finished_at": "2026-12-29T17:56:56.163591+08:00",
+   "started_at": "2026-12-30T12:19:57.825892+08:00",
+   "finished_at": "2026-12-30T12:19:57.835681+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
     "by_model": [],
-    "total_predictions": 46,
-    "pending_evaluation": 46
+    "total_predictions": 91,
+    "pending_evaluation": 91
    }
   },
   {
    "agent_id": "news_intelligence",
    "task": "新闻情报汇总",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:47.731860+08:00",
-   "finished_at": "2026-12-29T17:56:47.732219+08:00",
+   "started_at": "2026-12-30T12:19:49.815072+08:00",
+   "finished_at": "2026-12-30T12:19:49.816786+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
     "by_source_24h": {
-     "BBC Business": 48,
-     "The Guardian Business": 43,
-     "Cointelegraph": 31,
-     "CNBC Top News": 30,
+     "The Guardian Business": 33,
+     "Cointelegraph": 26,
      "MarketWatch": 21,
-     "Federal Reserve": 20,
-     "CoinDesk": 15,
-     "ECB": 15
+     "CoinDesk": 9,
+     "BBC Business": 5,
+     "Federal Reserve": 1
     },
     "headlines": [
      {
-      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-      "source": "MarketWatch",
-      "published_at": "2026-12-29 02:13:00+08:00"
-     },
-     {
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "source": "The Guardian Business",
-      "published_at": "2026-12-29 01:46:51+08:00"
-     },
-     {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "source": "MarketWatch",
-      "published_at": "2026-12-29 01:45:00+08:00"
-     },
-     {
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "source": "MarketWatch",
-      "published_at": "2026-12-29 01:06:00+08:00"
-     },
-     {
-      "title": "The retirement cost families aren’t talking about",
-      "source": "MarketWatch",
-      "published_at": "2026-12-29 00:55:00+08:00"
-     },
-     {
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "source": "Cointelegraph",
-      "published_at": "2026-12-29 00:43:29+08:00"
+      "published_at": "2026-12-30 11:58:16+08:00"
      },
      {
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "source": "MarketWatch",
-      "published_at": "2026-12-28 23:58:00+08:00"
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30 09:54:18+08:00"
      },
      {
-      "title": "Markets face two new threats as a wild year draws to a close",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "source": "BBC Business",
+      "published_at": "2026-12-30 09:40:10+08:00"
+     },
+     {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC Business",
+      "published_at": "2026-12-30 09:21:01+08:00"
+     },
+     {
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
       "source": "MarketWatch",
-      "published_at": "2026-12-28 23:39:00+08:00"
+      "published_at": "2026-12-30 07:11:00+08:00"
+     },
+     {
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30 07:02:40+08:00"
+     },
+     {
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30 06:12:43+08:00"
+     },
+     {
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30 06:09:54+08:00"
      }
     ]
    }
@@ -1103,16 +1207,16 @@
    "agent_id": "prediction_market",
    "task": "Polymarket 每日研究",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:41.280129+08:00",
-   "finished_at": "2026-12-29T17:56:41.280678+08:00",
+   "started_at": "2026-12-30T12:19:42.616558+08:00",
+   "finished_at": "2026-12-30T12:19:42.622879+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
     "top_markets": [
      {
       "question": "Will the U.S. invade Iran before 2027?",
-      "volume": 85953865.975725,
-      "liquidity": 344294.751289,
+      "volume": 86413132.939479,
+      "liquidity": 333049.901271,
       "end_date": "2027-01-01 12:59:00+08:00"
      },
      {
@@ -1123,8 +1227,8 @@
      },
      {
       "question": "Will China invade Taiwan by end of 2026?",
-      "volume": 50527151.395046,
-      "liquidity": 309243.319026006,
+      "volume": 50948840.848888,
+      "liquidity": 245489.969049,
       "end_date": "2027-01-01 12:59:00+08:00"
      },
      {
@@ -1141,45 +1245,45 @@
      },
      {
       "question": "Will the Iranian regime fall before 2027?",
-      "volume": 35359932.992326,
-      "liquidity": 650592.017447004,
+      "volume": 35488198.339808,
+      "liquidity": 613306.441603002,
       "end_date": "2027-01-01 12:59:00+08:00"
      },
      {
       "question": "Putin out as President of Russia by December 31, 2026?",
-      "volume": 31135064.243158,
-      "liquidity": 229001.574605191,
+      "volume": 31253446.033158,
+      "liquidity": 288445.911166194,
       "end_date": "2027-01-01 12:59:00+08:00"
      },
      {
+      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "volume": 29827559.100572,
+      "liquidity": 437557.76755624,
+      "end_date": "2028-11-08 12:59:00+08:00"
+     },
+     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
-      "volume": 24811877.394161,
-      "liquidity": 239611.103170014,
+      "volume": 25059562.249583,
+      "liquidity": 189650.351547012,
       "end_date": "2027-01-01 12:59:00+08:00"
      },
      {
       "question": "Trump out as President before 2027?",
-      "volume": 20434641.361784,
-      "liquidity": 413911.021901017,
+      "volume": 20593599.928784,
+      "liquidity": 459327.973820017,
       "end_date": "2027-01-01 12:59:00+08:00"
-     },
-     {
-      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-      "volume": 16186575.245407,
-      "liquidity": 340256.392222362,
-      "end_date": "2028-11-08 12:59:00+08:00"
      }
     ],
-    "n_prices_tracked": 48,
-    "n_extreme_probs": 40
+    "n_prices_tracked": 172,
+    "n_extreme_probs": 138
    }
   },
   {
    "agent_id": "quant_research",
    "task": "量化研究进展",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:50.621787+08:00",
-   "finished_at": "2026-12-29T17:56:50.622243+08:00",
+   "started_at": "2026-12-30T12:19:52.447841+08:00",
+   "finished_at": "2026-12-30T12:19:52.448375+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
@@ -1543,8 +1647,8 @@
    "agent_id": "rd",
    "task": "自主研究假设生成",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:59.024687+08:00",
-   "finished_at": "2026-12-29T17:56:59.029481+08:00",
+   "started_at": "2026-12-30T12:20:00.477388+08:00",
+   "finished_at": "2026-12-30T12:20:00.480475+08:00",
    "narrative": null,
    "facts": {
     "_empty": false,
@@ -1578,8 +1682,8 @@
    "agent_id": "risk_manager",
    "task": "风险监督报告",
    "status": "ok",
-   "started_at": "2026-12-29T17:56:53.440959+08:00",
-   "finished_at": "2026-12-29T17:56:53.441204+08:00",
+   "started_at": "2026-12-30T12:19:55.121671+08:00",
+   "finished_at": "2026-12-30T12:19:55.122198+08:00",
    "narrative": null,
    "facts": {
     "limits": {
@@ -1598,10 +1702,10 @@
     },
     "recent_events": [],
     "paper_portfolio": {
-     "nav": 99959.99,
+     "nav": 99973.63,
      "cash": 79961.99,
-     "exposure": 0.2001,
-     "drawdown": 0.0002
+     "exposure": 0.2002,
+     "drawdown": 0.0001
     }
    }
   }

@@ -1,5 +1,14 @@
 [
  {
+  "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+  "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2026-12-30T11:58:16+08:00",
+  "first_seen_at": "2026-12-30T12:19:19.078597+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -436,15 +445,6 @@
   "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
   "source": "MarketWatch",
   "published_at": "2026-12-29T20:30:00+08:00",
-  "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
-  "category": "financial",
-  "sentiment": null
- },
- {
-  "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-  "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "published_at": "2026-12-29T20:28:00+08:00",
   "first_seen_at": "2026-12-29T22:05:38.448772+08:00",
   "category": "financial",
   "sentiment": null
