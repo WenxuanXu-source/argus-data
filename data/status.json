@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:44:56.163960+00:00",
+ "generated_at": "2026-12-30T12:14:56.240391+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -25,7 +25,7 @@
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-30T19:15:04.559692+08:00"
+   "checked_at": "2026-12-30T19:45:05.038136+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -37,6 +37,11 @@
   }
  },
  "recent_tasks": [
+  {
+   "kind": "system.quality",
+   "status": "running",
+   "finished_at": null
+  },
   {
    "kind": "system.publish",
    "status": "running",
@@ -53,39 +58,34 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-30T19:29:56.170878+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T19:14:56.406329+08:00"
+   "finished_at": "2026-12-30T19:59:56.185497+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-30T19:14:56.264833+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-30T19:14:56.264083+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-30T19:14:56.290842+08:00"
+   "finished_at": "2026-12-30T19:44:56.221375+08:00"
   },
   {
    "kind": "system.publish",
    "status": "error",
-   "finished_at": "2026-12-30T19:15:38.328487+08:00"
+   "finished_at": "2026-12-30T19:45:39.155463+08:00"
   },
   {
    "kind": "collect.news",
    "status": "ok",
-   "finished_at": "2026-12-30T19:15:04.563476+08:00"
+   "finished_at": "2026-12-30T19:45:05.040321+08:00"
   }
  ],
  "row_counts": {
