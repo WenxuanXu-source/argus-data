@@ -498,7 +498,7 @@
   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 51626332.150507,
-  "liquidity": 1387037.049938,
+  "liquidity": 1390960.289098,
   "outcomes": [
    {
     "token_id": "["
@@ -4504,7 +4504,7 @@
   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 20149906.170815,
-  "liquidity": 833210.064300994,
+  "liquidity": 833177.650300994,
   "outcomes": [
    {
     "token_id": "83783489454659420807679723574840032660002326710045123865554753994450797728825"
@@ -4536,7 +4536,7 @@
   "slug": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 19233495.692831,
-  "liquidity": 211851.234347019,
+  "liquidity": 211029.978547019,
   "outcomes": [
    {
     "token_id": "90227223115596293448966158151606153337847900483048338623540402385929720677904"
@@ -5546,8 +5546,8 @@
   "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
   "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
-  "volume": 13586048.521254,
-  "liquidity": 398410.071671666,
+  "volume": 13586343.491254,
+  "liquidity": 425406.522831666,
   "outcomes": [
    {
     "token_id": "["
@@ -7063,8 +7063,8 @@
   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 9853043.157586,
-  "liquidity": 1455975.9264666,
+  "volume": 9888386.445208,
+  "liquidity": 1492282.47793372,
   "outcomes": [
    {
     "token_id": "["
@@ -8567,8 +8567,8 @@
   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 7341657.337506,
-  "liquidity": 1032165.02649366,
+  "volume": 7348407.337506,
+  "liquidity": 1064827.62229366,
   "outcomes": [
    {
     "token_id": "["
@@ -9575,8 +9575,8 @@
   "question": "Will François Hollande win the 2027 French presidential election?",
   "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
   "end_date": "2027-04-19T11:59:00+08:00",
-  "volume": 6390466.197994,
-  "liquidity": 414276.648674652,
+  "volume": 6390483.512181,
+  "liquidity": 409540.599904652,
   "outcomes": [
    {
     "token_id": "35420390481420086914303850503269939905315993511859334440549793606783994509563",
@@ -10093,8 +10093,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6146542.326366,
-  "liquidity": 878555.760343024,
+  "volume": 6185917.226366,
+  "liquidity": 875179.092773024,
   "outcomes": [
    {
     "token_id": "["
@@ -10592,8 +10592,8 @@
   "question": "Will China invade Taiwan by December 31, 2027?",
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
-  "volume": 5882606.489133,
-  "liquidity": 763556.41024859,
+  "volume": 5931093.5988,
+  "liquidity": 763508.96377109,
   "outcomes": [
    {
     "token_id": "["
@@ -11596,6 +11596,502 @@
   ]
  },
  {
+  "condition_id": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+  "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+  "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+  "end_date": "2027-01-28T12:59:00+08:00",
+  "volume": 5474160.705082,
+  "liquidity": 499749.463984002,
+  "outcomes": [
+   {
+    "token_id": "["
+   },
+   {
+    "token_id": "\""
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "\""
+   },
+   {
+    "token_id": ","
+   },
+   {
+    "token_id": " "
+   },
+   {
+    "token_id": "\""
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "8"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "7"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "3"
+   },
+   {
+    "token_id": "4"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "6"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "1"
+   },
+   {
+    "token_id": "0"
+   },
+   {
+    "token_id": "2"
+   },
+   {
+    "token_id": "5"
+   },
+   {
+    "token_id": "9"
+   },
+   {
+    "token_id": "\""
+   },
+   {
+    "token_id": "]"
+   }
+  ]
+ },
+ {
   "condition_id": "0x757c144993b3cb831e04c42bfcff8c18864c7da4f4688a5939d2f62e031cbc87",
   "question": "Will 10 Fed rate cuts happen in 2026?",
   "slug": "will-10-fed-rate-cuts-happen-in-2026",
@@ -12095,508 +12591,12 @@
   ]
  },
  {
-  "condition_id": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
-  "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-  "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-  "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5434785.805083,
-  "liquidity": 502764.492744002,
-  "outcomes": [
-   {
-    "token_id": "["
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": ","
-   },
-   {
-    "token_id": " "
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "8"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "7"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "3"
-   },
-   {
-    "token_id": "4"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "6"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "1"
-   },
-   {
-    "token_id": "0"
-   },
-   {
-    "token_id": "2"
-   },
-   {
-    "token_id": "5"
-   },
-   {
-    "token_id": "9"
-   },
-   {
-    "token_id": "\""
-   },
-   {
-    "token_id": "]"
-   }
-  ]
- },
- {
   "condition_id": "0x21cd6160d9de634104b719d50afa4a8ebfa3d0cd10609bf752c77b66f7bbd6a7",
   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5394829.2625,
-  "liquidity": 320792.790127017,
+  "volume": 5434206.162472,
+  "liquidity": 326428.73249801,
   "outcomes": [
    {
     "token_id": "["
@@ -13091,8 +13091,8 @@
   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 5040351.727658,
-  "liquidity": 1100713.970748019,
+  "volume": 5064888.817658,
+  "liquidity": 1174521.425218019,
   "outcomes": [
    {
     "token_id": "["
@@ -13603,8 +13603,8 @@
   "question": "Russia x Ukraine ceasefire by December 31, 2026?",
   "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 3974065.754522,
-  "liquidity": 120053.061846027,
+  "volume": 3974077.584522,
+  "liquidity": 120049.870436027,
   "outcomes": [
    {
     "token_id": "["
@@ -15124,17 +15124,17 @@
   "slug": "will-tom-cotton-win-the-2028-us-presidential-election",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 2943107.634667,
-  "liquidity": 554240.282081,
+  "liquidity": 554291.221681,
   "outcomes": [
    {
     "token_id": "56114071801627868962796345927407759352134024540758530261292405761584104631958",
-    "ts": "2027-01-01T21:07:21+08:00",
+    "ts": "2027-01-01T21:37:21+08:00",
     "probability": 0.0015,
     "volume": null
    },
    {
     "token_id": "699760440443572634226889331587639832193469028348897842277726584908934436456",
-    "ts": "2027-01-01T21:07:21+08:00",
+    "ts": "2027-01-01T21:37:21+08:00",
     "probability": 0.9985,
     "volume": null
    }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:37:51.557016+00:00",
+ "generated_at": "2027-01-01T13:52:51.558891+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2027-01-01T21:08:26.326160+08:00"
+   "checked_at": "2027-01-01T21:38:18.879943+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2027-01-01T21:08:10.705355+08:00"
+   "checked_at": "2027-01-01T21:37:59.753295+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -37,24 +37,44 @@
   },
   "yfinance_intraday": {
    "status": "degraded",
-   "checked_at": "2027-01-01T21:30:07.146746+08:00"
+   "checked_at": "2027-01-01T21:45:40.575461+08:00"
   }
  },
  "recent_tasks": [
+  {
+   "kind": "ops.heartbeat",
+   "status": "running",
+   "finished_at": null
+  },
   {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
+   "kind": "collect.equity_intraday",
+   "status": "ok",
+   "finished_at": "2027-01-01T21:45:40.580708+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-01T21:37:51.568557+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-01T21:37:59.320219+08:00"
+  },
+  {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-01T21:37:59.756137+08:00"
   },
   {
    "kind": "collect.polymarket",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-01T21:38:18.882711+08:00"
   },
   {
    "kind": "collect.equity_intraday",
@@ -70,34 +90,14 @@
    "kind": "system.publish",
    "status": "ok",
    "finished_at": "2027-01-01T21:23:09.847100+08:00"
-  },
-  {
-   "kind": "collect.equity_intraday",
-   "status": "ok",
-   "finished_at": "2027-01-01T21:15:20.440455+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2027-01-01T21:07:51.661577+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-01T21:07:51.660355+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2027-01-01T21:07:51.780627+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23230,
   "macro_observations": 144246,
-  "polymarket_prices": 369949,
-  "news_items": 438,
+  "polymarket_prices": 373441,
+  "news_items": 440,
   "trades": 3,
   "predictions": 120
  }
