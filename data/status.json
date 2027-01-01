@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:44:56.169404+00:00",
+ "generated_at": "2027-01-01T10:19:35.870450+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -25,7 +25,7 @@
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2026-12-31T12:15:05.970059+08:00"
+   "checked_at": "2026-12-31T12:45:03.125142+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -38,17 +38,7 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
-  },
-  {
    "kind": "system.publish",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.news",
    "status": "running",
    "finished_at": null
   },
@@ -58,34 +48,44 @@
    "finished_at": null
   },
   {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:29:56.163402+08:00"
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-31T12:14:56.283219+08:00"
+   "finished_at": "2027-01-01T18:19:35.845925+08:00"
   },
   {
-   "kind": "risk.daily_check",
+   "kind": "ops.heartbeat",
    "status": "ok",
-   "finished_at": "2026-12-31T12:14:56.272656+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:14:56.255827+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:14:56.281891+08:00"
+   "finished_at": "2026-12-31T12:44:58.391556+08:00"
   },
   {
    "kind": "system.publish",
    "status": "error",
-   "finished_at": "2026-12-31T12:15:37.065973+08:00"
+   "finished_at": "2026-12-31T12:45:35.667492+08:00"
+  },
+  {
+   "kind": "collect.news",
+   "status": "ok",
+   "finished_at": "2026-12-31T12:45:03.128544+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "error",
+   "finished_at": "2026-12-31T12:45:11.678462+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2026-12-31T12:29:56.163402+08:00"
   }
  ],
  "row_counts": {
