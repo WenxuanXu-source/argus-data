@@ -12,22 +12,22 @@
  {
   "symbol": "ASML",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 1375.280029296875,
-  "last_volume": 912500.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 1354.2900390625,
+  "last_volume": 635600.0,
   "source": "yfinance",
-  "change_1d_pct": -1.9135,
-  "change_7d_pct": -1.4983
+  "change_1d_pct": -0.9783,
+  "change_7d_pct": -3.8529
  },
  {
   "symbol": "INTC",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 57.5,
-  "last_volume": 58975600.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 55.52000045776367,
+  "last_volume": 57490700.0,
   "source": "yfinance",
-  "change_1d_pct": -1.6085,
-  "change_7d_pct": -1.8604
+  "change_1d_pct": -1.8561,
+  "change_7d_pct": -6.2162
  },
  {
   "symbol": "IWM",
@@ -42,12 +42,12 @@
  {
   "symbol": "NVDA",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 140.11000061035156,
-  "last_volume": 135419300.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 134.85000610351562,
+  "last_volume": 140789800.0,
   "source": "yfinance",
-  "change_1d_pct": -1.2267,
-  "change_7d_pct": 1.6985
+  "change_1d_pct": -1.3317,
+  "change_7d_pct": -4.6592
  },
  {
   "symbol": "QQQ",
@@ -62,52 +62,52 @@
  {
   "symbol": "SNDK",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 86.5199966430664,
-  "last_volume": 69672700.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 83.7699966430664,
+  "last_volume": 68844400.0,
   "source": "yfinance",
-  "change_1d_pct": -1.3455,
-  "change_7d_pct": -10.3884
+  "change_1d_pct": -2.0807,
+  "change_7d_pct": -8.797
  },
  {
   "symbol": "SOXL",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 37.20000076293945,
-  "last_volume": 134617900.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 33.70000076293945,
+  "last_volume": 164457600.0,
   "source": "yfinance",
-  "change_1d_pct": -5.7942,
-  "change_7d_pct": -17.1991
+  "change_1d_pct": -4.856,
+  "change_7d_pct": -23.5314
  },
  {
   "symbol": "SPCX",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 154.5,
-  "last_volume": 84853400.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 152.33999633789062,
+  "last_volume": 55641900.0,
   "source": "yfinance",
-  "change_1d_pct": 0.0194,
-  "change_7d_pct": 1.3713
+  "change_1d_pct": 0.8874,
+  "change_7d_pct": 0.3756
  },
  {
   "symbol": "SPY",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 736.27001953125,
-  "last_volume": 32702900.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 723.4099731445312,
+  "last_volume": 65456400.0,
   "source": "yfinance",
-  "change_1d_pct": 0.0503,
-  "change_7d_pct": 2.7158
+  "change_1d_pct": -0.8498,
+  "change_7d_pct": -1.1032
  },
  {
   "symbol": "TSLA",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 384.239990234375,
-  "last_volume": 15639800.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 389.989990234375,
+  "last_volume": 24193400.0,
   "source": "yfinance",
-  "change_1d_pct": -0.4121,
-  "change_7d_pct": 2.1833
+  "change_1d_pct": 0.6322,
+  "change_7d_pct": -0.3959
  },
  {
   "symbol": "^DJI",

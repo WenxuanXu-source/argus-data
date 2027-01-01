@@ -1,6 +1,702 @@
 {
- "generated_at": "2027-01-01T10:19:39.525467+00:00",
+ "generated_at": "2027-01-01T10:31:03.015681+00:00",
  "events": [
+  {
+   "event_key": "659efa00b7b8821aecefad7e",
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "2a762d45977f687d6b8d842e",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "1bf48eb4d41dbdfa00bc67a5",
+   "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "503f70dd1466404956eb2c0f",
+   "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "c481b02352182d66f305baf7",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "846eaeead33bce45a003e7c7",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:37.608839+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "93c5d9c4b592bdf980d897ec",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "4a35d412eed154ff62a7f3f0",
+   "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "cc9e0edb710aa1ccdcc0ce78",
+   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "9b0c9554a0f06164f722574e",
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "27ffecf9bf8ffa26a1155f0b",
+   "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "category": "uncategorized",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "381b4777c630fbc44bce4f31",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "07ba46caae77718ffbb5656c",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "e75248251de14909d10df190",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "BBC Business"
+  },
+  {
+   "event_key": "11112f8b457e32cc2a1a85fa",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "55943796544a9f8e1d11276e",
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "5db3c68d991f91d9b4af9216",
+   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "e831d26d98b9fe7f1bf3db69",
+   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "627428cff0c997a8e12454fb",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "MarketWatch"
+  },
+  {
+   "event_key": "2beadeb38cdf3fee98cabb5e",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "89ee0cc69a5ac2a46c978440",
+   "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "a4d83c1525d762384051c0c7",
+   "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "c6b8edf79d65efc4ba2d7618",
+   "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "29284c6dca9e2b051aedc141",
+   "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "b3664474063fbb0c06d49491",
+   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "51e080235964333235fa5ca1",
+   "title": "Why has the US banned Chinese cars?",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "BBC Business"
+  },
+  {
+   "event_key": "3f53947163d8d5ff8592f049",
+   "title": "Crypto's center of gravity moves to New York",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "32f820f8b0f3c2252c31dcc7",
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "867875b2e67d0089b7de8de7",
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "0f916eda6898d8df1ecf010e",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "e2000c948f9d5c064415547f",
+   "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "5750cb55e2dc87ca47e3ffbf",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "0a2641140aad1f3af527bf22",
+   "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "03a34875e739ef9b6d074bcf",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "BBC Business"
+  },
+  {
+   "event_key": "7e85e4083734089faf2d8c3d",
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "845912bf29c6ec1f2640ba6b",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "b96f1b94f00653c4fe5a1317",
+   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "c5b9c2c1cde67a0af9fdff55",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "9c2e4d448a151a0576e4133f",
+   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "BBC Business"
+  },
+  {
+   "event_key": "0151670edf2a7e8d3e220f07",
+   "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "80c3e33e81715926b7952bc7",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "72f66ae66e7e0ed490dc4990",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "category": "geopolitical",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "a55f872b0887d88d2edfb83a",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "d1a3742ef4893ce6d469a152",
+   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "4da0cd2973ccb3c447a98479",
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "0cfc7bd58694b76abc04a407",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "3eeaa0116b73d57757233859",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "The Guardian Business"
+  },
+  {
+   "event_key": "49d7fa708be831bf9c8c9cd1",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "90a99eccc446d9913fb91509",
+   "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "37852d057c23513a312e249f",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "category": "regulatory",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "aea1923cecc2ac1ce0775eda",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Federal Reserve"
+  },
+  {
+   "event_key": "ac19f76422719b6a77588885",
+   "title": "New York says new stablecoin regime meets GENIUS Act standards",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "d638c8ee61dbbcd26338ae4d",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "aba33adc7244517f9d64be13",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "category": "monetary_policy",
+   "kind": "news_event",
+   "importance": 3.0,
+   "confidence": 0.6,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "Cointelegraph"
+  },
+  {
+   "event_key": "cffa250b6e2795dd84dac85f",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "category": "technology",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "BBC Business"
+  },
+  {
+   "event_key": "8373d3c577de7469acbec931",
+   "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+   "category": "crypto_event",
+   "kind": "news_event",
+   "importance": 2.0,
+   "confidence": 0.4,
+   "status": "open",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "CoinDesk"
+  },
+  {
+   "event_key": "a30c4991e8fd65ce9bea4630",
+   "title": "Polymarket 概率突变 0.55→0.79: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
+   "category": "prediction_market_event",
+   "kind": "probability_shift",
+   "importance": 4.35,
+   "confidence": 0.9,
+   "status": "researching",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "polymarket"
+  },
+  {
+   "event_key": "5d2d11c65f3f52c20d5f8509",
+   "title": "Polymarket 概率突变 0.45→0.21: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
+   "category": "prediction_market_event",
+   "kind": "probability_shift",
+   "importance": 4.35,
+   "confidence": 0.9,
+   "status": "researching",
+   "detected_at": "2027-01-01T18:27:21.339876+08:00",
+   "related_assets": [],
+   "source": "polymarket"
+  },
   {
    "event_key": "8b08e442c112d07870b2a5b1",
    "title": "Polymarket 概率突变 0.42→0.49: Spread: Oregon (-6.5)",
@@ -24,716 +720,12 @@
    "detected_at": "2026-12-30T12:10:50.211399+08:00",
    "related_assets": [],
    "source": "polymarket"
-  },
-  {
-   "event_key": "f7caff8051dc7c7d465adfbd",
-   "title": "Polymarket 概率突变 0.54→0.46: Rockets vs. Lakers",
-   "category": "prediction_market_event",
-   "kind": "probability_shift",
-   "importance": 2.85,
-   "confidence": 0.9,
-   "status": "open",
-   "detected_at": "2026-12-30T12:10:50.211399+08:00",
-   "related_assets": [],
-   "source": "polymarket"
-  },
-  {
-   "event_key": "65cc9f91d2c3a3e973870666",
-   "title": "Polymarket 概率突变 0.46→0.55: Rockets vs. Lakers",
-   "category": "prediction_market_event",
-   "kind": "probability_shift",
-   "importance": 2.85,
-   "confidence": 0.9,
-   "status": "open",
-   "detected_at": "2026-12-30T12:10:50.211399+08:00",
-   "related_assets": [],
-   "source": "polymarket"
-  },
-  {
-   "event_key": "89aa25bbe31276cfeb6f17b8",
-   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "a371a11d876181bb6918f584",
-   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-   "category": "economic_data",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "3b403f65609743120a16a64d",
-   "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "d933c8a01cd65597daf35943",
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "7abaa6d4a9fc8451f209a45a",
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "a09388562cd4782fa7e22032",
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "c6bbb62450aca6ec3e47f49b",
-   "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "d611af2a1c2e8e6fa890f465",
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "c2e2dd2b89389c3fcf844c38",
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "b4332e69c382b39e8d085309",
-   "title": "New immigration rules are a threat to Britain’s economy | Letters",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "470c3c70f12c7b40fe7a14c3",
-   "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:50.167343+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "46968315adb75cdb21015b24",
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "090c78fde8a238b1287322f8",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "BBC Business"
-  },
-  {
-   "event_key": "ad79fe573ba685b3a0bcb65e",
-   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "8f030c1cfc4458db4e09ca98",
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "a75c35d2177b6c90eaa65add",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "5c98ecc5c7305e4d088d8eeb",
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "3fb0c04fa7ec9747d1189a25",
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "1953f78bbc07c2c699fd95e6",
-   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "0e3509d767864489c71b6236",
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "63781c560081b805d56670cd",
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "b1255e1084453b6de287bf9d",
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Federal Reserve"
-  },
-  {
-   "event_key": "515d8a2ec8b971afa411a469",
-   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-   "category": "economic_data",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "27e860bb6a0bf8e811d88995",
-   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "19365b32ab30912b0d75f7f1",
-   "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "8df45232802ba7b9de3b39c3",
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "cc3614df96abdbf7146953c7",
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "5865021e9d4a2358a2e70c50",
-   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "0785eb1684e69f4fd748063b",
-   "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "d17cd1576f84f28412323cc4",
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "3b77de5344af517267b088f5",
-   "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "aa9693fb4e4340e808fde89f",
-   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "8063820f3ed6c1148155cc93",
-   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "79fef163a60997e3c8287110",
-   "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
-   "category": "monetary_policy",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "806c9da90b94fc5a88345994",
-   "title": "UK electric car charger rollout slows for second year in a row",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "4b3e3e96bd2273ee4a93d591",
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "3bd4ec1037d8f29786967de6",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "BBC Business"
-  },
-  {
-   "event_key": "e59cc61ec70a903c2aab3b21",
-   "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "dc0633b602cf8fad0e358165",
-   "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "c22ab2d083d4afb2a18999e2",
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "7716e537787fc2024253c59c",
-   "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "d87b6b6e89fb163ff0e3ea54",
-   "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "5908971d3893fc3a679a4510",
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "d99b86b825a3fdb431dc2b00",
-   "title": "What sets human consciousness apart from AI? - video",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "d84707e31a9691c7b3fd7bf7",
-   "title": "The race to build self-improving AI has an unconventional contender",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "MarketWatch"
-  },
-  {
-   "event_key": "2cd142389f9a737a363c1c01",
-   "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "CoinDesk"
-  },
-  {
-   "event_key": "836b159f3bb7a1f832606c9a",
-   "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "9648f37e0dc4303e280df265",
-   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-   "category": "economic_data",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "5d0bcb9af3e2efefc0e0b8ae",
-   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 3.0,
-   "confidence": 0.6,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "0e501727d222ad6efb2fcedd",
-   "title": "Crypto’s biggest market winners and losers of 2026",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "eac91d826fb50dc4fba7ec27",
-   "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "0f17d1ca4a85c0f7f21b88bb",
-   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-   "category": "crypto_event",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "4742bea23ee635385e289a3b",
-   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "318304f53eb2b919980ec5c8",
-   "title": "Lido plans January governance vote for post-quantum staking transition",
-   "category": "technology",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "Cointelegraph"
-  },
-  {
-   "event_key": "92acf238842203e666d0c99c",
-   "title": "CCTV captures moment of US strikes on Cuban shipyard – video",
-   "category": "geopolitical",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
-  },
-  {
-   "event_key": "86aaf51aaede122a0820c4ad",
-   "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
-   "category": "regulatory",
-   "kind": "news_event",
-   "importance": 2.0,
-   "confidence": 0.4,
-   "status": "open",
-   "detected_at": "2026-12-30T11:54:36.057516+08:00",
-   "related_assets": [],
-   "source": "The Guardian Business"
   }
  ],
  "research_plans": [
   {
-   "plan_id": "plan_a06935837f8a398d",
-   "question": "事件「Polymarket 概率突变 0.78→0.17: Will Everton FC vs. Manchester City FC end in a draw?」对 相关市场 的实际影响是否与事前判断一致？",
-   "origin": "event",
-   "priority": 5.0,
-   "status": "proposed",
-   "created_at": "2026-12-30T11:54:39.191253+08:00"
-  },
-  {
-   "plan_id": "plan_88b064b39935cde8",
-   "question": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_f746084add1093d7",
+   "question": "事件「Polymarket 概率突变 0.51→0.10: Big Bash League: Hobart Hurricanes vs Melbourne Stars」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 5.0,
    "status": "proposed",
@@ -828,16 +820,16 @@
    "created_at": "2026-12-30T11:54:39.191253+08:00"
   },
   {
-   "plan_id": "plan_f746084add1093d7",
-   "question": "事件「Polymarket 概率突变 0.51→0.10: Big Bash League: Hobart Hurricanes vs Melbourne Stars」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_951759e97dfb5fe0",
+   "question": "事件「Polymarket 概率突变 0.49→0.90: Big Bash League: Hobart Hurricanes vs Melbourne Stars」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 5.0,
    "status": "proposed",
    "created_at": "2026-12-30T11:54:39.191253+08:00"
   },
   {
-   "plan_id": "plan_951759e97dfb5fe0",
-   "question": "事件「Polymarket 概率突变 0.49→0.90: Big Bash League: Hobart Hurricanes vs Melbourne Stars」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_a06935837f8a398d",
+   "question": "事件「Polymarket 概率突变 0.78→0.17: Will Everton FC vs. Manchester City FC end in a draw?」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
    "priority": 5.0,
    "status": "proposed",
@@ -884,87 +876,173 @@
    "created_at": "2026-12-30T11:54:39.191253+08:00"
   },
   {
-   "plan_id": "plan_01869c929e4e3879",
-   "question": "事件「Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_88b064b39935cde8",
+   "question": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 5.0,
    "status": "proposed",
-   "created_at": "2026-12-29T17:57:08.258874+08:00"
+   "created_at": "2026-12-30T11:54:39.191253+08:00"
   },
   {
-   "plan_id": "plan_c0c5f5eba4d0588c",
-   "question": "事件「Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_d33bac72583d7a90",
+   "question": "事件「Polymarket 概率突变 0.55→0.79: Big Bash League: Brisbane Heat vs Hobart Hurricanes」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 4.35,
    "status": "proposed",
-   "created_at": "2026-12-29T17:57:08.258874+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_84f6f2d5c9af19b8",
-   "question": "事件「Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_914e74a76555a3bd",
+   "question": "事件「Polymarket 概率突变 0.45→0.21: Big Bash League: Brisbane Heat vs Hobart Hurricanes」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 4.35,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_353386cca5ff2e27",
-   "question": "事件「Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_4a541512d91a7617",
+   "question": "事件「Polymarket 概率突变 0.73→0.94: 76ers vs. Kings」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 4.0,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_77ca97ef32c8e05f",
-   "question": "事件「U.S. launches military strike on Cuba. Bitcoin and gold drop」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_34cbe9aea573b4de",
+   "question": "事件「Polymarket 概率突变 0.27→0.07: 76ers vs. Kings」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 4.0,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_bb609e5cca9aff1d",
-   "question": "事件「Bitcoin mining difficulty heads for its first annual decline since its 2009 launch」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_c4286be3970d5bf8",
+   "question": "事件「Polymarket 概率突变 0.61→0.78: Houston vs. Oregon」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 3.6,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_2ee1d75c83bd1df1",
-   "question": "事件「No ‘Merry Christmas’ for crypto as holiday hacks hit record high」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_2be214032ddafc1c",
+   "question": "事件「Polymarket 概率突变 0.39→0.23: Houston vs. Oregon」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 3.6,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_9843004caa4c40f1",
-   "question": "事件「Bitcoin slips under $48,500 as Trump clears way for China chip curbs」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_10bd72626e884b08",
+   "question": "事件「Polymarket 概率突变 0.66→0.51: Bulls vs. Hawks」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 3.5,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_35e9c06eb6249573",
-   "question": "事件「Bitcoin slips to $48.5K as Christmas rally loses steam again」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_5824757c950452c5",
+   "question": "事件「Polymarket 概率突变 0.34→0.49: Bulls vs. Hawks」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 3.5,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   },
   {
-   "plan_id": "plan_2c530f4fb787d655",
-   "question": "事件「Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest」对 相关市场 的实际影响是否与事前判断一致？",
+   "plan_id": "plan_d3dfd215a558c398",
+   "question": "事件「Polymarket 概率突变 0.48→0.61: Houston vs. Oregon: O/U 59.5」对 相关市场 的实际影响是否与事前判断一致？",
    "origin": "event",
-   "priority": 3.0,
+   "priority": 3.3,
    "status": "proposed",
-   "created_at": "2026-12-29T01:01:59.174308+08:00"
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
+  },
+  {
+   "plan_id": "plan_9154ddc534455fbd",
+   "question": "事件「Polymarket 概率突变 0.52→0.39: Houston vs. Oregon: O/U 59.5」对 相关市场 的实际影响是否与事前判断一致？",
+   "origin": "event",
+   "priority": 3.3,
+   "status": "proposed",
+   "created_at": "2027-01-01T18:27:26.686203+08:00"
   }
  ],
  "reflections": [
+  {
+   "period": "2027-01-01",
+   "kind": "daily",
+   "summary": "每日反思：6 项检查，其中 2 项需要关注。 关注项：24h 内没有任何 Agent 运行记录。；数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。",
+   "narrative": null,
+   "findings": [
+    {
+     "area": "information_intake",
+     "evidence": {
+      "news_24h": 96,
+      "events_24h": 52,
+      "max_importance": 4.35
+     },
+     "severity": "info",
+     "observation": "24h 内采集新闻 96 条，检测到事件 52 个（最高重要性 4.35）。"
+    },
+    {
+     "area": "task_completion",
+     "evidence": {
+      "ok": 15,
+      "running": 1
+     },
+     "severity": "info",
+     "observation": "24h 任务 16 个：{\"ok\": 15, \"running\": 1}；错误率 0.0%。"
+    },
+    {
+     "area": "agent_runs",
+     "evidence": {},
+     "severity": "warning",
+     "observation": "24h 内没有任何 Agent 运行记录。"
+    },
+    {
+     "area": "prediction_accuracy",
+     "evidence": {
+      "total": 91,
+      "expired": 0,
+      "evaluated": 0
+     },
+     "severity": "info",
+     "observation": "预测共 91 条（已到期 0，3 日内到期 5），已评估 0 条——样本不足 5 条，暂不做准确性结论（不虚构）。"
+    },
+    {
+     "area": "data_quality",
+     "evidence": {
+      "health": {
+       "rss": "degraded",
+       "fred": "down",
+       "binance": "ok",
+       "yfinance": "down",
+       "coingecko": "ok",
+       "stooq_bulk": "down",
+       "polymarket_gamma": "ok",
+       "yfinance_intraday": "degraded",
+       "nasdaq_trader_yahoo": "degraded"
+      },
+      "unhealthy": [
+       "fred",
+       "nasdaq_trader_yahoo",
+       "rss",
+       "stooq_bulk",
+       "yfinance",
+       "yfinance_intraday"
+      ]
+     },
+     "severity": "warning",
+     "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+    },
+    {
+     "area": "research_queue",
+     "evidence": {
+      "proposed_plans": 55
+     },
+     "severity": "info",
+     "observation": "待处理研究计划 55 项。"
+    }
+   ],
+   "created_at": "2027-01-01T18:27:26.705985+08:00"
+  },
   {
    "period": "2026-12-30",
    "kind": "daily",
@@ -1223,12 +1301,12 @@
  "scorecards": [
   {
    "agent_id": "chief_analyst",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1236,12 +1314,12 @@
   },
   {
    "agent_id": "crypto_research",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1249,12 +1327,12 @@
   },
   {
    "agent_id": "data_intelligence",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1262,12 +1340,12 @@
   },
   {
    "agent_id": "equity_research",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1275,12 +1353,12 @@
   },
   {
    "agent_id": "macro_research",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1288,12 +1366,12 @@
   },
   {
    "agent_id": "model_evaluation",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1301,12 +1379,12 @@
   },
   {
    "agent_id": "news_intelligence",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1314,12 +1392,12 @@
   },
   {
    "agent_id": "prediction_market",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1327,12 +1405,12 @@
   },
   {
    "agent_id": "quant_research",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1340,12 +1418,12 @@
   },
   {
    "agent_id": "rd",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1353,12 +1431,12 @@
   },
   {
    "agent_id": "risk_manager",
-   "period": "2026-12-30",
+   "period": "2027-01-01",
    "score": 100.0,
    "metrics": {
-    "ok": 3,
+    "ok": 4,
     "error": 0,
-    "runs_7d": 3,
+    "runs_7d": 4,
     "error_rate": 0.0,
     "avg_runtime_s": 0.0,
     "completion_rate": 1.0
@@ -1366,6 +1444,26 @@
   }
  ],
  "knowledge_edges": [
+  {
+   "src": "asset:BTCUSDT",
+   "relation": "correlates_with",
+   "dst": "asset:^IXIC",
+   "confidence": 0.332,
+   "status": "hypothesis",
+   "evidence": {
+    "note": "statistical association only; not causal",
+    "pair": [
+     "BTCUSDT",
+     "^IXIC"
+    ],
+    "delta": -0.363,
+    "n_prior": 30,
+    "n_recent": 30,
+    "rho_prior_30d": 0.696,
+    "rho_recent_30d": 0.332
+   },
+   "created_at": "2027-01-01T18:27:26.665438+08:00"
+  },
   {
    "src": "asset:BTCUSDT",
    "relation": "correlates_with",
@@ -1428,6 +1526,171 @@
   }
  ],
  "improvements": [
+  {
+   "kind": "data_source",
+   "proposal": "数据源 stooq_bulk 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "degraded",
+      "fred": "down",
+      "binance": "ok",
+      "yfinance": "down",
+      "coingecko": "ok",
+      "stooq_bulk": "down",
+      "polymarket_gamma": "ok",
+      "yfinance_intraday": "degraded",
+      "nasdaq_trader_yahoo": "degraded"
+     },
+     "unhealthy": [
+      "fred",
+      "nasdaq_trader_yahoo",
+      "rss",
+      "stooq_bulk",
+      "yfinance",
+      "yfinance_intraday"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
+  },
+  {
+   "kind": "data_source",
+   "proposal": "数据源 yfinance 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "degraded",
+      "fred": "down",
+      "binance": "ok",
+      "yfinance": "down",
+      "coingecko": "ok",
+      "stooq_bulk": "down",
+      "polymarket_gamma": "ok",
+      "yfinance_intraday": "degraded",
+      "nasdaq_trader_yahoo": "degraded"
+     },
+     "unhealthy": [
+      "fred",
+      "nasdaq_trader_yahoo",
+      "rss",
+      "stooq_bulk",
+      "yfinance",
+      "yfinance_intraday"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
+  },
+  {
+   "kind": "data_source",
+   "proposal": "数据源 yfinance_intraday 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "degraded",
+      "fred": "down",
+      "binance": "ok",
+      "yfinance": "down",
+      "coingecko": "ok",
+      "stooq_bulk": "down",
+      "polymarket_gamma": "ok",
+      "yfinance_intraday": "degraded",
+      "nasdaq_trader_yahoo": "degraded"
+     },
+     "unhealthy": [
+      "fred",
+      "nasdaq_trader_yahoo",
+      "rss",
+      "stooq_bulk",
+      "yfinance",
+      "yfinance_intraday"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
+  },
+  {
+   "kind": "data_source",
+   "proposal": "数据源 fred 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "degraded",
+      "fred": "down",
+      "binance": "ok",
+      "yfinance": "down",
+      "coingecko": "ok",
+      "stooq_bulk": "down",
+      "polymarket_gamma": "ok",
+      "yfinance_intraday": "degraded",
+      "nasdaq_trader_yahoo": "degraded"
+     },
+     "unhealthy": [
+      "fred",
+      "nasdaq_trader_yahoo",
+      "rss",
+      "stooq_bulk",
+      "yfinance",
+      "yfinance_intraday"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
+  },
+  {
+   "kind": "data_source",
+   "proposal": "数据源 nasdaq_trader_yahoo 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
+   "priority": 3.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "data_quality",
+    "evidence": {
+     "health": {
+      "rss": "degraded",
+      "fred": "down",
+      "binance": "ok",
+      "yfinance": "down",
+      "coingecko": "ok",
+      "stooq_bulk": "down",
+      "polymarket_gamma": "ok",
+      "yfinance_intraday": "degraded",
+      "nasdaq_trader_yahoo": "degraded"
+     },
+     "unhealthy": [
+      "fred",
+      "nasdaq_trader_yahoo",
+      "rss",
+      "stooq_bulk",
+      "yfinance",
+      "yfinance_intraday"
+     ]
+    },
+    "severity": "warning",
+    "observation": "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
+  },
   {
    "kind": "data_source",
    "proposal": "数据源 polymarket_gamma 状态异常：检查连接、限速与替代源，必要时提交接入建议。",
@@ -1551,6 +1814,19 @@
     "observation": "出错任务类型：collect.news, collect.polymarket。"
    },
    "created_at": "2026-12-29T01:02:04.519659+08:00"
+  },
+  {
+   "kind": "agent_reliability",
+   "proposal": "Agent 周期出现错误/缺失：检查 Ollama 可用性与事实函数异常，考虑调整任务分配。",
+   "priority": 2.5,
+   "status": "proposed",
+   "evidence": {
+    "area": "agent_runs",
+    "evidence": {},
+    "severity": "warning",
+    "observation": "24h 内没有任何 Agent 运行记录。"
+   },
+   "created_at": "2027-01-01T18:27:32.184313+08:00"
   }
  ]
 }

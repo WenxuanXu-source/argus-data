@@ -1,37 +1,37 @@
 [
  {
   "symbol": "BNBUSDT",
-  "ts": "2026-12-30T16:14:56.165610+08:00",
-  "funding_rate": 5.00731099533e-05,
-  "open_interest": 6567587.0,
+  "ts": "2027-01-01T18:19:35.925882+08:00",
+  "funding_rate": 0.0001,
+  "open_interest": 6352180.0,
   "source": "okx"
  },
  {
   "symbol": "BTCUSDT",
-  "ts": "2026-12-30T16:14:56.165610+08:00",
-  "funding_rate": 2.55601599515e-05,
-  "open_interest": 3341855.280000014,
+  "ts": "2027-01-01T18:19:35.925882+08:00",
+  "funding_rate": 6.9706715719e-06,
+  "open_interest": 3501903.4900000165,
   "source": "okx"
  },
  {
   "symbol": "ETHUSDT",
-  "ts": "2026-12-30T15:14:56.151101+08:00",
-  "funding_rate": 7.3668267919e-06,
-  "open_interest": 6849218.240000013,
+  "ts": "2027-01-01T18:19:35.925882+08:00",
+  "funding_rate": -3.3537551916e-06,
+  "open_interest": 6664652.210000015,
   "source": "okx"
  },
  {
   "symbol": "SOLUSDT",
-  "ts": "2026-12-30T16:14:56.165610+08:00",
-  "funding_rate": 0.0001,
-  "open_interest": 2910258.890000001,
+  "ts": "2027-01-01T18:19:35.925882+08:00",
+  "funding_rate": 5.96692281243e-05,
+  "open_interest": 3023574.210000002,
   "source": "okx"
  },
  {
   "symbol": "XRPUSDT",
-  "ts": "2026-12-30T16:14:56.165610+08:00",
-  "funding_rate": 2.13016203394e-05,
-  "open_interest": 806813.07,
+  "ts": "2027-01-01T18:19:35.925882+08:00",
+  "funding_rate": -5.0041151025e-05,
+  "open_interest": 840753.08,
   "source": "okx"
  }
 ]

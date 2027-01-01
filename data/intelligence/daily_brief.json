@@ -1,6 +1,6 @@
 {
- "brief_date": "2026-12-30",
- "created_at": "2026-12-30T12:11:01.040150+08:00",
+ "brief_date": "2027-01-01",
+ "created_at": "2027-01-01T18:27:48.868148+08:00",
  "narrative": null,
  "sections": {
   "2_market_overview": [
@@ -30,9 +30,9 @@
    },
    {
     "symbol": "SPY",
-    "last_ts": "2026-12-29T08:00:00+08:00",
-    "last_close": 736.27001953125,
-    "change_1d_pct": 0.05
+    "last_ts": "2026-12-31T08:00:00+08:00",
+    "last_close": 723.4099731445312,
+    "change_1d_pct": -0.85
    },
    {
     "symbol": "QQQ",
@@ -42,15 +42,15 @@
    },
    {
     "symbol": "BTCUSDT",
-    "last_ts": "2026-12-29T08:00:00+08:00",
-    "last_close": 48377.2,
-    "change_1d_pct": -0.324
+    "last_ts": "2027-01-01T08:00:00+08:00",
+    "last_close": 49563.94,
+    "change_1d_pct": 0.367
    },
    {
     "symbol": "ETHUSDT",
-    "last_ts": "2026-12-29T08:00:00+08:00",
-    "last_close": 1551.56,
-    "change_1d_pct": 0.815
+    "last_ts": "2027-01-01T08:00:00+08:00",
+    "last_close": 1615.67,
+    "change_1d_pct": 1.003
    }
   ],
   "9_risk_assessment": {
@@ -59,10 +59,10 @@
    "recent_risk_events": []
   },
   "11_self_reflection": {
-   "summary": "每日反思：7 项检查，其中 2 项需要关注。 关注项：出错任务类型：system.publish, collect.metals, collect.polymarket。；数据源异常：rss。",
+   "summary": "每日反思：6 项检查，其中 2 项需要关注。 关注项：24h 内没有任何 Agent 运行记录。；数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。",
    "warnings": [
-    "出错任务类型：system.publish, collect.metals, collect.polymarket。",
-    "数据源异常：rss。"
+    "24h 内没有任何 Agent 运行记录。",
+    "数据源异常：fred, nasdaq_trader_yahoo, rss, stooq_bulk, yfinance, yfinance_intraday。"
    ],
    "narrative": null
   },
@@ -91,255 +91,179 @@
     "item": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？",
     "type": "research_plan",
     "priority": 5.0
+   },
+   {
+    "item": "5 条预测将在 3 日内到期，届时自动评估",
+    "type": "prediction_expiry",
+    "priority": 3.0
    }
   ],
   "8_portfolio_review": {
-   "ts": "2026-12-29T17:56:32+08:00",
-   "nav": 99959.99,
+   "ts": "2026-12-30T12:19:34+08:00",
+   "nav": 99973.63,
    "cash": 79961.99,
-   "sharpe": -15.868,
-   "drawdown": 0.0002,
-   "exposure": 0.2001,
+   "sharpe": -2.434,
+   "drawdown": 0.0001,
+   "exposure": 0.2002,
    "total_trades": 2
   },
   "1_executive_summary": {
    "stats": {
-    "news_24h": 94,
-    "events_today": 99,
-    "predictions_open": 62
+    "news_24h": 96,
+    "events_today": 58,
+    "predictions_open": 91
    },
    "top_events": [
     {
      "kind": "probability_shift",
-     "title": "Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5",
+     "title": "Polymarket 概率突变 0.45→0.21: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
      "category": "prediction_market_event",
-     "importance": 5.0,
-     "detected_at": "2026-12-30T11:54:36.057516+08:00"
+     "importance": 4.35,
+     "detected_at": "2027-01-01T18:27:21.339876+08:00"
     },
     {
      "kind": "probability_shift",
-     "title": "Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5",
+     "title": "Polymarket 概率突变 0.55→0.79: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
      "category": "prediction_market_event",
-     "importance": 5.0,
-     "detected_at": "2026-12-30T11:54:36.057516+08:00"
+     "importance": 4.35,
+     "detected_at": "2027-01-01T18:27:21.339876+08:00"
     },
     {
-     "kind": "probability_shift",
-     "title": "Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5",
-     "category": "prediction_market_event",
-     "importance": 5.0,
-     "detected_at": "2026-12-30T11:54:36.057516+08:00"
+     "kind": "news_event",
+     "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+     "category": "crypto_event",
+     "importance": 3.0,
+     "detected_at": "2027-01-01T18:27:37.608839+08:00"
     },
     {
-     "kind": "probability_shift",
-     "title": "Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?",
-     "category": "prediction_market_event",
-     "importance": 5.0,
-     "detected_at": "2026-12-30T11:54:36.057516+08:00"
+     "kind": "news_event",
+     "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+     "category": "crypto_event",
+     "importance": 3.0,
+     "detected_at": "2027-01-01T18:27:37.608839+08:00"
     },
     {
-     "kind": "probability_shift",
-     "title": "Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5",
-     "category": "prediction_market_event",
-     "importance": 5.0,
-     "detected_at": "2026-12-30T11:54:36.057516+08:00"
+     "kind": "news_event",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "category": "geopolitical",
+     "importance": 3.0,
+     "detected_at": "2027-01-01T18:27:21.339876+08:00"
     }
    ]
   },
   "4_news_intelligence": [
    {
-    "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-    "source": "Cointelegraph",
+    "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+    "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+    "source": "The Guardian Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T09:54:18+08:00"
+    "published_at": "2027-01-01T18:00:17+08:00"
    },
    {
-    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-    "title": "India's biggest corporate feuds that went public in 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
     "source": "BBC Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T09:40:10+08:00"
+    "published_at": "2027-01-01T17:24:42+08:00"
    },
    {
-    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+    "title": "Energy bills are soaring - here are four things you can do",
     "source": "BBC Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T09:21:01+08:00"
+    "published_at": "2027-01-01T17:15:44+08:00"
    },
    {
-    "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-    "source": "MarketWatch",
+    "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+    "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+    "source": "The Guardian Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T07:11:00+08:00"
+    "published_at": "2027-01-01T17:00:15+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "21Shares to shutter 9 US crypto ETFs in January",
-    "source": "Cointelegraph",
+    "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+    "title": "It's now easier to end a subscription - here's how to do it",
+    "source": "BBC Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T07:02:40+08:00"
+    "published_at": "2027-01-01T16:59:50+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "source": "Cointelegraph",
+    "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+    "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+    "source": "The Guardian Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T06:12:43+08:00"
+    "published_at": "2027-01-01T16:00:14+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-    "source": "Cointelegraph",
+    "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+    "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+    "source": "The Guardian Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T06:09:54+08:00"
+    "published_at": "2027-01-01T15:00:14+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-    "source": "Cointelegraph",
+    "url": "https://www.theguardian.com/money/gallery/2027/jan/01/newly-renovated-homes-for-2027-for-sale-in-england",
+    "title": "Newly renovated homes for sale in England – in pictures",
+    "source": "The Guardian Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T05:59:45+08:00"
+    "published_at": "2027-01-01T15:00:14+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-    "source": "Cointelegraph",
+    "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+    "title": "Why it's getting easier to end your subscriptions",
+    "source": "BBC Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T05:25:13+08:00"
+    "published_at": "2027-01-01T14:41:47+08:00"
    },
    {
-    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Ethereum to pause attester slashing amid AI security concerns",
-    "source": "Cointelegraph",
+    "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+    "title": "Could you be entitled to a £100 energy payment?",
+    "source": "BBC Business",
     "sentiment": null,
     "importance": 0,
-    "published_at": "2026-12-30T04:35:54+08:00"
+    "published_at": "2027-01-01T14:18:08+08:00"
    }
   ],
   "7_argus_predictions": {
-   "new_today": [
-    {
-     "symbol": "SOXL",
-     "horizon": "20d",
-     "model_id": "historical_analog",
-     "direction": "down",
-     "expires_at": "2027-01-29T12:01:29.270214+08:00",
-     "probability": 0.5637
-    },
-    {
-     "symbol": "SOXL",
-     "horizon": "60d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-03-30T12:01:30.118165+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "INTC",
-     "horizon": "20d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-01-29T12:01:31.086688+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "INTC",
-     "horizon": "60d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-03-30T12:01:31.905126+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "ASML",
-     "horizon": "20d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-01-29T12:01:32.772583+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "ASML",
-     "horizon": "60d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-03-30T12:01:33.572124+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "TSLA",
-     "horizon": "20d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-01-29T12:01:34.505056+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "TSLA",
-     "horizon": "60d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-03-30T12:01:35.358547+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "AAPL",
-     "horizon": "20d",
-     "model_id": "historical_analog",
-     "direction": null,
-     "expires_at": "2027-01-29T12:01:36.275671+08:00",
-     "probability": null
-    },
-    {
-     "symbol": "AAPL",
-     "horizon": "60d",
-     "model_id": "historical_analog",
-     "direction": "up",
-     "expires_at": "2027-03-30T12:01:37.105563+08:00",
-     "probability": 0.698
-    }
-   ],
-   "expiring_within_3d": 0
+   "new_today": [],
+   "expiring_within_3d": 5
   },
   "3_macro_intelligence": [
    {
     "title": "Federal Funds Target Range - Upper Limit",
     "units": "Percent",
     "value": 4.25,
-    "obs_date": "2026-12-28",
+    "obs_date": "2026-12-29",
     "series_id": "DFEDTARU"
    },
    {
     "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
     "units": "Percent",
-    "value": 5.02,
-    "obs_date": "2026-12-22",
+    "value": 5.04,
+    "obs_date": "2026-12-28",
     "series_id": "DGS10"
    },
    {
     "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
     "units": "Percent",
     "value": 4.85,
-    "obs_date": "2026-12-22",
+    "obs_date": "2026-12-28",
     "series_id": "DGS2"
    },
    {
     "title": "10-Year Breakeven Inflation Rate",
     "units": "Percent",
-    "value": 2.17,
-    "obs_date": "2026-12-24",
+    "value": 2.18,
+    "obs_date": "2026-12-29",
     "series_id": "T10YIE"
    },
    {
@@ -373,8 +297,8 @@
    {
     "title": "Nominal Broad U.S. Dollar Index",
     "units": "Index Jan 2006=100",
-    "value": 125.8799,
-    "obs_date": "2026-12-18",
+    "value": 125.3748,
+    "obs_date": "2026-12-24",
     "series_id": "DTWEXBGS"
    },
    {
@@ -387,127 +311,79 @@
   ],
   "5_prediction_markets": [
    {
-    "title": "Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5",
+    "title": "Polymarket 概率突变 0.55→0.79: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
     "payload": {
      "shift": {
-      "to": 0.165,
-      "from": 0.61,
-      "delta": -0.445,
-      "n_obs": 1258,
-      "window_end": "2026-12-30T09:33:22+08:00",
-      "window_start": "2026-12-29T11:55:00+08:00"
+      "to": 0.785,
+      "from": 0.55,
+      "delta": 0.235,
+      "n_obs": 1381,
+      "window_end": "2027-01-01T18:20:13+08:00",
+      "window_start": "2026-12-31T18:28:00+08:00"
      },
-     "volume": 227238.178201,
-     "token_id": "508586265508333756377250580018030181816617928642801768743230702779885420544"
+     "volume": 162692.061509,
+     "token_id": "737263713456505291258411427620706649172631831352034079087016214808414388224"
     },
-    "importance": 5.0
+    "importance": 4.35
    },
    {
-    "title": "Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5",
+    "title": "Polymarket 概率突变 0.45→0.21: Big Bash League: Brisbane Heat vs Hobart Hurricanes",
     "payload": {
      "shift": {
-      "to": 0.835,
-      "from": 0.39,
-      "delta": 0.445,
-      "n_obs": 1258,
-      "window_end": "2026-12-30T09:33:22+08:00",
-      "window_start": "2026-12-29T11:55:00+08:00"
+      "to": 0.215,
+      "from": 0.45,
+      "delta": -0.235,
+      "n_obs": 1381,
+      "window_end": "2027-01-01T18:20:13+08:00",
+      "window_start": "2026-12-31T18:28:00+08:00"
      },
-     "volume": 227238.178201,
-     "token_id": "508586265508333756377250580018030181816617928642801768743230702779885420545"
+     "volume": 162692.061509,
+     "token_id": "737263713456505291258411427620706649172631831352034079087016214808414388225"
     },
-    "importance": 5.0
-   },
-   {
-    "title": "Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5",
-    "payload": {
-     "shift": {
-      "to": 0.0335,
-      "from": 0.56,
-      "delta": -0.5265,
-      "n_obs": 1291,
-      "window_end": "2026-12-30T10:03:21+08:00",
-      "window_start": "2026-12-29T11:55:00+08:00"
-     },
-     "volume": 665074.658907,
-     "token_id": "595832116280990067109946269748110698491088874440687764941008311058085969920"
-    },
-    "importance": 5.0
-   },
-   {
-    "title": "Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?",
-    "payload": {
-     "shift": {
-      "to": 0.83,
-      "from": 0.22,
-      "delta": 0.61,
-      "n_obs": 832,
-      "window_end": "2026-12-30T06:03:26+08:00",
-      "window_start": "2026-12-29T15:51:00+08:00"
-     },
-     "volume": 339981.740673,
-     "token_id": "1227926172852894338120792445718144657819956027063781591504502559086051590400"
-    },
-    "importance": 5.0
-   },
-   {
-    "title": "Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5",
-    "payload": {
-     "shift": {
-      "to": 0.105,
-      "from": 0.735,
-      "delta": -0.63,
-      "n_obs": 1187,
-      "window_end": "2026-12-30T09:33:23+08:00",
-      "window_start": "2026-12-29T13:09:00+08:00"
-     },
-     "volume": 214316.587516,
-     "token_id": "517609217981072156328205566386797233506429627791899149093674169160775499776"
-    },
-    "importance": 5.0
+    "importance": 4.35
    }
   ],
   "10_research_discoveries": {
    "plans_today": [
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.56→0.03: Magic vs. Hornets: O/U 203.5」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 4.35,
+     "question": "事件「Polymarket 概率突变 0.45→0.21: Big Bash League: Brisbane Heat vs Hobart Hurricanes」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.61→0.17: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 4.35,
+     "question": "事件「Polymarket 概率突变 0.55→0.79: Big Bash League: Brisbane Heat vs Hobart Hurricanes」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.39→0.83: Magic vs. Hornets: O/U 201.5」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 4.0,
+     "question": "事件「Polymarket 概率突变 0.27→0.07: 76ers vs. Kings」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.73→0.10: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 4.0,
+     "question": "事件「Polymarket 概率突变 0.73→0.94: 76ers vs. Kings」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.27→0.90: Magic vs. Hornets: O/U 204.5」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 3.6,
+     "question": "事件「Polymarket 概率突变 0.39→0.23: Houston vs. Oregon」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.70→0.10: Clippers vs. Pacers」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 3.6,
+     "question": "事件「Polymarket 概率突变 0.61→0.78: Houston vs. Oregon」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.29→0.90: Clippers vs. Pacers」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 3.5,
+     "question": "事件「Polymarket 概率突变 0.66→0.51: Bulls vs. Hawks」对 相关市场 的实际影响是否与事前判断一致？"
     },
     {
      "origin": "event",
-     "priority": 5.0,
-     "question": "事件「Polymarket 概率突变 0.22→0.83: Will Everton FC vs. Manchester City FC end in a draw?」对 相关市场 的实际影响是否与事前判断一致？"
+     "priority": 3.5,
+     "question": "事件「Polymarket 概率突变 0.34→0.49: Bulls vs. Hawks」对 相关市场 的实际影响是否与事前判断一致？"
     }
    ],
    "recent_experiments": [
@@ -532,6 +408,25 @@
    ]
   },
   "6_cross_market_analysis": [
+   {
+    "dst": "asset:^IXIC",
+    "src": "asset:BTCUSDT",
+    "status": "hypothesis",
+    "evidence": {
+     "note": "statistical association only; not causal",
+     "pair": [
+      "BTCUSDT",
+      "^IXIC"
+     ],
+     "delta": -0.363,
+     "n_prior": 30,
+     "n_recent": 30,
+     "rho_prior_30d": 0.696,
+     "rho_recent_30d": 0.332
+    },
+    "relation": "correlates_with",
+    "confidence": 0.332
+   },
    {
     "dst": "asset:^IXIC",
     "src": "asset:BTCUSDT",

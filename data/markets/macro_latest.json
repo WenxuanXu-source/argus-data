@@ -3,49 +3,49 @@
   "series_id": "DFEDTARU",
   "title": "Federal Funds Target Range - Upper Limit",
   "units": "Percent",
-  "obs_date": "2026-12-29",
+  "obs_date": "2026-12-31",
   "value": 4.25,
-  "vintage_date": "2026-12-30"
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS1MO",
   "title": "Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
-  "value": 4.36,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 4.33,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS3MO",
   "title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
-  "value": 4.5,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 4.46,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS2",
   "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
-  "value": 4.85,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 4.83,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS5",
   "title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
+  "obs_date": "2026-12-30",
   "value": 4.87,
-  "vintage_date": "2026-12-30"
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS10",
   "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
-  "value": 5.04,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 5.06,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DGS30",
@@ -203,16 +203,16 @@
   "series_id": "CRYPTO_TOTAL_MCAP",
   "title": "总市值",
   "units": "usd",
-  "obs_date": "2026-12-30",
-  "value": 1785888401050.6072,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2027-01-01",
+  "value": 1826637994575.4485,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "BTC_DOMINANCE",
   "title": "BTC 市占率",
   "units": "pct",
-  "obs_date": "2026-12-30",
-  "value": 54.13734929440142,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2027-01-01",
+  "value": 54.41289933069437,
+  "vintage_date": "2027-01-01"
  }
 ]
