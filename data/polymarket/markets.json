@@ -497,8 +497,8 @@
   "question": "Will the US confirm that aliens exist before 2027?",
   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 51626327.630507,
-  "liquidity": 1366949.604228,
+  "volume": 51626332.150507,
+  "liquidity": 1387037.049938,
   "outcomes": [
    {
     "token_id": "["
@@ -4503,8 +4503,8 @@
   "question": "Strait of Hormuz traffic returns to normal by December 31?",
   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 20149869.170815,
-  "liquidity": 833272.061920994,
+  "volume": 20149906.170815,
+  "liquidity": 833210.064300994,
   "outcomes": [
    {
     "token_id": "83783489454659420807679723574840032660002326710045123865554753994450797728825"
@@ -4536,7 +4536,7 @@
   "slug": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 19233495.692831,
-  "liquidity": 212181.747637019,
+  "liquidity": 211851.234347019,
   "outcomes": [
    {
     "token_id": "90227223115596293448966158151606153337847900483048338623540402385929720677904"
@@ -5546,8 +5546,8 @@
   "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
   "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
-  "volume": 13583597.419212,
-  "liquidity": 396352.957933576,
+  "volume": 13586048.521254,
+  "liquidity": 398410.071671666,
   "outcomes": [
    {
     "token_id": "["
@@ -7063,8 +7063,8 @@
   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 9853032.046474,
-  "liquidity": 1436787.1258786,
+  "volume": 9853043.157586,
+  "liquidity": 1455975.9264666,
   "outcomes": [
    {
     "token_id": "["
@@ -8568,7 +8568,7 @@
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
   "volume": 7341657.337506,
-  "liquidity": 900853.78639366,
+  "liquidity": 1032165.02649366,
   "outcomes": [
    {
     "token_id": "["
@@ -9575,8 +9575,8 @@
   "question": "Will François Hollande win the 2027 French presidential election?",
   "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
   "end_date": "2027-04-19T11:59:00+08:00",
-  "volume": 6377863.207994,
-  "liquidity": 422505.348084652,
+  "volume": 6390466.197994,
+  "liquidity": 414276.648674652,
   "outcomes": [
    {
     "token_id": "35420390481420086914303850503269939905315993511859334440549793606783994509563",
@@ -10093,8 +10093,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6146540.726366,
-  "liquidity": 871954.458593024,
+  "volume": 6146542.326366,
+  "liquidity": 878555.760343024,
   "outcomes": [
    {
     "token_id": "["
@@ -10592,8 +10592,8 @@
   "question": "Will China invade Taiwan by December 31, 2027?",
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
-  "volume": 5882016.489133,
-  "liquidity": 773257.24904859,
+  "volume": 5882606.489133,
+  "liquidity": 763556.41024859,
   "outcomes": [
    {
     "token_id": "["
@@ -12100,7 +12100,7 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
   "end_date": "2027-01-28T12:59:00+08:00",
   "volume": 5434785.805083,
-  "liquidity": 496485.770634002,
+  "liquidity": 502764.492744002,
   "outcomes": [
    {
     "token_id": "["
@@ -12596,7 +12596,7 @@
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
   "volume": 5394829.2625,
-  "liquidity": 315455.707877017,
+  "liquidity": 320792.790127017,
   "outcomes": [
    {
     "token_id": "["
@@ -13091,8 +13091,8 @@
   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 4995521.727658,
-  "liquidity": 930367.433348019,
+  "volume": 5040351.727658,
+  "liquidity": 1100713.970748019,
   "outcomes": [
    {
     "token_id": "["
@@ -13604,7 +13604,7 @@
   "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 3974065.754522,
-  "liquidity": 112887.096856027,
+  "liquidity": 120053.061846027,
   "outcomes": [
    {
     "token_id": "["
@@ -15124,17 +15124,17 @@
   "slug": "will-tom-cotton-win-the-2028-us-presidential-election",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 2943107.634667,
-  "liquidity": 552199.853551,
+  "liquidity": 554240.282081,
   "outcomes": [
    {
     "token_id": "56114071801627868962796345927407759352134024540758530261292405761584104631958",
-    "ts": "2027-01-01T20:37:21+08:00",
+    "ts": "2027-01-01T21:07:21+08:00",
     "probability": 0.0015,
     "volume": null
    },
    {
     "token_id": "699760440443572634226889331587639832193469028348897842277726584908934436456",
-    "ts": "2027-01-01T20:37:21+08:00",
+    "ts": "2027-01-01T21:07:21+08:00",
     "probability": 0.9985,
     "volume": null
    }
