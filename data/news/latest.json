@@ -1,5 +1,32 @@
 [
  {
+  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+  "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T02:04:00+08:00",
+  "first_seen_at": "2027-01-02T02:07:55.263186+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T02:04:00+08:00",
+  "first_seen_at": "2027-01-02T02:07:55.263186+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+  "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T02:00:00+08:00",
+  "first_seen_at": "2027-01-02T02:07:55.263186+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
   "source": "MarketWatch",
@@ -418,33 +445,6 @@
   "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
   "source": "The Guardian Business",
   "published_at": "2027-01-01T00:15:00+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-  "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-  "source": "CoinDesk",
-  "published_at": "2027-01-01T00:02:46+08:00",
-  "first_seen_at": "2027-01-01T18:19:42.782041+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-  "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
-  "source": "CoinDesk",
-  "published_at": "2027-01-01T00:02:11+08:00",
-  "first_seen_at": "2027-01-01T18:19:42.782041+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-  "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-31T23:51:05+08:00",
   "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
   "category": "economic",
   "sentiment": null
