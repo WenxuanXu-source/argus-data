@@ -1,6 +1,30 @@
 {
- "generated_at": "2027-01-01T11:06:21.665831+00:00",
+ "generated_at": "2027-01-01T11:09:12.509686+00:00",
  "events": [
+  {
+   "event_key": "a295cdc5aabdfdf0a5aeb582",
+   "title": "Polymarket 概率突变 0.75→0.82: Israel x Iran ceasefire continues through January 3, 2027?",
+   "category": "prediction_market_event",
+   "kind": "probability_shift",
+   "importance": 2.75,
+   "confidence": 0.9,
+   "status": "open",
+   "detected_at": "2027-01-01T19:06:36.860573+08:00",
+   "related_assets": [],
+   "source": "polymarket"
+  },
+  {
+   "event_key": "84c6f2b7996e2abf52ad77eb",
+   "title": "Polymarket 概率突变 0.25→0.17: Israel x Iran ceasefire continues through January 3, 2027?",
+   "category": "prediction_market_event",
+   "kind": "probability_shift",
+   "importance": 2.75,
+   "confidence": 0.9,
+   "status": "open",
+   "detected_at": "2027-01-01T19:06:36.860573+08:00",
+   "related_assets": [],
+   "source": "polymarket"
+  },
   {
    "event_key": "659efa00b7b8821aecefad7e",
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
@@ -694,30 +718,6 @@
    "confidence": 0.9,
    "status": "researching",
    "detected_at": "2027-01-01T18:27:21.339876+08:00",
-   "related_assets": [],
-   "source": "polymarket"
-  },
-  {
-   "event_key": "8b08e442c112d07870b2a5b1",
-   "title": "Polymarket 概率突变 0.42→0.49: Spread: Oregon (-6.5)",
-   "category": "prediction_market_event",
-   "kind": "probability_shift",
-   "importance": 2.7,
-   "confidence": 0.9,
-   "status": "open",
-   "detected_at": "2026-12-30T12:10:50.211399+08:00",
-   "related_assets": [],
-   "source": "polymarket"
-  },
-  {
-   "event_key": "8a3872afa8272809caea9eb4",
-   "title": "Polymarket 概率突变 0.57→0.48: Spread: Oregon (-6.5)",
-   "category": "prediction_market_event",
-   "kind": "probability_shift",
-   "importance": 2.9,
-   "confidence": 0.9,
-   "status": "open",
-   "detected_at": "2026-12-30T12:10:50.211399+08:00",
    "related_assets": [],
    "source": "polymarket"
   }

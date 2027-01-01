@@ -1,6 +1,6 @@
 {
  "brief_date": "2027-01-01",
- "created_at": "2027-01-01T18:27:48.868148+08:00",
+ "created_at": "2027-01-01T19:06:46.436444+08:00",
  "narrative": null,
  "sections": {
   "2_market_overview": [
@@ -12,15 +12,15 @@
    },
    {
     "symbol": "^IXIC",
-    "last_ts": "2026-12-29T08:00:00+08:00",
-    "last_close": 24936.33203125,
-    "change_1d_pct": -0.028
+    "last_ts": "2026-12-31T08:00:00+08:00",
+    "last_close": 24493.169921875,
+    "change_1d_pct": -0.957
    },
    {
     "symbol": "^DJI",
-    "last_ts": "2026-12-29T08:00:00+08:00",
-    "last_close": 50455.94140625,
-    "change_1d_pct": 0.162
+    "last_ts": "2026-12-31T08:00:00+08:00",
+    "last_close": 49520.78125,
+    "change_1d_pct": -0.884
    },
    {
     "symbol": "^VIX",
@@ -99,19 +99,19 @@
    }
   ],
   "8_portfolio_review": {
-   "ts": "2026-12-30T12:19:34+08:00",
-   "nav": 99973.63,
-   "cash": 79961.99,
-   "sharpe": -2.434,
-   "drawdown": 0.0001,
-   "exposure": 0.2002,
-   "total_trades": 2
+   "ts": "2027-01-01T18:37:40+08:00",
+   "nav": 100441.74,
+   "cash": 89943.63,
+   "sharpe": 8.984,
+   "drawdown": 0.0,
+   "exposure": 0.1045,
+   "total_trades": 3
   },
   "1_executive_summary": {
    "stats": {
-    "news_24h": 96,
-    "events_today": 58,
-    "predictions_open": 91
+    "news_24h": 97,
+    "events_today": 60,
+    "predictions_open": 120
    },
    "top_events": [
     {
@@ -234,7 +234,88 @@
    }
   ],
   "7_argus_predictions": {
-   "new_today": [],
+   "new_today": [
+    {
+     "symbol": "0x3b0107a80edd066fe9",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.820670+08:00",
+     "probability": 0.0527
+    },
+    {
+     "symbol": "0x48b0b0bca515f68fcc",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.822548+08:00",
+     "probability": 0.0514
+    },
+    {
+     "symbol": "BTCUSDT",
+     "horizon": "7d",
+     "model_id": "momentum_logistic",
+     "direction": "flat",
+     "expires_at": "2027-01-08T18:37:39.856078+08:00",
+     "probability": 0.5418
+    },
+    {
+     "symbol": "SPY",
+     "horizon": "5d",
+     "model_id": "momentum_logistic",
+     "direction": "up",
+     "expires_at": "2027-01-06T18:37:39.936384+08:00",
+     "probability": 0.6199
+    },
+    {
+     "symbol": "0x5db999fad322cea291",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.811755+08:00",
+     "probability": 0.0523
+    },
+    {
+     "symbol": "0x747dc809fb79e1b05b",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.814529+08:00",
+     "probability": 0.0504
+    },
+    {
+     "symbol": "0xd9fb1184af0064e5e3",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.816648+08:00",
+     "probability": 0.0514
+    },
+    {
+     "symbol": "0x29283b56d3eec6d1d8",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.818676+08:00",
+     "probability": 0.0514
+    },
+    {
+     "symbol": "ETHUSDT",
+     "horizon": "7d",
+     "model_id": "momentum_logistic",
+     "direction": "up",
+     "expires_at": "2027-01-08T18:37:39.893588+08:00",
+     "probability": 0.724
+    },
+    {
+     "symbol": "0xbbbece074c2d4010e3",
+     "horizon": "market_close",
+     "model_id": "polymarket_shrunk",
+     "direction": null,
+     "expires_at": "2027-04-01T18:37:40.825553+08:00",
+     "probability": 0.0531
+    }
+   ],
    "expiring_within_3d": 5
   },
   "3_macro_intelligence": [
@@ -242,28 +323,28 @@
     "title": "Federal Funds Target Range - Upper Limit",
     "units": "Percent",
     "value": 4.25,
-    "obs_date": "2026-12-29",
+    "obs_date": "2026-12-31",
     "series_id": "DFEDTARU"
    },
    {
     "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
     "units": "Percent",
-    "value": 5.04,
-    "obs_date": "2026-12-28",
+    "value": 5.06,
+    "obs_date": "2026-12-30",
     "series_id": "DGS10"
    },
    {
     "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
     "units": "Percent",
-    "value": 4.85,
-    "obs_date": "2026-12-28",
+    "value": 4.83,
+    "obs_date": "2026-12-30",
     "series_id": "DGS2"
    },
    {
     "title": "10-Year Breakeven Inflation Rate",
     "units": "Percent",
-    "value": 2.18,
-    "obs_date": "2026-12-29",
+    "value": 2.2,
+    "obs_date": "2026-12-31",
     "series_id": "T10YIE"
    },
    {
@@ -304,8 +385,8 @@
    {
     "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
     "units": "Dollars per Barrel",
-    "value": 86.64,
-    "obs_date": "2026-12-22",
+    "value": 80.9,
+    "obs_date": "2026-12-29",
     "series_id": "DCOILWTICO"
    }
   ],
@@ -341,6 +422,38 @@
      "token_id": "737263713456505291258411427620706649172631831352034079087016214808414388225"
     },
     "importance": 4.35
+   },
+   {
+    "title": "Polymarket 概率突变 0.75→0.82: Israel x Iran ceasefire continues through January 3, 2027?",
+    "payload": {
+     "shift": {
+      "to": 0.825,
+      "from": 0.75,
+      "delta": 0.075,
+      "n_obs": 1292,
+      "window_end": "2027-01-01T19:00:11+08:00",
+      "window_start": "2026-12-31T19:07:00+08:00"
+     },
+     "volume": 292388.995793,
+     "token_id": "528967665202340396245543355479600916641877189400036844200075745849394593792"
+    },
+    "importance": 2.75
+   },
+   {
+    "title": "Polymarket 概率突变 0.25→0.17: Israel x Iran ceasefire continues through January 3, 2027?",
+    "payload": {
+     "shift": {
+      "to": 0.175,
+      "from": 0.25,
+      "delta": -0.075,
+      "n_obs": 1292,
+      "window_end": "2027-01-01T19:00:11+08:00",
+      "window_start": "2026-12-31T19:07:00+08:00"
+     },
+     "volume": 292388.995793,
+     "token_id": "528967665202340396245543355479600916641877189400036844200075745849394593793"
+    },
+    "importance": 2.75
    }
   ],
   "10_research_discoveries": {
