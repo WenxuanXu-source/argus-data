@@ -497,8 +497,8 @@
   "question": "Will the US confirm that aliens exist before 2027?",
   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 51625850.560507,
-  "liquidity": 1367647.330868,
+  "volume": 51626222.370507,
+  "liquidity": 1367253.337998,
   "outcomes": [
    {
     "token_id": "["
@@ -4503,8 +4503,8 @@
   "question": "Strait of Hormuz traffic returns to normal by December 31?",
   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 20116500.415821,
-  "liquidity": 384126.791124994,
+  "volume": 20149869.170815,
+  "liquidity": 833247.918920994,
   "outcomes": [
    {
     "token_id": "83783489454659420807679723574840032660002326710045123865554753994450797728825"
@@ -4536,7 +4536,7 @@
   "slug": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 19233495.692831,
-  "liquidity": 212170.168307019,
+  "liquidity": 212642.147847019,
   "outcomes": [
    {
     "token_id": "90227223115596293448966158151606153337847900483048338623540402385929720677904"
@@ -5547,7 +5547,7 @@
   "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 13582714.773497,
-  "liquidity": 344064.718333576,
+  "liquidity": 400642.318073576,
   "outcomes": [
    {
     "token_id": "["
@@ -7063,8 +7063,8 @@
   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 9852153.622137,
-  "liquidity": 1419698.83832556,
+  "volume": 9852701.256474,
+  "liquidity": 1434481.0108786,
   "outcomes": [
    {
     "token_id": "["
@@ -8567,8 +8567,8 @@
   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 7341112.348808,
-  "liquidity": 988024.91030252,
+  "volume": 7341328.701164,
+  "liquidity": 984949.8638376,
   "outcomes": [
    {
     "token_id": "["
@@ -10093,8 +10093,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6144028.366366,
-  "liquidity": 874814.859993024,
+  "volume": 6146221.506366,
+  "liquidity": 872828.559573024,
   "outcomes": [
    {
     "token_id": "["
@@ -10592,8 +10592,8 @@
   "question": "Will China invade Taiwan by December 31, 2027?",
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
-  "volume": 5879908.485623,
-  "liquidity": 782579.41886449,
+  "volume": 5879958.485623,
+  "liquidity": 780808.48796449,
   "outcomes": [
    {
     "token_id": "["
@@ -12099,8 +12099,8 @@
   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5433350.945083,
-  "liquidity": 498168.069234002,
+  "volume": 5434466.585083,
+  "liquidity": 497284.984804002,
   "outcomes": [
    {
     "token_id": "["
@@ -12595,8 +12595,8 @@
   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5393806.9025,
-  "liquidity": 315427.839157017,
+  "volume": 5394510.0425,
+  "liquidity": 314938.564287017,
   "outcomes": [
    {
     "token_id": "["
@@ -13091,8 +13091,8 @@
   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 4905916.727658,
-  "liquidity": 362093.091288019,
+  "volume": 4969221.727658,
+  "liquidity": 953015.410738019,
   "outcomes": [
    {
     "token_id": "["
@@ -13588,7 +13588,7 @@
   "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 4094410.565366,
-  "liquidity": 391069.959597004,
+  "liquidity": 391676.581597004,
   "outcomes": [
    {
     "token_id": "82322606787689507186452368934268895797822450917805855938369533831277560432502"
@@ -13604,7 +13604,7 @@
   "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 3974065.754522,
-  "liquidity": 115381.646856027,
+  "liquidity": 115387.712856027,
   "outcomes": [
    {
     "token_id": "["
@@ -15124,17 +15124,17 @@
   "slug": "will-tom-cotton-win-the-2028-us-presidential-election",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 2943107.634667,
-  "liquidity": 552550.776801,
+  "liquidity": 551164.842551,
   "outcomes": [
    {
     "token_id": "56114071801627868962796345927407759352134024540758530261292405761584104631958",
-    "ts": "2027-01-01T19:37:21+08:00",
+    "ts": "2027-01-01T20:07:21+08:00",
     "probability": 0.0015,
     "volume": null
    },
    {
     "token_id": "699760440443572634226889331587639832193469028348897842277726584908934436456",
-    "ts": "2027-01-01T19:37:21+08:00",
+    "ts": "2027-01-01T20:07:21+08:00",
     "probability": 0.9985,
     "volume": null
    }
@@ -16173,7 +16173,7 @@
   "slug": "iran-full-airspace-closure-by-december-31-20260727170429885",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 2403000.87657,
-  "liquidity": 26736.25414,
+  "liquidity": 29574.49389,
   "outcomes": [
    {
     "token_id": "29437165757872171455593111483309548889820974982069052877568301892400345063381"
