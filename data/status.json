@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:52:51.556408+00:00",
+ "generated_at": "2027-01-01T23:07:51.615594+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -42,54 +42,54 @@
  },
  "recent_tasks": [
   {
+   "kind": "system.quality",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_klines",
    "status": "running",
    "finished_at": null
   },
   {
    "kind": "ops.heartbeat",
    "status": "ok",
+   "finished_at": "2027-01-02T06:52:51.593332+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T06:52:56.537225+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
    "finished_at": "2027-01-02T06:37:51.640579+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:37:57.863306+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:37:58.212611+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:38:22.178409+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:22:51.563540+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:22:56.582956+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:07:51.626655+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:07:51.639741+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2027-01-02T06:07:51.724194+08:00"
   }
  ],
  "row_counts": {
