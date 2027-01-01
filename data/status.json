@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:45:23.817917+00:00",
+ "generated_at": "2027-01-01T11:00:23.824769+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -37,7 +37,7 @@
   },
   "yfinance_intraday": {
    "status": "degraded",
-   "checked_at": "2027-01-01T18:45:01.888088+08:00"
+   "checked_at": "2027-01-01T19:00:00.904028+08:00"
   }
  },
  "recent_tasks": [
@@ -45,6 +45,31 @@
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.equity_intraday",
+   "status": "ok",
+   "finished_at": "2027-01-01T19:00:00.907410+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-01T18:45:23.833542+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-01T18:45:28.978989+08:00"
   },
   {
    "kind": "collect.equity_intraday",
@@ -65,31 +90,6 @@
    "kind": "system.publish",
    "status": "ok",
    "finished_at": "2027-01-01T18:38:16.614369+08:00"
-  },
-  {
-   "kind": "aie.cycle",
-   "status": "ok",
-   "finished_at": "2027-01-01T18:38:11.436951+08:00"
-  },
-  {
-   "kind": "rd.cycle",
-   "status": "ok",
-   "finished_at": "2027-01-01T18:38:11.413528+08:00"
-  },
-  {
-   "kind": "intel.agents",
-   "status": "ok",
-   "finished_at": "2027-01-01T18:38:11.408040+08:00"
-  },
-  {
-   "kind": "trade.paper_daily",
-   "status": "ok",
-   "finished_at": "2027-01-01T18:37:40.897235+08:00"
-  },
-  {
-   "kind": "intel.predictions",
-   "status": "ok",
-   "finished_at": "2027-01-01T18:37:40.832371+08:00"
   }
  ],
  "row_counts": {
