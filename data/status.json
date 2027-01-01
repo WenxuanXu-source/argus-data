@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:52:51.553601+00:00",
+ "generated_at": "2027-01-01T13:07:51.614396+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -37,59 +37,59 @@
   },
   "yfinance_intraday": {
    "status": "degraded",
-   "checked_at": "2027-01-01T20:45:06.950079+08:00"
+   "checked_at": "2027-01-01T21:00:10.856534+08:00"
   }
  },
  "recent_tasks": [
+  {
+   "kind": "risk.daily_check",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.quality",
+   "status": "running",
+   "finished_at": null
+  },
   {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.equity_intraday",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:45:06.953958+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:37:51.635128+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:37:58.508588+08:00"
-  },
-  {
    "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:37:58.412539+08:00"
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.storage",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:38:18.091767+08:00"
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "collect.equity_intraday",
    "status": "ok",
-   "finished_at": "2027-01-01T20:30:06.306335+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:22:51.561381+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:22:57.659027+08:00"
-  },
-  {
-   "kind": "collect.equity_intraday",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:15:15.172349+08:00"
+   "finished_at": "2027-01-01T21:00:10.859340+08:00"
   }
  ],
  "row_counts": {
