@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:37:51.567134+00:00",
+ "generated_at": "2027-01-01T21:52:51.553968+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2027-01-02T05:08:22.491896+08:00"
+   "checked_at": "2027-01-02T05:38:25.477531+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2027-01-02T05:07:57.217940+08:00"
+   "checked_at": "2027-01-02T05:37:55.632621+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -42,19 +42,34 @@
  },
  "recent_tasks": [
   {
+   "kind": "ops.heartbeat",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T05:37:51.582878+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T05:37:57.626973+08:00"
+  },
+  {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T05:37:55.637019+08:00"
   },
   {
    "kind": "collect.polymarket",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T05:38:25.489127+08:00"
   },
   {
    "kind": "ops.heartbeat",
@@ -75,28 +90,13 @@
    "kind": "ops.heartbeat",
    "status": "ok",
    "finished_at": "2027-01-02T05:07:51.622597+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2027-01-02T05:07:51.620932+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2027-01-02T05:07:51.648086+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-02T05:08:22.506353+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23230,
   "macro_observations": 144248,
-  "polymarket_prices": 467499,
+  "polymarket_prices": 468679,
   "news_items": 454,
   "trades": 3,
   "predictions": 120
