@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:22:51.552631+00:00",
+ "generated_at": "2027-01-01T12:37:51.568448+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -37,19 +37,39 @@
   },
   "yfinance_intraday": {
    "status": "degraded",
-   "checked_at": "2027-01-01T20:15:15.169923+08:00"
+   "checked_at": "2027-01-01T20:30:06.300325+08:00"
   }
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
+   "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "system.publish",
+   "kind": "collect.news",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.equity_intraday",
+   "status": "ok",
+   "finished_at": "2027-01-01T20:30:06.306335+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-01T20:22:51.561381+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-01T20:22:57.659027+08:00"
   },
   {
    "kind": "collect.equity_intraday",
@@ -70,26 +90,6 @@
    "kind": "system.storage",
    "status": "ok",
    "finished_at": "2027-01-01T20:07:51.662560+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:07:51.809152+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:08:15.575750+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:07:58.618053+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-01T20:07:59.323643+08:00"
   }
  ],
  "row_counts": {
