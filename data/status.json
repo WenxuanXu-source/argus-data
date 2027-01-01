@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:52:51.589323+00:00",
+ "generated_at": "2027-01-01T12:07:51.608383+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -37,12 +37,17 @@
   },
   "yfinance_intraday": {
    "status": "degraded",
-   "checked_at": "2027-01-01T19:45:02.412766+08:00"
+   "checked_at": "2027-01-01T20:00:10.064601+08:00"
   }
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
+   "kind": "system.quality",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
    "status": "running",
    "finished_at": null
   },
@@ -50,46 +55,41 @@
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.equity_intraday",
+   "status": "ok",
+   "finished_at": "2027-01-01T20:00:10.066695+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-01T19:52:51.608133+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-01T19:52:57.315910+08:00"
   },
   {
    "kind": "collect.equity_intraday",
    "status": "ok",
    "finished_at": "2027-01-01T19:45:02.414951+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:37:51.607444+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:37:58.649010+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:37:57.410918+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:38:09.415795+08:00"
-  },
-  {
-   "kind": "collect.equity_intraday",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:30:03.451212+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:22:51.623643+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-01T19:22:57.139532+08:00"
   }
  ],
  "row_counts": {
