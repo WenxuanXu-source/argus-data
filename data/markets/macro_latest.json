@@ -51,17 +51,17 @@
   "series_id": "DGS30",
   "title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
   "units": "Percent",
-  "obs_date": "2026-12-28",
-  "value": 5.44,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 5.47,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "T10YIE",
   "title": "10-Year Breakeven Inflation Rate",
   "units": "Percent",
-  "obs_date": "2026-12-29",
-  "value": 2.18,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-31",
+  "value": 2.2,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "CPIAUCSL",
@@ -123,9 +123,9 @@
   "series_id": "IC4WSA",
   "title": "4-Week Moving Average of Initial Claims",
   "units": "Number",
-  "obs_date": "2026-12-19",
-  "value": 184500.0,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-26",
+  "value": 186250.0,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "GDP",
@@ -155,49 +155,49 @@
   "series_id": "DCOILWTICO",
   "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
   "units": "Dollars per Barrel",
-  "obs_date": "2026-12-22",
-  "value": 86.64,
-  "vintage_date": "2026-12-28"
+  "obs_date": "2026-12-29",
+  "value": 80.9,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "SP500",
   "title": "S&P 500",
   "units": "Index",
-  "obs_date": "2026-12-29",
-  "value": 7393.4,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 7331.44,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "NASDAQCOM",
   "title": "NASDAQ Composite",
   "units": "Index Feb 5, 1971=100",
-  "obs_date": "2026-12-28",
-  "value": 25090.63,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-31",
+  "value": 24493.17,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "DJIA",
   "title": "Dow Jones Industrial Average",
   "units": "Index",
-  "obs_date": "2026-12-29",
-  "value": 50455.94,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-31",
+  "value": 49520.78,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "VIXCLS",
   "title": "CBOE Volatility Index: VIX",
   "units": "Index",
-  "obs_date": "2026-12-28",
-  "value": 15.43,
-  "vintage_date": "2026-12-30"
+  "obs_date": "2026-12-30",
+  "value": 16.82,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "GOLD_PRICE_USD",
   "title": "Gold Futures Price (COMEX GC=F)",
   "units": "USD per troy ounce",
-  "obs_date": "2026-12-29",
-  "value": 3601.699951171875,
-  "vintage_date": "2026-12-29"
+  "obs_date": "2026-12-31",
+  "value": 3596.699951171875,
+  "vintage_date": "2027-01-01"
  },
  {
   "series_id": "CRYPTO_TOTAL_MCAP",

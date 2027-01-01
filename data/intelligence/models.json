@@ -33,7 +33,7 @@
   {
    "model_id": "polymarket_shrunk",
    "version": "v2026-12-28",
-   "trained_at": "2026-12-30T12:19:33.138007+08:00",
+   "trained_at": "2027-01-01T18:37:39.852592+08:00",
    "train_window": {
     "n_markets": 10
    },
@@ -42,7 +42,7 @@
   {
    "model_id": "momentum_logistic",
    "version": "v2026-12-28",
-   "trained_at": "2026-12-30T12:19:33.138007+08:00",
+   "trained_at": "2027-01-01T18:37:39.852592+08:00",
    "train_window": {
     "symbol": "BTCUSDT",
     "n_total": 968,
@@ -50,6 +50,288 @@
    },
    "oos_metrics": {
     "in_sample_acc": 0.5275
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SOXL-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "SOXL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3303,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.4444
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-INTC-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "INTC"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2379,
+    "passed": true,
+    "test_n": 18,
+    "directional_accuracy": 0.6111
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-INTC-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "INTC"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.4286,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.5
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-ASML-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "ASML"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2923,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.4444
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-ASML-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "ASML"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.4249,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.1667
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-TSLA-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "TSLA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3277,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.2778
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-TSLA-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "TSLA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2968,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.3333
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-AAPL-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "AAPL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.4444
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-AAPL-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "AAPL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.1502,
+    "passed": true,
+    "test_n": 18,
+    "directional_accuracy": 0.8889
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SNDK-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 473,
+    "symbol": "SNDK"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.4896,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.2778
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SNDK-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 473,
+    "symbol": "SNDK"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.8332,
+    "passed": false,
+    "test_n": 13,
+    "directional_accuracy": 0.1538
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SPCX-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 140,
+    "symbol": "SPCX"
+   },
+   "oos_metrics": {
+    "passed": false,
+    "test_n": 0
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SPCX-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 140,
+    "symbol": "SPCX"
+   },
+   "oos_metrics": {
+    "passed": false,
+    "test_n": 0
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-NVDA-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "NVDA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3003,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.5556
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-NVDA-60d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "NVDA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2905,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.4444
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2027-01-01-SOXL-20d",
+   "trained_at": "2027-01-01T18:33:01.568767+08:00",
+   "train_window": {
+    "bars": 1256,
+    "symbol": "SOXL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2518,
+    "passed": true,
+    "test_n": 18,
+    "directional_accuracy": 0.5556
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-NVDA-20d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "NVDA"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.3376,
+    "passed": false,
+    "test_n": 18,
+    "directional_accuracy": 0.5556
+   }
+  },
+  {
+   "model_id": "historical_analog",
+   "version": "2026-12-30-SOXL-20d",
+   "trained_at": "2026-12-30T12:17:06.816816+08:00",
+   "train_window": {
+    "bars": 1254,
+    "symbol": "SOXL"
+   },
+   "oos_metrics": {
+    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
+    "brier": 0.2579,
+    "passed": true,
+    "test_n": 18,
+    "directional_accuracy": 0.6667
    }
   },
   {
@@ -211,107 +493,6 @@
     "test_n": 18,
     "directional_accuracy": 0.2778
    }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SNDK-60d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 471,
-    "symbol": "SNDK"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.6786,
-    "passed": false,
-    "test_n": 13,
-    "directional_accuracy": 0.3077
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SPCX-20d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 138,
-    "symbol": "SPCX"
-   },
-   "oos_metrics": {
-    "passed": false,
-    "test_n": 0
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SPCX-60d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 138,
-    "symbol": "SPCX"
-   },
-   "oos_metrics": {
-    "passed": false,
-    "test_n": 0
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-NVDA-20d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 1254,
-    "symbol": "NVDA"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.3376,
-    "passed": false,
-    "test_n": 18,
-    "directional_accuracy": 0.5556
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-NVDA-60d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 1254,
-    "symbol": "NVDA"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.2998,
-    "passed": false,
-    "test_n": 18,
-    "directional_accuracy": 0.4444
-   }
-  },
-  {
-   "model_id": "historical_analog",
-   "version": "2026-12-30-SOXL-20d",
-   "trained_at": "2026-12-30T12:17:06.816816+08:00",
-   "train_window": {
-    "bars": 1254,
-    "symbol": "SOXL"
-   },
-   "oos_metrics": {
-    "rule": "n>=12, brier<=0.26, directional_accuracy>=0.50",
-    "brier": 0.2579,
-    "passed": true,
-    "test_n": 18,
-    "directional_accuracy": 0.6667
-   }
-  },
-  {
-   "model_id": "ar1_macro",
-   "version": "v2026-12-28",
-   "trained_at": "2026-12-29T17:56:32.318307+08:00",
-   "train_window": {
-    "n": 250,
-    "end": "2026-12-22",
-    "start": "2025-12-23"
-   },
-   "oos_metrics": {}
   }
  ],
  "backtests": [
