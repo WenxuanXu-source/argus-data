@@ -1,5 +1,32 @@
 [
  {
+  "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+  "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T01:22:00+08:00",
+  "first_seen_at": "2027-01-02T01:37:55.899866+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+  "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T01:15:00+08:00",
+  "first_seen_at": "2027-01-02T01:37:55.899866+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Where crypto’s biggest predictions went wrong in 2026",
+  "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "published_at": "2027-01-02T01:13:39+08:00",
+  "first_seen_at": "2027-01-02T01:37:53.807190+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -69,6 +96,15 @@
   "published_at": "2027-01-01T21:15:00+08:00",
   "first_seen_at": "2027-01-01T21:37:55.225082+08:00",
   "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "Nuclear plant could be built in south Wales without UK government signoff",
+  "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+  "source": "The Guardian Business",
+  "published_at": "2027-01-01T21:00:20+08:00",
+  "first_seen_at": "2027-01-02T01:37:53.889399+08:00",
+  "category": "economic",
   "sentiment": null
  },
  {
@@ -410,42 +446,6 @@
   "source": "The Guardian Business",
   "published_at": "2026-12-31T23:51:05+08:00",
   "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-  "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-31T23:46:13+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-  "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-31T23:38:06+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Why has the US banned Chinese cars?",
-  "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "published_at": "2026-12-31T23:16:36+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.922685+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Energy bills jump: how to switch providers and is it worth it?",
-  "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-31T23:08:33+08:00",
-  "first_seen_at": "2027-01-01T18:37:34.891484+08:00",
   "category": "economic",
   "sentiment": null
  }
