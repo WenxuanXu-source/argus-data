@@ -1,5 +1,41 @@
 [
  {
+  "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+  "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T00:01:00+08:00",
+  "first_seen_at": "2027-01-02T00:07:55.901129+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "10 outrageous forecasts for 2027",
+  "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+  "source": "CoinDesk",
+  "published_at": "2027-01-01T23:46:53+08:00",
+  "first_seen_at": "2027-01-02T00:07:54.204682+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
+  "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+  "source": "The Guardian Business",
+  "published_at": "2027-01-01T23:00:23+08:00",
+  "first_seen_at": "2027-01-02T00:07:55.727946+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
+  "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+  "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+  "source": "The Guardian Business",
+  "published_at": "2027-01-01T23:00:22+08:00",
+  "first_seen_at": "2027-01-02T00:07:55.727946+08:00",
+  "category": "economic",
+  "sentiment": null
+ },
+ {
   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "source": "Cointelegraph",
@@ -409,42 +445,6 @@
   "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
   "source": "The Guardian Business",
   "published_at": "2026-12-31T21:30:45+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-  "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-31T20:40:29+08:00",
-  "first_seen_at": "2027-01-01T18:19:42.757435+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-  "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2026-12-31T20:30:00+08:00",
-  "first_seen_at": "2027-01-01T18:19:42.757435+08:00",
-  "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-  "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "published_at": "2026-12-31T20:06:55+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.922685+08:00",
-  "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-  "url": "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
-  "source": "The Guardian Business",
-  "published_at": "2026-12-31T20:00:50+08:00",
   "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
   "category": "economic",
   "sentiment": null
