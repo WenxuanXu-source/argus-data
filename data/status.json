@@ -1,19 +1,19 @@
 {
- "generated_at": "2027-01-01T17:07:51.603118+00:00",
+ "generated_at": "2027-01-01T17:22:51.561153+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
   "binance": {
-   "status": "ok",
-   "checked_at": "2027-01-02T00:07:51.666835+08:00"
+   "status": "degraded",
+   "checked_at": "2027-01-02T01:09:07.454864+08:00"
   },
   "coingecko": {
    "status": "ok",
-   "checked_at": "2027-01-02T00:07:54.377593+08:00"
+   "checked_at": "2027-01-02T01:07:55.218778+08:00"
   },
   "fred": {
    "status": "ok",
-   "checked_at": "2027-01-02T00:07:51.645742+08:00"
+   "checked_at": "2027-01-02T01:07:51.605647+08:00"
   },
   "nasdaq_trader_yahoo": {
    "status": "degraded",
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2027-01-02T00:38:10.770852+08:00"
+   "checked_at": "2027-01-02T01:08:11.975881+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2027-01-02T00:37:56.659931+08:00"
+   "checked_at": "2027-01-02T01:07:56.891920+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -33,7 +33,7 @@
   },
   "yfinance": {
    "status": "ok",
-   "checked_at": "2027-01-02T00:07:51.658205+08:00"
+   "checked_at": "2027-01-02T01:07:51.714107+08:00"
   },
   "yfinance_intraday": {
    "status": "degraded",
@@ -42,61 +42,61 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "running",
-   "finished_at": null
-  },
-  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "system.quality",
+   "kind": "ops.heartbeat",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:51.629405+08:00"
+  },
+  {
+   "kind": "risk.daily_check",
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:51.628520+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:58.516832+08:00"
+  },
+  {
+   "kind": "system.quality",
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:51.733003+08:00"
   },
   {
    "kind": "system.storage",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:51.617660+08:00"
   },
   {
    "kind": "collect.coingecko",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:55.223562+08:00"
   },
   {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T01:07:56.895770+08:00"
   },
   {
    "kind": "collect.polymarket",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_derivatives",
-   "status": "running",
-   "finished_at": null
-  },
-  {
-   "kind": "collect.crypto_klines",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T01:08:11.988538+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23230,
   "macro_observations": 144248,
-  "polymarket_prices": 415256,
+  "polymarket_prices": 424793,
   "news_items": 447,
   "trades": 3,
   "predictions": 120
