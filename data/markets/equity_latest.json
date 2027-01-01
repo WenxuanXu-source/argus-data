@@ -2,12 +2,12 @@
  {
   "symbol": "AAPL",
   "asset_class": "equity",
-  "last_ts": "2026-12-29T08:00:00+08:00",
-  "last_close": 343.3999938964844,
-  "last_volume": 20664300.0,
+  "last_ts": "2026-12-31T08:00:00+08:00",
+  "last_close": 337.3299865722656,
+  "last_volume": 26279100.0,
   "source": "yfinance",
-  "change_1d_pct": -0.1047,
-  "change_7d_pct": 4.4626
+  "change_1d_pct": -0.7795,
+  "change_7d_pct": -1.3684
  },
  {
   "symbol": "ASML",
