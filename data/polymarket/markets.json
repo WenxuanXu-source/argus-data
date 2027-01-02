@@ -497,8 +497,8 @@
   "question": "Will the US confirm that aliens exist before 2027?",
   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 52425948.371507,
-  "liquidity": 815855.42332,
+  "volume": 52441533.551507,
+  "liquidity": 800218.38053,
   "outcomes": [
    {
     "token_id": "["
@@ -3988,19 +3988,19 @@
   "question": "Will JD Vance win the 2028 US Presidential Election?",
   "slug": "will-jd-vance-win-the-2028-us-presidential-election",
   "end_date": "2028-11-08T12:59:00+08:00",
-  "volume": 20787000.298882,
-  "liquidity": 876888.712835072,
+  "volume": 20789208.938882,
+  "liquidity": 822164.070075072,
   "outcomes": [
    {
     "token_id": "16040015440196279900485035793550429453516625694844857319147506590755961451627",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.1055,
+    "ts": "2027-01-02T12:07:21+08:00",
+    "probability": 0.1075,
     "volume": null
    },
    {
     "token_id": "94476829201604408463453426454480212459887267917122244941405244686637914508323",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.8945,
+    "ts": "2027-01-02T12:07:21+08:00",
+    "probability": 0.8925,
     "volume": null
    }
   ]
@@ -4526,7 +4526,7 @@
   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
   "end_date": "2027-01-01T12:59:00+08:00",
   "volume": 20201094.990815,
-  "liquidity": 662015.640010994,
+  "liquidity": 659019.621010994,
   "outcomes": [
    {
     "token_id": "83783489454659420807679723574840032660002326710045123865554753994450797728825"
@@ -4542,7 +4542,7 @@
   "slug": "will-andy-beshear-win-the-2028-us-presidential-election",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 19843942.027041,
-  "liquidity": 331286.55504507,
+  "liquidity": 329636.24504507,
   "outcomes": [
    {
     "token_id": "50507496430692162923857760920722624157737138256097150616293040054748564876552"
@@ -4590,7 +4590,7 @@
   "slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 18779686.511792,
-  "liquidity": 756504.672713098,
+  "liquidity": 770074.722893098,
   "outcomes": [
    {
     "token_id": "40081275558852222228080198821361202017557872256707631666334039001378518619916"
@@ -5601,7 +5601,7 @@
   "slug": "will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
   "end_date": "2028-11-08T12:59:00+08:00",
   "volume": 14152608.92951,
-  "liquidity": 400338.973342162,
+  "liquidity": 396865.614802162,
   "outcomes": [
    {
     "token_id": "26468656392978559668331516709623917078428425933265692717836103090220693717685"
@@ -6625,7 +6625,7 @@
   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
   "end_date": "2027-01-28T12:59:00+08:00",
   "volume": 9979313.878022,
-  "liquidity": 2150421.42345792,
+  "liquidity": 2113946.90915292,
   "outcomes": [
    {
     "token_id": "["
@@ -8122,8 +8122,8 @@
   "question": "Will Marine Le Pen win the 2027 French presidential election?",
   "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
   "end_date": "2027-04-19T11:59:00+08:00",
-  "volume": 9012210.752994,
-  "liquidity": 736972.738162206,
+  "volume": 9012430.877476,
+  "liquidity": 737174.54877053,
   "outcomes": [
    {
     "token_id": "55764212211467781322980371912612507865974994976253196346176314491480419639168"
@@ -8138,8 +8138,8 @@
   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
   "end_date": "2027-01-01T12:59:00+08:00",
-  "volume": 8944476.768828,
-  "liquidity": 3673665.765588026,
+  "volume": 8970479.778828,
+  "liquidity": 3647766.256628026,
   "outcomes": [
    {
     "token_id": "["
@@ -9149,8 +9149,8 @@
   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 7571054.524071,
-  "liquidity": 1719581.01912026,
+  "volume": 7571154.524071,
+  "liquidity": 1657737.75732026,
   "outcomes": [
    {
     "token_id": "["
@@ -10157,8 +10157,8 @@
   "question": "Will China invade Taiwan by December 31, 2027?",
   "slug": "will-china-invade-taiwan-by-december-31-2027",
   "end_date": "2028-01-01T12:59:00+08:00",
-  "volume": 6548929.913062,
-  "liquidity": 981487.36776177,
+  "volume": 6556840.135287,
+  "liquidity": 959642.01318398,
   "outcomes": [
    {
     "token_id": "["
@@ -11171,8 +11171,8 @@
   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 6297217.473037,
-  "liquidity": 1020221.530286004,
+  "volume": 6308448.909704,
+  "liquidity": 1017124.290659005,
   "outcomes": [
    {
     "token_id": "["
@@ -11670,19 +11670,19 @@
   "question": "Israel x Iran ceasefire continues through January 1, 2027?",
   "slug": "israel-x-iran-ceasefire-continues-through-january-1-2027",
   "end_date": "2027-01-02T12:59:00+08:00",
-  "volume": 6199966.448784,
-  "liquidity": 137348.8723736,
+  "volume": 6203222.555732,
+  "liquidity": 137424.378494743,
   "outcomes": [
    {
     "token_id": "469169214594052986521001818473461029250393200739894249496552871074709110784",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.981,
+    "ts": "2027-01-02T12:07:34+08:00",
+    "probability": 0.9815,
     "volume": null
    },
    {
     "token_id": "469169214594052986521001818473461029250393200739894249496552871074709110785",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.019,
+    "ts": "2027-01-02T12:07:34+08:00",
+    "probability": 0.0185,
     "volume": null
    }
   ]
@@ -12204,8 +12204,8 @@
   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5661163.776332,
-  "liquidity": 267169.019288012,
+  "volume": 5732859.395423,
+  "liquidity": 196774.897621484,
   "outcomes": [
    {
     "token_id": "["
@@ -12700,8 +12700,8 @@
   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
   "end_date": "2027-01-28T12:59:00+08:00",
-  "volume": 5571174.123414,
-  "liquidity": 642497.998279,
+  "volume": 5574174.123414,
+  "liquidity": 636630.007959,
   "outcomes": [
    {
     "token_id": "["
@@ -13717,8 +13717,8 @@
   "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
   "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
   "end_date": "2028-11-08T12:59:00+08:00",
-  "volume": 4327271.955366,
-  "liquidity": 275166.479220349,
+  "volume": 4328355.655366,
+  "liquidity": 275674.375350349,
   "outcomes": [
    {
     "token_id": "82322606787689507186452368934268895797822450917805855938369533831277560432502",
@@ -14731,19 +14731,19 @@
   "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
   "slug": "will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
   "end_date": "2028-11-07T08:00:00+08:00",
-  "volume": 3859233.739683,
-  "liquidity": 178825.992615052,
+  "volume": 3859258.739683,
+  "liquidity": 176825.403385052,
   "outcomes": [
    {
     "token_id": "29878604448723855924400446002065536021791610829306351808926771496854988713261",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.044,
+    "ts": "2027-01-02T12:07:44+08:00",
+    "probability": 0.043,
     "volume": null
    },
    {
     "token_id": "61006263301260728117655008554091957503280298726330442226823159038302800409671",
-    "ts": "2027-01-02T11:37:21+08:00",
-    "probability": 0.956,
+    "ts": "2027-01-02T12:07:44+08:00",
+    "probability": 0.957,
     "volume": null
    }
   ]
