@@ -2,51 +2,51 @@
  {
   "symbol": "BNBUSDT",
   "asset_class": "crypto",
-  "last_ts": "2027-01-01T08:00:00+08:00",
-  "last_close": 463.9,
-  "last_volume": 38941.827,
+  "last_ts": "2027-01-02T08:00:00+08:00",
+  "last_close": 447.1,
+  "last_volume": 29003.082,
   "source": "binance",
-  "change_1d_pct": 0.0647,
-  "change_7d_pct": -0.8549
+  "change_1d_pct": -3.6215,
+  "change_7d_pct": -4.3022
  },
  {
   "symbol": "BTCUSDT",
   "asset_class": "crypto",
-  "last_ts": "2027-01-01T08:00:00+08:00",
-  "last_close": 49563.94,
-  "last_volume": 6170.89504,
+  "last_ts": "2027-01-02T08:00:00+08:00",
+  "last_close": 47000.75,
+  "last_volume": 6053.28752,
   "source": "binance",
-  "change_1d_pct": 0.3665,
-  "change_7d_pct": -0.6876
+  "change_1d_pct": -5.1715,
+  "change_7d_pct": -4.7522
  },
  {
   "symbol": "ETHUSDT",
   "asset_class": "crypto",
-  "last_ts": "2027-01-01T08:00:00+08:00",
-  "last_close": 1615.67,
-  "last_volume": 58573.8071,
+  "last_ts": "2027-01-02T08:00:00+08:00",
+  "last_close": 1532.16,
+  "last_volume": 70266.8436,
   "source": "binance",
-  "change_1d_pct": 1.0034,
-  "change_7d_pct": 1.6637
+  "change_1d_pct": -5.1688,
+  "change_7d_pct": -2.9984
  },
  {
   "symbol": "SOLUSDT",
   "asset_class": "crypto",
-  "last_ts": "2027-01-01T08:00:00+08:00",
-  "last_close": 60.79,
-  "last_volume": 473948.088,
+  "last_ts": "2027-01-02T08:00:00+08:00",
+  "last_close": 57.64,
+  "last_volume": 685486.719,
   "source": "binance",
-  "change_1d_pct": 1.6385,
-  "change_7d_pct": -0.9612
+  "change_1d_pct": -5.1818,
+  "change_7d_pct": -3.9013
  },
  {
   "symbol": "XRPUSDT",
   "asset_class": "crypto",
-  "last_ts": "2027-01-01T08:00:00+08:00",
-  "last_close": 0.7488,
-  "last_volume": 16155669.1,
+  "last_ts": "2027-01-02T08:00:00+08:00",
+  "last_close": 0.7212,
+  "last_volume": 31167309.0,
   "source": "binance",
-  "change_1d_pct": 1.2165,
-  "change_7d_pct": -8.5826
+  "change_1d_pct": -3.6859,
+  "change_7d_pct": -10.3765
  }
 ]
