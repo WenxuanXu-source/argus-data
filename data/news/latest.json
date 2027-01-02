@@ -1,5 +1,14 @@
 [
  {
+  "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+  "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+  "source": "CoinDesk",
+  "published_at": "2027-01-02T10:25:08+08:00",
+  "first_seen_at": "2027-01-02T10:37:53.682696+08:00",
+  "category": "crypto",
+  "sentiment": null
+ },
+ {
   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "source": "MarketWatch",
@@ -438,15 +447,6 @@
   "published_at": "2027-01-01T01:05:15+08:00",
   "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
   "category": "economic",
-  "sentiment": null
- },
- {
-  "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-  "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "published_at": "2027-01-01T00:59:29+08:00",
-  "first_seen_at": "2027-01-01T18:19:42.757435+08:00",
-  "category": "crypto",
   "sentiment": null
  }
 ]
