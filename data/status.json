@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:37:51.575100+00:00",
+ "generated_at": "2027-01-02T05:52:51.563343+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2027-01-02T13:08:27.100206+08:00"
+   "checked_at": "2027-01-02T13:38:08.562703+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2027-01-02T13:07:58.212377+08:00"
+   "checked_at": "2027-01-02T13:38:15.969752+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -42,24 +42,34 @@
  },
  "recent_tasks": [
   {
-   "kind": "system.publish",
-   "status": "running",
-   "finished_at": null
-  },
-  {
    "kind": "ops.heartbeat",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "collect.polymarket",
+   "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:37:57.766580+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:37:51.578354+08:00"
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:38:08.567499+08:00"
+  },
+  {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T13:38:15.972204+08:00"
   },
   {
    "kind": "ops.heartbeat",
@@ -80,23 +90,13 @@
    "kind": "risk.daily_check",
    "status": "ok",
    "finished_at": "2027-01-02T13:07:51.626530+08:00"
-  },
-  {
-   "kind": "system.storage",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:51.617668+08:00"
-  },
-  {
-   "kind": "system.quality",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:51.742847+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23235,
   "macro_observations": 144248,
-  "polymarket_prices": 540866,
+  "polymarket_prices": 542948,
   "news_items": 456,
   "trades": 3,
   "predictions": 120
