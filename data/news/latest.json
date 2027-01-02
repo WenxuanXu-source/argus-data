@@ -1,7 +1,16 @@
 [
  {
-  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-  "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+  "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "published_at": "2027-01-02T08:57:00+08:00",
+  "first_seen_at": "2027-01-02T09:07:55.103391+08:00",
+  "category": "financial",
+  "sentiment": null
+ },
+ {
+  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
   "source": "MarketWatch",
   "published_at": "2027-01-02T02:04:00+08:00",
   "first_seen_at": "2027-01-02T02:07:55.263186+08:00",
@@ -9,8 +18,8 @@
   "sentiment": null
  },
  {
-  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-  "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+  "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
   "source": "MarketWatch",
   "published_at": "2027-01-02T02:04:00+08:00",
   "first_seen_at": "2027-01-02T02:07:55.263186+08:00",
@@ -438,15 +447,6 @@
   "published_at": "2027-01-01T00:59:29+08:00",
   "first_seen_at": "2027-01-01T18:19:42.757435+08:00",
   "category": "crypto",
-  "sentiment": null
- },
- {
-  "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-  "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-  "source": "The Guardian Business",
-  "published_at": "2027-01-01T00:15:00+08:00",
-  "first_seen_at": "2027-01-01T18:19:45.366782+08:00",
-  "category": "economic",
   "sentiment": null
  }
 ]
