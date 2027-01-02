@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:52:51.563343+00:00",
+ "generated_at": "2027-01-02T06:07:51.567356+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -12,8 +12,8 @@
    "checked_at": "2027-01-02T13:07:55.317163+08:00"
   },
   "fred": {
-   "status": "ok",
-   "checked_at": "2027-01-02T13:07:51.608515+08:00"
+   "status": "degraded",
+   "checked_at": "2027-01-02T14:02:28.873455+08:00"
   },
   "nasdaq_trader_yahoo": {
    "status": "degraded",
@@ -42,7 +42,7 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
+   "kind": "system.quality",
    "status": "running",
    "finished_at": null
   },
@@ -50,52 +50,52 @@
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.polymarket",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.coingecko",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.crypto_derivatives",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.fred",
+   "status": "ok",
+   "finished_at": "2027-01-02T14:02:28.878958+08:00"
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:52:51.573746+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:52:57.126977+08:00"
   },
   {
    "kind": "system.publish",
    "status": "ok",
    "finished_at": "2027-01-02T13:37:57.766580+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:37:51.578354+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:38:08.567499+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:38:15.972204+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:22:51.568465+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:22:57.751077+08:00"
-  },
-  {
-   "kind": "ops.heartbeat",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:51.629495+08:00"
-  },
-  {
-   "kind": "risk.daily_check",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:51.626530+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23235,
-  "macro_observations": 144248,
+  "macro_observations": 144249,
   "polymarket_prices": 542948,
   "news_items": 456,
   "trades": 3,
