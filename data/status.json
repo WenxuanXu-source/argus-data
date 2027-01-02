@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:22:51.561331+00:00",
+ "generated_at": "2027-01-02T05:37:51.575100+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -42,14 +42,34 @@
  },
  "recent_tasks": [
   {
+   "kind": "system.publish",
+   "status": "running",
+   "finished_at": null
+  },
+  {
    "kind": "ops.heartbeat",
    "status": "running",
    "finished_at": null
   },
   {
-   "kind": "system.publish",
+   "kind": "collect.polymarket",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "collect.news",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:22:51.568465+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T13:22:57.751077+08:00"
   },
   {
    "kind": "ops.heartbeat",
@@ -70,26 +90,6 @@
    "kind": "system.quality",
    "status": "ok",
    "finished_at": "2027-01-02T13:07:51.742847+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:08:38.965621+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:58.217219+08:00"
-  },
-  {
-   "kind": "collect.polymarket",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:08:27.103764+08:00"
-  },
-  {
-   "kind": "collect.coingecko",
-   "status": "ok",
-   "finished_at": "2027-01-02T13:07:55.326255+08:00"
   }
  ],
  "row_counts": {
