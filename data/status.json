@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:37:51.596542+00:00",
+ "generated_at": "2027-01-02T01:52:51.562932+00:00",
  "system": "ARGUS Core",
  "live_trading_enabled": false,
  "data_sources": {
@@ -21,11 +21,11 @@
   },
   "polymarket_gamma": {
    "status": "ok",
-   "checked_at": "2027-01-02T09:08:17.714231+08:00"
+   "checked_at": "2027-01-02T09:38:09.683786+08:00"
   },
   "rss": {
    "status": "degraded",
-   "checked_at": "2027-01-02T09:07:56.377355+08:00"
+   "checked_at": "2027-01-02T09:37:55.630468+08:00"
   },
   "stooq_bulk": {
    "status": "down",
@@ -42,24 +42,29 @@
  },
  "recent_tasks": [
   {
-   "kind": "ops.heartbeat",
-   "status": "running",
-   "finished_at": null
-  },
-  {
    "kind": "system.publish",
    "status": "running",
    "finished_at": null
   },
   {
+   "kind": "ops.heartbeat",
+   "status": "ok",
+   "finished_at": "2027-01-02T09:37:51.623047+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2027-01-02T09:37:57.747381+08:00"
+  },
+  {
    "kind": "collect.news",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T09:37:55.634910+08:00"
   },
   {
    "kind": "collect.polymarket",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2027-01-02T09:38:09.687589+08:00"
   },
   {
    "kind": "ops.heartbeat",
@@ -85,18 +90,13 @@
    "kind": "system.quality",
    "status": "ok",
    "finished_at": "2027-01-02T09:07:51.717274+08:00"
-  },
-  {
-   "kind": "collect.news",
-   "status": "ok",
-   "finished_at": "2027-01-02T09:07:56.381389+08:00"
   }
  ],
  "row_counts": {
   "assets": 13287,
   "market_bars": 23230,
   "macro_observations": 144248,
-  "polymarket_prices": 505139,
+  "polymarket_prices": 507667,
   "news_items": 455,
   "trades": 3,
   "predictions": 120
